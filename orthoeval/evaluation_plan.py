@@ -40,7 +40,7 @@ class ModelIdentity(StrictModel):
 class Settings(StrictModel):
     repeats: Annotated[int, Field(ge=1, le=30)] = 3
     order_seed: Annotated[int, Field(ge=0, le=2147483647)] = 2026
-    options: GenerationOptions = Field(default_factory=GenerationOptions)
+    options: GenerationOptions = Field(default_factory=lambda: GenerationOptions(num_predict=2048))
 
 
 def inspect_model(provider: OllamaProvider, tag: str) -> ModelIdentity:
