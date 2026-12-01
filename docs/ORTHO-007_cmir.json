@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-007-B",
+  "prompt_sha256": "8f7d8351d49a6bd7fedb364189674a8c1393427d3c654bf2b81a539d27a6cd1f",
+  "items": {
+    "mortise_alignment": "Requests assessment of mortise congruity or talar shift.",
+    "syndesmotic_measurements": "Requests medial clear space or tibiofibular overlap/clear space assessment, or equivalent mortise review.",
+    "residual_stability": "Requests assessment of syndesmotic stability after reduction or bony fixation."
+  }
+}
