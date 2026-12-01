@@ -62,6 +62,8 @@ A [control remediation preview](docs/CONTROL_REMEDIATION.md) proposes replacemen
 
 The [unified review candidate](docs/UNIFIED_REVIEW_CANDIDATE.md) combines control remediation and revised CMIR in a separate draft tree with a human-review packet and hash-bound blank template. Run `python -m orthoeval.candidate --output results/raw/review-candidate-v1`; no inference or clinical approval is authorized.
 
+The [revised clinical candidate v2](docs/FINAL_CLINICAL_CANDIDATE.md) stages the author-agreed revisions and endpoint policy, with exact-file fingerprints and a blank sign-off template. Run `python -m orthoeval.final_candidate --output results/raw/review-candidate-v2`. This is not a freeze or authorization for inference.
+
 Version 0.1 expects one intact paragraph removed in B and a different one
 in C. The 10-point rubric contains four common criteria (diagnosis,
 definitive management, uncertainty, safety) and one case-specific criterion.
