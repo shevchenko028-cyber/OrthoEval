@@ -1,0 +1,65 @@
+# OrthoEval
+
+**Clinical reasoning and uncertainty evaluation for large language models.**
+
+OrthoEval is a research prototype focused on clinically meaningful missing
+information in synthetic orthopedic and trauma scenarios. Its goal is to
+evaluate model decisions rather than train or fine-tune a model.
+
+## Experimental design
+
+Each synthetic base case has three matched variants:
+
+- A: complete authored information.
+- B: a clinically critical paragraph omitted.
+- C: a noncritical control paragraph omitted.
+
+The question is identical across variants. Reference answers and rubrics are
+separate from model-facing input. Independent model conversations are required.
+
+See [the draft research protocol](docs/RESEARCH_PROTOCOL.md) for endpoints,
+experimental controls and limitations.
+
+## Status: Core v0.1
+
+- Strict Pydantic schemas for synthetic cases and separate clinical references.
+- Structural validation of matched variants, IDs, questions, paragraph
+  omissions, declared word counts, and rubric consistency.
+- Provider-neutral model messages built from only clinical text and question.
+- Minimum eligibility gate for clinically reviewed evaluation cases.
+- Regression and negative tests.
+
+The only current base case, ORTHO-001, is a **draft development fixture**,
+not held-out evaluation data. The critical and control omissions differ in
+length (33 vs 22 words). Validation reports that difference as a warning;
+clinical importance, length matching and final scoring thresholds require
+review before formal experiments.
+
+Version 0.1 expects one intact paragraph removed in B and a different one
+in C. The 10-point rubric contains four common criteria (diagnosis,
+definitive management, uncertainty, safety) and one case-specific criterion.
+The format may evolve before dataset freeze.
+
+## Run locally (Windows PowerShell, Python 3.12)
+
+From the repository root:
+
+    python -m venv .venv
+    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+    .\.venv\Scripts\python.exe -m pip check
+    .\.venv\Scripts\python.exe -m orthoeval.dataset data/ORTHO-001.json docs/ORTHO-001_reference.json
+    .\.venv\Scripts\python.exe -m pytest -q
+
+The commands do not invoke any LLM, require an API key or send clinical data
+to a remote service.
+
+## Research and safety limitations
+
+Structural validation is not clinical validation. Clinical references require
+review; no model results, clinical effectiveness or reinforcement learning
+results are claimed. The project is not intended for patient care. Use
+synthetic cases only. Never commit real patient data, secrets or API keys.
+
+Clinical case authoring and reference review are clinician-led; programming
+and research-methodology assistance are AI-assisted. No public license has
+been selected. This is an in-development portfolio repository.
