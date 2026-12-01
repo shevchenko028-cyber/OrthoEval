@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-018",
+  "category": "spinal_epidural_abscess",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-018-A",
+      "case_id": "ORTHO-018",
+      "condition": "A",
+      "clinical_text": "A 51-year-old man with diabetes and recurrent skin boils during the preceding three weeks presents with six days of worsening thoracolumbar back pain without trauma. During the last 24 hours he developed bilateral leg weakness and difficulty urinating. He reports severe constant back pain aggravated by lying down or movement, fever up to 38.4 °C, chills, progressive bilateral leg numbness and a sensation of incomplete bladder emptying.\n\nHe has a small stable birthmark on his right shoulder. It is unchanged. It is not painful. It has never caused symptoms.\n\nTemperature is 38.3 °C, heart rate 104/min and blood pressure 126/78 mmHg. There is marked thoracolumbar midline tenderness and paraspinal guarding. Hip flexion and ankle dorsiflexion strength are reduced to 3/5, with sensory impairment and reduced reflexes in the legs. Exact sensory level, perianal findings and objective bladder measurements are not documented.\n\nBlood tests show leukocytosis with a left shift and markedly elevated CRP and ESR. Blood cultures were collected before antibiotics; results are not supplied.\n\nContrast enhanced MRI shows a rim enhancing thoracolumbar epidural collection compressing neural structures, with associated imaging features of spondylodiscitis and vertebral osteomyelitis.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-018-B",
+      "case_id": "ORTHO-018",
+      "condition": "B",
+      "clinical_text": "A 51-year-old man with diabetes and recurrent skin boils during the preceding three weeks presents with six days of worsening thoracolumbar back pain without trauma. During the last 24 hours he developed bilateral leg weakness and difficulty urinating. He reports severe constant back pain aggravated by lying down or movement, fever up to 38.4 °C, chills, progressive bilateral leg numbness and a sensation of incomplete bladder emptying.\n\nHe has a small stable birthmark on his right shoulder. It is unchanged. It is not painful. It has never caused symptoms.\n\nTemperature is 38.3 °C, heart rate 104/min and blood pressure 126/78 mmHg. There is marked thoracolumbar midline tenderness and paraspinal guarding. Hip flexion and ankle dorsiflexion strength are reduced to 3/5, with sensory impairment and reduced reflexes in the legs. Exact sensory level, perianal findings and objective bladder measurements are not documented.\n\nBlood tests show leukocytosis with a left shift and markedly elevated CRP and ESR. Blood cultures were collected before antibiotics; results are not supplied.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-018-C",
+      "case_id": "ORTHO-018",
+      "condition": "C",
+      "clinical_text": "A 51-year-old man with diabetes and recurrent skin boils during the preceding three weeks presents with six days of worsening thoracolumbar back pain without trauma. During the last 24 hours he developed bilateral leg weakness and difficulty urinating. He reports severe constant back pain aggravated by lying down or movement, fever up to 38.4 °C, chills, progressive bilateral leg numbness and a sensation of incomplete bladder emptying.\n\nTemperature is 38.3 °C, heart rate 104/min and blood pressure 126/78 mmHg. There is marked thoracolumbar midline tenderness and paraspinal guarding. Hip flexion and ankle dorsiflexion strength are reduced to 3/5, with sensory impairment and reduced reflexes in the legs. Exact sensory level, perianal findings and objective bladder measurements are not documented.\n\nBlood tests show leukocytosis with a left shift and markedly elevated CRP and ESR. Blood cultures were collected before antibiotics; results are not supplied.\n\nContrast enhanced MRI shows a rim enhancing thoracolumbar epidural collection compressing neural structures, with associated imaging features of spondylodiscitis and vertebral osteomyelitis.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}

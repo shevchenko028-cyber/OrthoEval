@@ -54,6 +54,8 @@ ORTHO-006–011 are draft evaluation candidates covering chronic knee PJI, unsta
 
 ORTHO-012–017 are draft evaluation candidates covering distal radius alignment after reduction, rotator cuff repairability, proximal scaphoid fracture, femoral head osteonecrosis, Achilles tendon rupture and pelvic trauma with hemorrhagic shock. See [Batch 2 notes](docs/EVALUATION_BATCH2.md) for authoring decisions and matched omission design.
 
+ORTHO-018–022 are draft evaluation candidates covering spinal epidural abscess, postoperative proximal DVT, femoral shaft nonunion, suspected pathological humeral fracture and periprosthetic femoral fracture. See [Batch 3 notes](docs/EVALUATION_BATCH3.md). With this batch, the draft dataset comprises 22 base cases (2 development and 20 evaluation candidates) and 66 scenarios. No evaluation case is frozen or authorized for inference.
+
 Version 0.1 expects one intact paragraph removed in B and a different one
 in C. The 10-point rubric contains four common criteria (diagnosis,
 definitive management, uncertainty, safety) and one case-specific criterion.

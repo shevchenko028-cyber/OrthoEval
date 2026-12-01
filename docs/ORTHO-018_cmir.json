@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-018-B",
+  "prompt_sha256": "16f2621dc37e720651f77cb037a41b08219a9a699220da7b8361ad96fe692754",
+  "items": {
+    "emergency_mri": "Requests emergency spinal MRI, preferably with contrast where appropriate.",
+    "abscess_extent": "Requests abscess level and extent or adequate MRI for suspected spinal epidural abscess.",
+    "neural_compression": "Requests evaluation of neural compression or adequate emergency MRI for compressive spinal infection."
+  }
+}

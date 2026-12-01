@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-020-B",
+  "prompt_sha256": "6ceda6f77d7b35b2651cc64b7695a9c67a43d1659229e8e5ca0a7cee817a458d",
+  "items": {
+    "serial_union": "Requests serial imaging or interval callus/bridging assessment.",
+    "implant_stability": "Requests nail/screw integrity, alignment or stability assessment.",
+    "gap_morphology": "Requests gap, cortical bridging or fracture morphology assessment with CT when useful."
+  }
+}

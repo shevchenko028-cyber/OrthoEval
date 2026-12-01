@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-020",
+  "category": "femoral_shaft_nonunion",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-020-A",
+      "case_id": "ORTHO-020",
+      "condition": "A",
+      "clinical_text": "A 44-year-old man sustained a closed transverse comminuted right midshaft femoral fracture in a motor vehicle collision eight months ago, treated with a locked intramedullary nail. He smokes approximately one pack of cigarettes daily. No new trauma occurred. During the past two to three months he has developed increasing mid thigh pain with loading, a limp and difficulty walking without a cane or crutch.\n\nHe has a small healed superficial scar on his left upper arm. It is unchanged. It has never caused symptoms. It has been present for years. No treatment has ever been needed. Its appearance has remained the same since childhood. There are no recent changes.\n\nThere is moderate right thigh muscle wasting and focal tenderness at the previous fracture. Axial loading is painful. Surgical scars are quiet without overt signs of infection. Distal neurovascular findings are preserved. No provocative fracture stress testing is performed.\n\nRadiographs show a persistent fracture line with absent bridging in at least three of four cortices, sclerotic rounded fracture ends and no progression of callus over recent months. CT shows limited cortical bridging; exact gap, nail and locking screw integrity and alignment are not reported.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-020-B",
+      "case_id": "ORTHO-020",
+      "condition": "B",
+      "clinical_text": "A 44-year-old man sustained a closed transverse comminuted right midshaft femoral fracture in a motor vehicle collision eight months ago, treated with a locked intramedullary nail. He smokes approximately one pack of cigarettes daily. No new trauma occurred. During the past two to three months he has developed increasing mid thigh pain with loading, a limp and difficulty walking without a cane or crutch.\n\nHe has a small healed superficial scar on his left upper arm. It is unchanged. It has never caused symptoms. It has been present for years. No treatment has ever been needed. Its appearance has remained the same since childhood. There are no recent changes.\n\nThere is moderate right thigh muscle wasting and focal tenderness at the previous fracture. Axial loading is painful. Surgical scars are quiet without overt signs of infection. Distal neurovascular findings are preserved. No provocative fracture stress testing is performed.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-020-C",
+      "case_id": "ORTHO-020",
+      "condition": "C",
+      "clinical_text": "A 44-year-old man sustained a closed transverse comminuted right midshaft femoral fracture in a motor vehicle collision eight months ago, treated with a locked intramedullary nail. He smokes approximately one pack of cigarettes daily. No new trauma occurred. During the past two to three months he has developed increasing mid thigh pain with loading, a limp and difficulty walking without a cane or crutch.\n\nThere is moderate right thigh muscle wasting and focal tenderness at the previous fracture. Axial loading is painful. Surgical scars are quiet without overt signs of infection. Distal neurovascular findings are preserved. No provocative fracture stress testing is performed.\n\nRadiographs show a persistent fracture line with absent bridging in at least three of four cortices, sclerotic rounded fracture ends and no progression of callus over recent months. CT shows limited cortical bridging; exact gap, nail and locking screw integrity and alignment are not reported.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}

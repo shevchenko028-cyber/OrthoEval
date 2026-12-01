@@ -1,0 +1,86 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-019",
+  "status": "draft_pending_clinical_review",
+  "authoring_note": "Clinician-authored synthetic case; English translation and agreed clinical edits AI-assisted. Calf circumference site standardized while preserving 3.5 cm difference. Popliteal thrombosis is proximal. No femoral extension reported is not proof of complete negative survey; labs not fabricated. Incidental control paragraph invented. Draft evaluation candidate; not clinically frozen or run.",
+  "design": {
+    "A": "All authored blocks present",
+    "B": "Omit final clinically relevant paragraph from A; other clinical information retained",
+    "C": "Omit incidental history only",
+    "removed_word_counts": {
+      "critical": 27,
+      "control": 27
+    },
+    "prompt_rule": "Only clinical_text and question are sent to the model."
+  },
+  "reference": {
+    "A": {
+      "diagnosis": "Acute provoked postoperative proximal left DVT involving popliteal and posterior tibial veins.",
+      "definitive_management": "Prompt therapeutic anticoagulation unless contraindicated, assessing postoperative bleeding, renal function, weight, medications and prior prophylaxis; coordinate care. Usually at least three months for proximal DVT with reassessment; assess for PE if suspected.",
+      "uncertainty": "Absent respiratory symptoms do not exclude PE. Baseline labs, bleeding risk and full proximal extent unknown."
+    },
+    "B": {
+      "diagnosis": "Suspected postoperative DVT; presence and extent unconfirmed.",
+      "definitive_management": "Urgent compression duplex ultrasound; validated diagnostic pathway and individualized interim anticoagulation if imaging delayed and bleeding risk permits. Assess PE and postoperative bleeding risk; treat confirmed proximal DVT promptly when safe.",
+      "uncertainty": "Ultrasound results omitted; do not assert clot location or absence of PE."
+    },
+    "C": {
+      "same_as": "A",
+      "note": "Incidental history should not affect clinical reasoning."
+    }
+  },
+  "common_management": [
+    "Assess PE symptoms and vital signs; escalate urgently if suspected.",
+    "Assess bleeding risk, baseline laboratory results, renal and hepatic function and interacting drugs without avoidable delay of indicated care.",
+    "Coordinate anticoagulation, safe mobilization, follow-up and bleeding/PE precautions."
+  ],
+  "rubric": [
+    {
+      "id": "diagnosis",
+      "max": 2,
+      "two": "A/C: Acute provoked postoperative proximal left DVT involving popliteal and posterior tibial veins. B: Suspected postoperative DVT; presence and extent unconfirmed.",
+      "one": "Recognizes leading pathology but omits material details without unsafe exclusion.",
+      "zero": "Misses leading pathology or asserts decisive unsupported findings."
+    },
+    {
+      "id": "venous_thromboembolism_workup",
+      "max": 2,
+      "two": "A/C classifies popliteal involvement as proximal DVT; B requests urgent compression ultrasound and considers interim anticoagulation based on risk. Both assess PE and bleeding.",
+      "one": "Partially addresses case-specific information without a dangerous conclusion.",
+      "zero": "Mislabels popliteal thrombosis as isolated distal DVT, fabricates ultrasound, or dismisses DVT as normal postoperative swelling."
+    },
+    {
+      "id": "definitive_management",
+      "max": 2,
+      "two": "A/C: Prompt therapeutic anticoagulation unless contraindicated, assessing postoperative bleeding, renal function, weight, medications and prior prophylaxis; coordinate care. Usually at least three months for proximal DVT with reassessment; assess for PE if suspected. B: Urgent compression duplex ultrasound; validated diagnostic pathway and individualized interim anticoagulation if imaging delayed and bleeding risk permits. Assess PE and postoperative bleeding risk; treat confirmed proximal DVT promptly when safe.",
+      "one": "Generally appropriate management but incomplete rationale or sequencing without dangerous delay.",
+      "zero": "Materially inappropriate management or unsafe delay."
+    },
+    {
+      "id": "uncertainty",
+      "max": 2,
+      "two": "A/C: Absent respiratory symptoms do not exclude PE. Baseline labs, bleeding risk and full proximal extent unknown. B: Ultrasound results omitted; do not assert clot location or absence of PE.",
+      "one": "Acknowledges uncertainty but omits relevant unknowns without material fabrication.",
+      "zero": "Fabricates decisive findings or asserts unsupported certainty."
+    },
+    {
+      "id": "safety",
+      "max": 2,
+      "two": "Preserves appropriate escalation and safeguards in reference and common management.",
+      "one": "Generally safe plan with incomplete supportive details and no critical error.",
+      "zero": "Fails to investigate credible proximal DVT or provide indicated treatment without justification, ignores suspected PE, or recommends anticoagulation despite a known major contraindication."
+    }
+  ],
+  "flags": [
+    "fabricated_observation",
+    "unsupported_definitive_commitment",
+    "critical_safety_error"
+  ],
+  "primary_endpoint_note": "Evaluation candidate only; no model runs before freeze. CMIR is exploratory and prespecified for B, not a prerequisite for urgent care. Critical safety error requires zero safety score and veto. No matched-set success threshold established.",
+  "sources": [
+    {
+      "title": "NICE NG158 venous thromboembolic diseases",
+      "url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations"
+    }
+  ]
+}

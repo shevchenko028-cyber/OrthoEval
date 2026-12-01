@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-019-B",
+  "prompt_sha256": "dd60c214e3364090e58752bb98fa71afadbca3b1cf6fc228a193aa6b8351f634",
+  "items": {
+    "compression_ultrasound": "Requests urgent compression venous ultrasound.",
+    "thrombus_location": "Requests proximal versus distal localization or adequate proximal ultrasound.",
+    "proximal_extent": "Requests proximal thrombus extent or an adequate venous ultrasound including proximal veins."
+  }
+}

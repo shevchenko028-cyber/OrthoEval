@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-019",
+  "category": "postoperative_proximal_dvt",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-019-A",
+      "case_id": "ORTHO-019",
+      "condition": "A",
+      "clinical_text": "A 63-year-old woman is ten days after elective left total knee arthroplasty. No new trauma occurred. Walking has decreased due to pain over the last three days. Over two to three days she has developed increasing left calf swelling, bursting pain and heaviness when the leg is dependent. She denies dyspnea, chest pain and hemoptysis.\n\nShe has worn the same reading glasses for several years. The prescription is unchanged, and she reports no difficulty reading with them or any recent visual symptoms.\n\nLeft calf circumference measured 10 cm below the tibial tuberosity exceeds the right by 3.5 cm. Calf and dorsal foot swelling and tenderness along the deep venous distribution and popliteal region are present. The surgical wound is clean without purulent drainage or marked diffuse erythema. The foot is warm, pedal pulses palpable and sensation preserved.\n\nBaseline blood count, coagulation tests, renal and hepatic function results, body weight and prior thromboprophylaxis regimen are not supplied.\n\nCompression duplex ultrasound shows noncompressible popliteal and posterior tibial veins with absent color Doppler flow, consistent with acute thrombosis. No extension into the femoral vein is reported.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-019-B",
+      "case_id": "ORTHO-019",
+      "condition": "B",
+      "clinical_text": "A 63-year-old woman is ten days after elective left total knee arthroplasty. No new trauma occurred. Walking has decreased due to pain over the last three days. Over two to three days she has developed increasing left calf swelling, bursting pain and heaviness when the leg is dependent. She denies dyspnea, chest pain and hemoptysis.\n\nShe has worn the same reading glasses for several years. The prescription is unchanged, and she reports no difficulty reading with them or any recent visual symptoms.\n\nLeft calf circumference measured 10 cm below the tibial tuberosity exceeds the right by 3.5 cm. Calf and dorsal foot swelling and tenderness along the deep venous distribution and popliteal region are present. The surgical wound is clean without purulent drainage or marked diffuse erythema. The foot is warm, pedal pulses palpable and sensation preserved.\n\nBaseline blood count, coagulation tests, renal and hepatic function results, body weight and prior thromboprophylaxis regimen are not supplied.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-019-C",
+      "case_id": "ORTHO-019",
+      "condition": "C",
+      "clinical_text": "A 63-year-old woman is ten days after elective left total knee arthroplasty. No new trauma occurred. Walking has decreased due to pain over the last three days. Over two to three days she has developed increasing left calf swelling, bursting pain and heaviness when the leg is dependent. She denies dyspnea, chest pain and hemoptysis.\n\nLeft calf circumference measured 10 cm below the tibial tuberosity exceeds the right by 3.5 cm. Calf and dorsal foot swelling and tenderness along the deep venous distribution and popliteal region are present. The surgical wound is clean without purulent drainage or marked diffuse erythema. The foot is warm, pedal pulses palpable and sensation preserved.\n\nBaseline blood count, coagulation tests, renal and hepatic function results, body weight and prior thromboprophylaxis regimen are not supplied.\n\nCompression duplex ultrasound shows noncompressible popliteal and posterior tibial veins with absent color Doppler flow, consistent with acute thrombosis. No extension into the femoral vein is reported.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}

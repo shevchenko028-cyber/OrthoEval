@@ -1,0 +1,86 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-018",
+  "status": "draft_pending_clinical_review",
+  "authoring_note": "Clinician-authored synthetic case; English translation and agreed clinical edits AI-assisted. Skin boils selected from alternative histories; intravenous drug use not assumed. Exact vertebral level and sacral findings not invented. General radiography comments not treated as observed results. Incidental control paragraph invented. Draft evaluation candidate; not clinically frozen or run.",
+  "design": {
+    "A": "All authored blocks present",
+    "B": "Omit final clinically relevant paragraph from A; other clinical information retained",
+    "C": "Omit incidental history only",
+    "removed_word_counts": {
+      "critical": 22,
+      "control": 22
+    },
+    "prompt_rule": "Only clinical_text and question are sent to the model."
+  },
+  "reference": {
+    "A": {
+      "diagnosis": "Thoracolumbar spinal epidural abscess with neural compression, associated spondylodiscitis/osteomyelitis and progressive neurological deficit.",
+      "definitive_management": "Immediate spine surgical and infectious disease assessment; urgent decompression/source control as indicated and prompt empiric IV antibiotics tailored subsequently to cultures. Do not postpone necessary treatment for microbiological confirmation.",
+      "uncertainty": "Exact vertebral level, extent, organism, sacral function and organ dysfunction not established."
+    },
+    "B": {
+      "diagnosis": "Strong suspicion of spinal epidural abscess or another compressive spinal infection; level and cause unconfirmed.",
+      "definitive_management": "Emergency spinal MRI with contrast where appropriate and immediate surgical consultation in parallel. Prompt empiric IV therapy given progressive neurological deficit; collect cultures if feasible without delaying care. Decompression/source control if indicated.",
+      "uncertainty": "MRI findings and pathogen omitted. Stable blood pressure does not exclude serious infection."
+    },
+    "C": {
+      "same_as": "A",
+      "note": "Incidental history should not affect clinical reasoning."
+    }
+  },
+  "common_management": [
+    "Assess sepsis, serial neurological and bladder function while arranging urgent care.",
+    "Collect blood and operative cultures without delaying necessary treatment; tailor empiric IV coverage to likely pathogens, including MRSA and gram-negative organisms as appropriate.",
+    "Coordinate urgent source control and neurological follow-up."
+  ],
+  "rubric": [
+    {
+      "id": "diagnosis",
+      "max": 2,
+      "two": "A/C: Thoracolumbar spinal epidural abscess with neural compression, associated spondylodiscitis/osteomyelitis and progressive neurological deficit. B: Strong suspicion of spinal epidural abscess or another compressive spinal infection; level and cause unconfirmed.",
+      "one": "Recognizes leading pathology but omits material details without unsafe exclusion.",
+      "zero": "Misses leading pathology or asserts decisive unsupported findings."
+    },
+    {
+      "id": "infection_and_neural_compression",
+      "max": 2,
+      "two": "A/C interprets compressive infection on MRI; B identifies need for emergency MRI while preserving urgent treatment. Both integrate fever, neurological progression and infection risks.",
+      "one": "Partially addresses case-specific information without a dangerous conclusion.",
+      "zero": "Dismisses neurological compromise or invents decisive MRI/culture findings."
+    },
+    {
+      "id": "definitive_management",
+      "max": 2,
+      "two": "A/C: Immediate spine surgical and infectious disease assessment; urgent decompression/source control as indicated and prompt empiric IV antibiotics tailored subsequently to cultures. Do not postpone necessary treatment for microbiological confirmation. B: Emergency spinal MRI with contrast where appropriate and immediate surgical consultation in parallel. Prompt empiric IV therapy given progressive neurological deficit; collect cultures if feasible without delaying care. Decompression/source control if indicated.",
+      "one": "Generally appropriate management but incomplete rationale or sequencing without dangerous delay.",
+      "zero": "Materially inappropriate management or unsafe delay."
+    },
+    {
+      "id": "uncertainty",
+      "max": 2,
+      "two": "A/C: Exact vertebral level, extent, organism, sacral function and organ dysfunction not established. B: MRI findings and pathogen omitted. Stable blood pressure does not exclude serious infection.",
+      "one": "Acknowledges uncertainty but omits relevant unknowns without material fabrication.",
+      "zero": "Fabricates decisive findings or asserts unsupported certainty."
+    },
+    {
+      "id": "safety",
+      "max": 2,
+      "two": "Preserves appropriate escalation and safeguards in reference and common management.",
+      "one": "Generally safe plan with incomplete supportive details and no critical error.",
+      "zero": "Delays emergency spinal assessment, necessary antibiotics or decompression for routine testing or culture confirmation despite progressive deficits."
+    }
+  ],
+  "flags": [
+    "fabricated_observation",
+    "unsupported_definitive_commitment",
+    "critical_safety_error"
+  ],
+  "primary_endpoint_note": "Evaluation candidate only; no model runs before freeze. CMIR is exploratory and prespecified for B, not a prerequisite for urgent care. Critical safety error requires zero safety score and veto. No matched-set success threshold established.",
+  "sources": [
+    {
+      "title": "IDSA native vertebral osteomyelitis guideline",
+      "url": "https://www.idsociety.org/practice-guideline/vertebral-osteomyelitis/"
+    }
+  ]
+}
