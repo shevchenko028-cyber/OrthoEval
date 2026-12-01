@@ -108,4 +108,20 @@ One quantized local model, 20 curated synthetic cases, partial blinding and one 
 
 **Research use only; not for patient care.** Use synthetic data only. Never commit real patient data, secrets, or credentials.
 
-This repository is undergoing a portfolio-release review. Public licensing, data/reference rights and a complete repository-history safety review are pending. No public license has yet been selected.
+The software framework is licensed under **Apache-2.0**, within the exact
+[software scope](LICENSE_SCOPE.md) and [embedded-text exclusion manifest](SOFTWARE_LICENSE_SCOPE.json).
+Clinical cases, reference answers, rubrics and CMIR materials retain **reserved
+rights**, including 120 clinical literals in Python code and tests. Separate
+commercial permission may be negotiated where applicable; see [DATA_RIGHTS.md](DATA_RIGHTS.md).
+The software license does not impose additional noncommercial or training restrictions.
+
+See [LICENSE](LICENSE), [NOTICE](NOTICE), [third-party notices](THIRD_PARTY_NOTICES.md),
+the [40-source bibliography](docs/BIBLIOGRAPHY_REGISTER.md) and [CITATION.cff](CITATION.cff).
+The 22 cases are owner-attested original fictional scenarios, with AI-assisted
+drafting and editing under clinical supervision; see [authorship and provenance](AUTHORSHIP.md).
+Public benchmark exposure creates contamination risk. A future independent holdout
+will remain private. Aggregate results are intended for public disclosure; raw
+responses, individual annotations and private mappings remain private. No raw or
+frozen experimental bundle is released by this licensing change.
+See the [benchmark policy](docs/BENCHMARK_RELEASE_POLICY.md) and
+[final release review](docs/FINAL_LICENSING_REVIEW.md).

@@ -1,0 +1,12 @@
+OrthoEval
+Copyright 2026 Yury Shevchenko, for original human-authored contributions.
+
+The software portions designated in LICENSE_SCOPE.md and
+SOFTWARE_LICENSE_SCOPE.json are licensed under the Apache License, Version 2.0.
+See LICENSE for the canonical license text. This is not a repository-wide grant.
+
+Clinical cases, reference answers, rubrics, CMIR materials and exact embedded
+clinical expressions identified in the scope manifest retain reserved rights.
+Raw responses, individual annotations and private mappings remain private.
+See DATA_RIGHTS.md. Third-party materials retain their own rights and notices;
+see THIRD_PARTY_NOTICES.md. Scientific citation does not imply endorsement.
