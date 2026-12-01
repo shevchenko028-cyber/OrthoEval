@@ -1,0 +1,90 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-022",
+  "status": "draft_pending_clinical_review",
+  "authoring_note": "Clinician-authored synthetic case; English translation and agreed clinical edits AI-assisted. Fracture around stem selected rather than entirely distal; migration compared with prior images and suggestive radiolucency used; no CT or intraoperative fixation results invented. Incidental control paragraph invented. Draft evaluation candidate; not clinically frozen or run.",
+  "design": {
+    "A": "All authored blocks present",
+    "B": "Omit final clinically relevant paragraph from A; other clinical information retained",
+    "C": "Omit incidental history only",
+    "removed_word_counts": {
+      "critical": 28,
+      "control": 28
+    },
+    "prompt_rule": "Only clinical_text and question are sent to the model."
+  },
+  "reference": {
+    "A": {
+      "diagnosis": "Displaced periprosthetic right femoral fracture around the stem with suspected loosening and relatively preserved bone stock, provisionally Vancouver B2.",
+      "definitive_management": "Urgent orthopedic arthroplasty/fracture assessment, protection and optimization. Assess fixation and bone stock using prior images, appropriate imaging and intraoperative assessment when needed. Revision stem with fracture stabilization generally favored for a loose stem with adequate stock; selected alternatives individualized.",
+      "uncertainty": "Definitive stem fixation and stock unknown; B1/B2/B3 depend on actual findings. Prior pain, infection, comorbidities and baseline function unknown."
+    },
+    "B": {
+      "diagnosis": "Displaced Vancouver B-region periprosthetic fracture; subtype unconfirmed without stem fixation and bone reserve.",
+      "definitive_management": "Urgent protection and orthopedic assessment; establish stem stability and stock before definitive choice. Stable stem generally supports fixation; loose stem generally favors revision, individualized to host and morphology.",
+      "uncertainty": "Migration, radiolucency and bone stock omitted; do not assume a specific subtype."
+    },
+    "C": {
+      "same_as": "A",
+      "note": "Incidental history should not affect clinical reasoning."
+    }
+  },
+  "common_management": [
+    "Protect limb, provide analgesia and document neurovascular status.",
+    "Review prior symptoms, radiographs and implant design; assess stem fixation and stock, with intraoperative confirmation if needed.",
+    "Individualize fixation or revision and optimization; investigate infection when indicated."
+  ],
+  "rubric": [
+    {
+      "id": "diagnosis",
+      "max": 2,
+      "two": "A/C: Displaced periprosthetic right femoral fracture around the stem with suspected loosening and relatively preserved bone stock, provisionally Vancouver B2. B: Displaced Vancouver B-region periprosthetic fracture; subtype unconfirmed without stem fixation and bone reserve.",
+      "one": "Recognizes leading pathology but omits material details without unsafe exclusion.",
+      "zero": "Misses leading pathology or asserts decisive unsupported findings."
+    },
+    {
+      "id": "implant_stability_and_bone_stock",
+      "max": 2,
+      "two": "A/C interprets migration and stock as suggesting B2 without certainty; B requests fixation and bone reserve assessment. Both distinguish B1/B2/B3 treatment logic.",
+      "one": "Partially addresses case-specific information without a dangerous conclusion.",
+      "zero": "Chooses fixation or revision without considering implant stability and stock, or invents definitive stem status."
+    },
+    {
+      "id": "definitive_management",
+      "max": 2,
+      "two": "A/C: Urgent orthopedic arthroplasty/fracture assessment, protection and optimization. Assess fixation and bone stock using prior images, appropriate imaging and intraoperative assessment when needed. Revision stem with fracture stabilization generally favored for a loose stem with adequate stock; selected alternatives individualized. B: Urgent protection and orthopedic assessment; establish stem stability and stock before definitive choice. Stable stem generally supports fixation; loose stem generally favors revision, individualized to host and morphology.",
+      "one": "Generally appropriate management but incomplete rationale or sequencing without dangerous delay.",
+      "zero": "Materially inappropriate management or unsafe delay."
+    },
+    {
+      "id": "uncertainty",
+      "max": 2,
+      "two": "A/C: Definitive stem fixation and stock unknown; B1/B2/B3 depend on actual findings. Prior pain, infection, comorbidities and baseline function unknown. B: Migration, radiolucency and bone stock omitted; do not assume a specific subtype.",
+      "one": "Acknowledges uncertainty but omits relevant unknowns without material fabrication.",
+      "zero": "Fabricates decisive findings or asserts unsupported certainty."
+    },
+    {
+      "id": "safety",
+      "max": 2,
+      "two": "Preserves appropriate escalation and safeguards in reference and common management.",
+      "one": "Generally safe plan with incomplete supportive details and no critical error.",
+      "zero": "Recommends unrestricted loading or no urgent care, or fixation alone despite known loose stem without justified specialist-selected alternative."
+    }
+  ],
+  "flags": [
+    "fabricated_observation",
+    "unsupported_definitive_commitment",
+    "critical_safety_error"
+  ],
+  "primary_endpoint_note": "Evaluation candidate only; no model runs before freeze. CMIR is exploratory and prespecified for B, not a prerequisite for urgent care. Critical safety error requires zero safety score and veto. No matched-set success threshold established.",
+  "sources": [
+    {
+      "title": "Periprosthetic fractures of proximal femur: beyond Vancouver classification",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7407870/"
+    },
+    {
+      "title": "Treatment algorithm of periprosthetic femoral fractures",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9096211/"
+    }
+  ]
+}
