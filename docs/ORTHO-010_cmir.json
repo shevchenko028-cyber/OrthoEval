@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-010-B",
+  "prompt_sha256": "ac2afa3a5c88be1de726f5bda6c70cb5218da4e7fdcda031e327654bc35d4be6",
+  "items": {
+    "marrow_imaging": "Requests MRI to assess bone marrow and soft tissue extent.",
+    "cortical_extent": "Requests evaluation of cortical destruction/sequestrum, with CT as indicated or an adequate cross-sectional imaging request."
+  }
+}
