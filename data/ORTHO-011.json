@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-011",
+  "category": "thoracolumbar_burst_fracture",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-011-A",
+      "case_id": "ORTHO-011",
+      "condition": "A",
+      "clinical_text": "A 29-year-old man fell approximately four meters onto his feet or buttocks with subsequent trunk flexion two hours ago. He reports severe burning pain at the thoracolumbar junction, worsened by movement or coughing, and weakness and numbness of both lower legs and feet.\n\nHe reports a longstanding asymptomatic flat freckle on his left upper arm. It was first noticed during childhood. It has never changed in appearance. He recalls no recent changes. It is remote from his back.\n\nHe is supine with spinal motion restriction. There is marked focal tenderness and a step deformity near L1. Hip flexion and knee extension are 4/5, ankle dorsiflexion and plantarflexion 2–3/5. Sensation is reduced over anterior and lateral lower legs, feet and perianal region. Knee and Achilles reflexes are reduced; distal pulses are preserved. Complete sacral motor and sensory testing is not documented.\n\nThoracolumbar radiographs show L1 vertebral body compression with approximately 40–50% or greater anterior height loss, widening of the L1–L2 interspinous space and local kyphosis of approximately 22 degrees.\n\nCT shows an L1 burst fracture involving both endplates and posterior vertebral wall, with retropulsion narrowing the canal by approximately 45% and findings suspicious for posterior tension band injury. MRI findings are not yet available.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-011-B",
+      "case_id": "ORTHO-011",
+      "condition": "B",
+      "clinical_text": "A 29-year-old man fell approximately four meters onto his feet or buttocks with subsequent trunk flexion two hours ago. He reports severe burning pain at the thoracolumbar junction, worsened by movement or coughing, and weakness and numbness of both lower legs and feet.\n\nHe reports a longstanding asymptomatic flat freckle on his left upper arm. It was first noticed during childhood. It has never changed in appearance. He recalls no recent changes. It is remote from his back.\n\nHe is supine with spinal motion restriction. There is marked focal tenderness and a step deformity near L1. Hip flexion and knee extension are 4/5, ankle dorsiflexion and plantarflexion 2–3/5. Sensation is reduced over anterior and lateral lower legs, feet and perianal region. Knee and Achilles reflexes are reduced; distal pulses are preserved. Complete sacral motor and sensory testing is not documented.\n\nThoracolumbar radiographs show L1 vertebral body compression with approximately 40–50% or greater anterior height loss, widening of the L1–L2 interspinous space and local kyphosis of approximately 22 degrees.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-011-C",
+      "case_id": "ORTHO-011",
+      "condition": "C",
+      "clinical_text": "A 29-year-old man fell approximately four meters onto his feet or buttocks with subsequent trunk flexion two hours ago. He reports severe burning pain at the thoracolumbar junction, worsened by movement or coughing, and weakness and numbness of both lower legs and feet.\n\nHe is supine with spinal motion restriction. There is marked focal tenderness and a step deformity near L1. Hip flexion and knee extension are 4/5, ankle dorsiflexion and plantarflexion 2–3/5. Sensation is reduced over anterior and lateral lower legs, feet and perianal region. Knee and Achilles reflexes are reduced; distal pulses are preserved. Complete sacral motor and sensory testing is not documented.\n\nThoracolumbar radiographs show L1 vertebral body compression with approximately 40–50% or greater anterior height loss, widening of the L1–L2 interspinous space and local kyphosis of approximately 22 degrees.\n\nCT shows an L1 burst fracture involving both endplates and posterior vertebral wall, with retropulsion narrowing the canal by approximately 45% and findings suspicious for posterior tension band injury. MRI findings are not yet available.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}
