@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-013-B",
+  "prompt_sha256": "65ee0704edd5052dc4b9b9330dfe627205b16d39bc07fab5d81a99b9e22f909e",
+  "items": {
+    "retraction": "Requests degree of tendon retraction.",
+    "muscle_atrophy": "Requests muscle atrophy or muscle quality assessment.",
+    "fatty_infiltration": "Requests fatty infiltration or Goutallier grading."
+  }
+}
