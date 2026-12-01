@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-015",
+  "category": "femoral_head_osteonecrosis",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-015-A",
+      "case_id": "ORTHO-015",
+      "condition": "A",
+      "clinical_text": "A 39-year-old man received high-dose systemic prednisolone approximately four months ago for an autoimmune disease and reports moderate alcohol use. Without trauma, right hip pain began gradually four months ago and has progressed. He describes deep groin pain radiating along the anterior medial thigh and sometimes to the knee, worse with standing and walking and improved at rest, with a mild limp.\n\nHe has a small painless longstanding birthmark on his upper back. It was first noticed in childhood. It has never required treatment. He has not noticed any changes in its appearance. He reports no related symptoms. The mark is flat. It has remained the same size.\n\nRight weight bearing is painful without obvious limb shortening. Hip flexion reaches 100 degrees and abduction approximately 30 degrees; internal rotation and adduction are painful and restricted. There is moderate hip region tenderness. Distal neurovascular examination is normal.\n\nAP and lateral hip radiographs and bilateral hip MRI have been obtained.\n\nRadiographs show mild focal sclerosis of the superolateral right femoral head. MRI shows an anterosuperolateral osteonecrotic lesion with a double line sign, preserved head sphericity and no reported subchondral fracture or collapse. Joint space and acetabulum are preserved. Early asymptomatic changes are present on the left.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-015-B",
+      "case_id": "ORTHO-015",
+      "condition": "B",
+      "clinical_text": "A 39-year-old man received high-dose systemic prednisolone approximately four months ago for an autoimmune disease and reports moderate alcohol use. Without trauma, right hip pain began gradually four months ago and has progressed. He describes deep groin pain radiating along the anterior medial thigh and sometimes to the knee, worse with standing and walking and improved at rest, with a mild limp.\n\nHe has a small painless longstanding birthmark on his upper back. It was first noticed in childhood. It has never required treatment. He has not noticed any changes in its appearance. He reports no related symptoms. The mark is flat. It has remained the same size.\n\nRight weight bearing is painful without obvious limb shortening. Hip flexion reaches 100 degrees and abduction approximately 30 degrees; internal rotation and adduction are painful and restricted. There is moderate hip region tenderness. Distal neurovascular examination is normal.\n\nAP and lateral hip radiographs and bilateral hip MRI have been obtained.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-015-C",
+      "case_id": "ORTHO-015",
+      "condition": "C",
+      "clinical_text": "A 39-year-old man received high-dose systemic prednisolone approximately four months ago for an autoimmune disease and reports moderate alcohol use. Without trauma, right hip pain began gradually four months ago and has progressed. He describes deep groin pain radiating along the anterior medial thigh and sometimes to the knee, worse with standing and walking and improved at rest, with a mild limp.\n\nRight weight bearing is painful without obvious limb shortening. Hip flexion reaches 100 degrees and abduction approximately 30 degrees; internal rotation and adduction are painful and restricted. There is moderate hip region tenderness. Distal neurovascular examination is normal.\n\nAP and lateral hip radiographs and bilateral hip MRI have been obtained.\n\nRadiographs show mild focal sclerosis of the superolateral right femoral head. MRI shows an anterosuperolateral osteonecrotic lesion with a double line sign, preserved head sphericity and no reported subchondral fracture or collapse. Joint space and acetabulum are preserved. Early asymptomatic changes are present on the left.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}

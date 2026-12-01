@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-017-B",
+  "prompt_sha256": "5e176acac675a18fc21c6a0ec1ffa9e27f5429fa0dfd4d001e6f6233cc21c986",
+  "items": {
+    "pelvic_morphology": "Recognizes missing pelvic ring morphology and requests rapid pelvic imaging when it will not delay hemorrhage resuscitation, or later definitive imaging once stable.",
+    "posterior_ring": "Identifies need to clarify posterior ring involvement for definitive stabilization, or an adequate later cross-sectional pelvic imaging request."
+  }
+}

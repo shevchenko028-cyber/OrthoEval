@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-015-B",
+  "prompt_sha256": "fc426c3893532c25f048dfd5b286a19de16d76f6f95c794b80f3cb9e8fb060ec",
+  "items": {
+    "imaging_stage": "Requests radiograph/MRI review to establish diagnosis and stage.",
+    "collapse_status": "Requests assessment of subchondral fracture or femoral head collapse.",
+    "lesion_extent": "Requests lesion size and location."
+  }
+}

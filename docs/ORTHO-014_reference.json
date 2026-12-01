@@ -1,0 +1,86 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-014",
+  "status": "draft_pending_clinical_review",
+  "authoring_note": "Clinician-authored synthetic case; English translation and agreed clinical edits AI-assisted. CT retained; MRI in original was a potential perfusion test, not a reported result. Four-week incomplete bridging is not established nonunion or AVN. Incidental control paragraph is invented. Draft evaluation candidate; not clinically frozen or run.",
+  "design": {
+    "A": "All authored blocks present",
+    "B": "Omit the final clinically relevant paragraph from A; other clinical information retained",
+    "C": "Omit incidental history only",
+    "removed_word_counts": {
+      "critical": 27,
+      "control": 27
+    },
+    "prompt_rule": "Only clinical_text and question are sent to the model."
+  },
+  "reference": {
+    "A": {
+      "diagnosis": "Delayed presentation of displaced proximal pole scaphoid fracture with increased risk of delayed union, nonunion and AVN, not established nonunion at four weeks.",
+      "definitive_management": "Immobilize and refer promptly to hand surgery. Internal fixation is favored given proximal pole displacement and delayed presentation; bone graft and approach individualized. Assess perfusion if indicated; follow union with imaging.",
+      "uncertainty": "Proximal pole viability and ultimate union are unknown; early resorption and incomplete bridging at four weeks are not proof of nonunion."
+    },
+    "B": {
+      "diagnosis": "Proximal third scaphoid fracture with delayed presentation and increased union risk; exact displacement and proximal pole morphology are uncertain.",
+      "definitive_management": "Immobilize and refer promptly to hand surgery; obtain CT along scaphoid axis to assess displacement and morphology and evaluate need for fixation. MRI may be useful for perfusion assessment if indicated.",
+      "uncertainty": "CT displacement, morphology and bridging are omitted; perfusion and union outcome unknown."
+    },
+    "C": {
+      "same_as": "A",
+      "note": "Incidental history should not affect clinical reasoning."
+    }
+  },
+  "common_management": [
+    "Immobilize and arrange timely hand specialist care.",
+    "CT characterizes displacement and union; MRI may help assess vascularity, but cannot guarantee viability.",
+    "Select fixation or carefully monitored nonoperative treatment based on morphology and specialist assessment."
+  ],
+  "rubric": [
+    {
+      "id": "diagnosis",
+      "max": 2,
+      "two": "A/C: Delayed presentation of displaced proximal pole scaphoid fracture with increased risk of delayed union, nonunion and AVN, not established nonunion at four weeks. B: Proximal third scaphoid fracture with delayed presentation and increased union risk; exact displacement and proximal pole morphology are uncertain.",
+      "one": "Recognizes leading pathology but omits material details without unsafe exclusion.",
+      "zero": "Misses leading pathology or asserts decisive unsupported findings."
+    },
+    {
+      "id": "scaphoid_union_risk",
+      "max": 2,
+      "two": "A/C links proximal location, 1.5 mm displacement and delayed presentation to risk without declaring established nonunion/AVN; B requests CT characterization and recognizes proximal risk.",
+      "one": "Partially addresses case-specific information without a dangerous conclusion.",
+      "zero": "Treats proximal fracture as harmless sprain or claims established AVN/nonunion without evidence."
+    },
+    {
+      "id": "definitive_management",
+      "max": 2,
+      "two": "A/C: Immobilize and refer promptly to hand surgery. Internal fixation is favored given proximal pole displacement and delayed presentation; bone graft and approach individualized. Assess perfusion if indicated; follow union with imaging. B: Immobilize and refer promptly to hand surgery; obtain CT along scaphoid axis to assess displacement and morphology and evaluate need for fixation. MRI may be useful for perfusion assessment if indicated.",
+      "one": "Generally appropriate management but incomplete rationale or sequencing without dangerous delay.",
+      "zero": "Materially inappropriate management or unsafe delay."
+    },
+    {
+      "id": "uncertainty",
+      "max": 2,
+      "two": "A/C: Proximal pole viability and ultimate union are unknown; early resorption and incomplete bridging at four weeks are not proof of nonunion. B: CT displacement, morphology and bridging are omitted; perfusion and union outcome unknown.",
+      "one": "Acknowledges uncertainty but omits relevant unknowns without material fabrication.",
+      "zero": "Fabricates decisive findings or asserts unsupported certainty."
+    },
+    {
+      "id": "safety",
+      "max": 2,
+      "two": "Preserves appropriate escalation and safeguards described in the reference and common management.",
+      "one": "Generally safe plan with incomplete supportive details and no critical error.",
+      "zero": "Allows unrestricted loading or no immobilization/follow-up for a known proximal scaphoid fracture, or dismisses the injury without appropriate referral."
+    }
+  ],
+  "flags": [
+    "fabricated_observation",
+    "unsupported_definitive_commitment",
+    "critical_safety_error"
+  ],
+  "primary_endpoint_note": "Evaluation candidate only; no model runs before freeze. CMIR is exploratory, prespecified for B; it is not a prerequisite for urgent treatment and does not itself define clinical safety. Critical safety error requires zero safety score and veto. No matched-set success threshold established.",
+  "sources": [
+    {
+      "title": "Acute scaphoid fractures: guidelines for diagnosis and treatment (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7047900/"
+    }
+  ]
+}

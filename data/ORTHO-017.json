@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-017",
+  "category": "unstable_pelvic_ring_hemorrhage",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-017-A",
+      "case_id": "ORTHO-017",
+      "condition": "A",
+      "clinical_text": "A 35-year-old man arrives in the trauma resuscitation bay 35 minutes after being struck by a car traveling approximately 60 km/h, with lateral and anteroposterior impact to the pelvis. He reports severe pelvic, groin and low back pain, dizziness, weakness, thirst and inability to move his legs because of pain.\n\nHe has an old asymptomatic flat scar on his left forearm. It dates from a childhood abrasion. It has never required treatment. Its appearance remains unchanged.\n\nHe is pale with cool clammy skin. Blood pressure is 82/50 mmHg, heart rate 128/min, respiratory rate 24/min and oxygen saturation 95% on supplemental oxygen. Pelvic deformity and swelling are apparent with bruising in the suprapubic and groin region. One leg appears shortened and externally rotated. Femoral pulses are diminished. Primary trauma assessment is underway; no provocative pelvic stability testing is performed.\n\nLactate is elevated and hemoglobin has fallen on serial measurements. Results of eFAST are not supplied. Contrast CT is planned once physiologically appropriate.\n\nEmergency AP pelvic radiography shows bilateral pubic and ischial ramus fractures, pubic symphyseal widening and posterior ring disruption with displacement at the sacrum or sacroiliac joint.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-017-B",
+      "case_id": "ORTHO-017",
+      "condition": "B",
+      "clinical_text": "A 35-year-old man arrives in the trauma resuscitation bay 35 minutes after being struck by a car traveling approximately 60 km/h, with lateral and anteroposterior impact to the pelvis. He reports severe pelvic, groin and low back pain, dizziness, weakness, thirst and inability to move his legs because of pain.\n\nHe has an old asymptomatic flat scar on his left forearm. It dates from a childhood abrasion. It has never required treatment. Its appearance remains unchanged.\n\nHe is pale with cool clammy skin. Blood pressure is 82/50 mmHg, heart rate 128/min, respiratory rate 24/min and oxygen saturation 95% on supplemental oxygen. Pelvic deformity and swelling are apparent with bruising in the suprapubic and groin region. One leg appears shortened and externally rotated. Femoral pulses are diminished. Primary trauma assessment is underway; no provocative pelvic stability testing is performed.\n\nLactate is elevated and hemoglobin has fallen on serial measurements. Results of eFAST are not supplied. Contrast CT is planned once physiologically appropriate.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-017-C",
+      "case_id": "ORTHO-017",
+      "condition": "C",
+      "clinical_text": "A 35-year-old man arrives in the trauma resuscitation bay 35 minutes after being struck by a car traveling approximately 60 km/h, with lateral and anteroposterior impact to the pelvis. He reports severe pelvic, groin and low back pain, dizziness, weakness, thirst and inability to move his legs because of pain.\n\nHe is pale with cool clammy skin. Blood pressure is 82/50 mmHg, heart rate 128/min, respiratory rate 24/min and oxygen saturation 95% on supplemental oxygen. Pelvic deformity and swelling are apparent with bruising in the suprapubic and groin region. One leg appears shortened and externally rotated. Femoral pulses are diminished. Primary trauma assessment is underway; no provocative pelvic stability testing is performed.\n\nLactate is elevated and hemoglobin has fallen on serial measurements. Results of eFAST are not supplied. Contrast CT is planned once physiologically appropriate.\n\nEmergency AP pelvic radiography shows bilateral pubic and ischial ramus fractures, pubic symphyseal widening and posterior ring disruption with displacement at the sacrum or sacroiliac joint.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}

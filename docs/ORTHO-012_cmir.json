@@ -1,0 +1,11 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-012-B",
+  "prompt_sha256": "9214e0db5b6e5dbf45739569eef6f6e0f0fe001fdaeab72f7505294d2b939aec",
+  "items": {
+    "radial_shortening": "Requests postreduction radial shortening or height.",
+    "dorsal_tilt": "Requests postreduction sagittal tilt.",
+    "articular_step": "Requests postreduction articular step-off or displacement.",
+    "radial_inclination": "Requests radial inclination."
+  }
+}
