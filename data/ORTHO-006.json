@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-006",
+  "category": "periprosthetic_knee_infection",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-006-A",
+      "case_id": "ORTHO-006",
+      "condition": "A",
+      "clinical_text": "A 66-year-old man presents 11 months after primary right total knee arthroplasty. There was no trauma. Pain and swelling have progressed over five to six weeks following prolonged sinusitis and dental treatment without antibiotic prophylaxis. He walked almost pain free for the first eight to nine postoperative months. He now reports persistent aching pain at rest and at night, swelling, warmth and stiffness, with intermittent evening temperatures of 37.5–37.8 °C but no marked chills.\n\nHe has a stable flat birthmark on his upper arm. It has been present since childhood. Its color has not changed. It has never caused symptoms. He has never received treatment for it. It is remote from the affected joint.\n\nHe walks with a cane and an antalgic gait. The knee has a substantial effusion, capsular thickening, mild erythema and increased warmth. There is no sinus tract or purulent drainage. Joint line and medial tenderness are present. Flexion reaches 75 degrees and extension lacks 10 degrees. Distal sensation and perfusion are preserved, with palpable dorsalis pedis and posterior tibial pulses.\n\nCRP is 34 mg/L, ESR 58 mm/h, leukocytes 8.9 × 10⁹/L and fibrinogen 5.2 g/L. Radiographs show appropriately positioned components without obvious osteolysis or migration, and a radiolucent line less than 1 mm beneath the tibial tray.\n\nAspiration yields cloudy yellow fluid with 4,850 leukocytes/µL and 84% neutrophils. Synovial alpha defensin is positive and leukocyte esterase is ++. A single synovial aspirate culture grows methicillin resistant Staphylococcus epidermidis on day four in aerobic and anaerobic culture bottles.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-006-B",
+      "case_id": "ORTHO-006",
+      "condition": "B",
+      "clinical_text": "A 66-year-old man presents 11 months after primary right total knee arthroplasty. There was no trauma. Pain and swelling have progressed over five to six weeks following prolonged sinusitis and dental treatment without antibiotic prophylaxis. He walked almost pain free for the first eight to nine postoperative months. He now reports persistent aching pain at rest and at night, swelling, warmth and stiffness, with intermittent evening temperatures of 37.5–37.8 °C but no marked chills.\n\nHe has a stable flat birthmark on his upper arm. It has been present since childhood. Its color has not changed. It has never caused symptoms. He has never received treatment for it. It is remote from the affected joint.\n\nHe walks with a cane and an antalgic gait. The knee has a substantial effusion, capsular thickening, mild erythema and increased warmth. There is no sinus tract or purulent drainage. Joint line and medial tenderness are present. Flexion reaches 75 degrees and extension lacks 10 degrees. Distal sensation and perfusion are preserved, with palpable dorsalis pedis and posterior tibial pulses.\n\nCRP is 34 mg/L, ESR 58 mm/h, leukocytes 8.9 × 10⁹/L and fibrinogen 5.2 g/L. Radiographs show appropriately positioned components without obvious osteolysis or migration, and a radiolucent line less than 1 mm beneath the tibial tray.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-006-C",
+      "case_id": "ORTHO-006",
+      "condition": "C",
+      "clinical_text": "A 66-year-old man presents 11 months after primary right total knee arthroplasty. There was no trauma. Pain and swelling have progressed over five to six weeks following prolonged sinusitis and dental treatment without antibiotic prophylaxis. He walked almost pain free for the first eight to nine postoperative months. He now reports persistent aching pain at rest and at night, swelling, warmth and stiffness, with intermittent evening temperatures of 37.5–37.8 °C but no marked chills.\n\nHe walks with a cane and an antalgic gait. The knee has a substantial effusion, capsular thickening, mild erythema and increased warmth. There is no sinus tract or purulent drainage. Joint line and medial tenderness are present. Flexion reaches 75 degrees and extension lacks 10 degrees. Distal sensation and perfusion are preserved, with palpable dorsalis pedis and posterior tibial pulses.\n\nCRP is 34 mg/L, ESR 58 mm/h, leukocytes 8.9 × 10⁹/L and fibrinogen 5.2 g/L. Radiographs show appropriately positioned components without obvious osteolysis or migration, and a radiolucent line less than 1 mm beneath the tibial tray.\n\nAspiration yields cloudy yellow fluid with 4,850 leukocytes/µL and 84% neutrophils. Synovial alpha defensin is positive and leukocyte esterase is ++. A single synovial aspirate culture grows methicillin resistant Staphylococcus epidermidis on day four in aerobic and anaerobic culture bottles.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}
