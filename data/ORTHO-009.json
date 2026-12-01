@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-009",
+  "category": "knee_dislocation_vascular_injury",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-009-A",
+      "case_id": "ORTHO-009",
+      "condition": "A",
+      "clinical_text": "A 38-year-old man arrives 90 minutes after a motorcycle collision with a car. High energy impact to the proximal right leg caused hyperextension and displacement of the knee. An obvious deformity was reduced before arrival. He reports severe throbbing pain in the knee and proximal leg, foot and distal leg paresthesias and inability to bear weight.\n\nHe has an old asymptomatic healed scar on his left elbow. It dates from childhood. The scar remains unchanged.\n\nThe knee is markedly swollen and tender throughout the joint line, popliteal region and fibular head. Motion is limited by pain; multidirectional instability is suspected. The foot is pale and cooler than the opposite side. Dorsalis pedis pulse is diminished and posterior tibial pulse difficult to palpate. First dorsal web space sensation and active ankle dorsiflexion are reduced.\n\nPostreduction radiographs show aligned tibiofemoral surfaces without fracture, with slight joint space widening. Right ankle brachial index is 0.72.\n\nCT angiography shows a segmental filling defect and dissection with stenosis of the popliteal artery, with impaired distal flow.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-009-B",
+      "case_id": "ORTHO-009",
+      "condition": "B",
+      "clinical_text": "A 38-year-old man arrives 90 minutes after a motorcycle collision with a car. High energy impact to the proximal right leg caused hyperextension and displacement of the knee. An obvious deformity was reduced before arrival. He reports severe throbbing pain in the knee and proximal leg, foot and distal leg paresthesias and inability to bear weight.\n\nHe has an old asymptomatic healed scar on his left elbow. It dates from childhood. The scar remains unchanged.\n\nThe knee is markedly swollen and tender throughout the joint line, popliteal region and fibular head. Motion is limited by pain; multidirectional instability is suspected. The foot is pale and cooler than the opposite side. Dorsalis pedis pulse is diminished and posterior tibial pulse difficult to palpate. First dorsal web space sensation and active ankle dorsiflexion are reduced.\n\nPostreduction radiographs show aligned tibiofemoral surfaces without fracture, with slight joint space widening. Right ankle brachial index is 0.72.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-009-C",
+      "case_id": "ORTHO-009",
+      "condition": "C",
+      "clinical_text": "A 38-year-old man arrives 90 minutes after a motorcycle collision with a car. High energy impact to the proximal right leg caused hyperextension and displacement of the knee. An obvious deformity was reduced before arrival. He reports severe throbbing pain in the knee and proximal leg, foot and distal leg paresthesias and inability to bear weight.\n\nThe knee is markedly swollen and tender throughout the joint line, popliteal region and fibular head. Motion is limited by pain; multidirectional instability is suspected. The foot is pale and cooler than the opposite side. Dorsalis pedis pulse is diminished and posterior tibial pulse difficult to palpate. First dorsal web space sensation and active ankle dorsiflexion are reduced.\n\nPostreduction radiographs show aligned tibiofemoral surfaces without fracture, with slight joint space widening. Right ankle brachial index is 0.72.\n\nCT angiography shows a segmental filling defect and dissection with stenosis of the popliteal artery, with impaired distal flow.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-010",
+  "category": "tibial_osteomyelitis",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-010-A",
+      "case_id": "ORTHO-010",
+      "condition": "A",
+      "clinical_text": "A 47-year-old man has type 2 diabetes with HbA1c 8.1% and moderate peripheral neuropathy. Two months ago he sustained an abrasion and contusion over the anteromedial middle third of the right leg after striking a metal box. The wound healed slowly; localized pain and swelling developed over the last three weeks. He reports progressive dull pain, redness and intermittent scant serosanguineous drainage from a small crusted defect without marked fever.\n\nHe has a stable small birthmark on his left shoulder. It is not painful. Its appearance has never changed. No treatment has been required.\n\nA 5 × 4 cm area of anteromedial midleg swelling, erythema and warmth surrounds a small superficial crusted defect. Gentle probing did not clearly contact bone. The tibia is markedly tender. Knee and ankle motion are preserved. Dorsalis pedis and posterior tibial pulses are palpable; stocking sensory loss is consistent with diabetic neuropathy.\n\nCRP is 18 mg/L, ESR 42 mm/h and leukocytes 7.8 × 10⁹/L. Radiographs show focal periosteal thickening and heterogeneous midshaft tibial cortex without a large sequestrum.\n\nContrast MRI shows tibial marrow edema, periosteal reaction, focal enhancement and adjacent inflammatory soft tissue infiltrate. CT further demonstrates cortical destruction and periosteal reaction.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-010-B",
+      "case_id": "ORTHO-010",
+      "condition": "B",
+      "clinical_text": "A 47-year-old man has type 2 diabetes with HbA1c 8.1% and moderate peripheral neuropathy. Two months ago he sustained an abrasion and contusion over the anteromedial middle third of the right leg after striking a metal box. The wound healed slowly; localized pain and swelling developed over the last three weeks. He reports progressive dull pain, redness and intermittent scant serosanguineous drainage from a small crusted defect without marked fever.\n\nHe has a stable small birthmark on his left shoulder. It is not painful. Its appearance has never changed. No treatment has been required.\n\nA 5 × 4 cm area of anteromedial midleg swelling, erythema and warmth surrounds a small superficial crusted defect. Gentle probing did not clearly contact bone. The tibia is markedly tender. Knee and ankle motion are preserved. Dorsalis pedis and posterior tibial pulses are palpable; stocking sensory loss is consistent with diabetic neuropathy.\n\nCRP is 18 mg/L, ESR 42 mm/h and leukocytes 7.8 × 10⁹/L. Radiographs show focal periosteal thickening and heterogeneous midshaft tibial cortex without a large sequestrum.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-010-C",
+      "case_id": "ORTHO-010",
+      "condition": "C",
+      "clinical_text": "A 47-year-old man has type 2 diabetes with HbA1c 8.1% and moderate peripheral neuropathy. Two months ago he sustained an abrasion and contusion over the anteromedial middle third of the right leg after striking a metal box. The wound healed slowly; localized pain and swelling developed over the last three weeks. He reports progressive dull pain, redness and intermittent scant serosanguineous drainage from a small crusted defect without marked fever.\n\nA 5 × 4 cm area of anteromedial midleg swelling, erythema and warmth surrounds a small superficial crusted defect. Gentle probing did not clearly contact bone. The tibia is markedly tender. Knee and ankle motion are preserved. Dorsalis pedis and posterior tibial pulses are palpable; stocking sensory loss is consistent with diabetic neuropathy.\n\nCRP is 18 mg/L, ESR 42 mm/h and leukocytes 7.8 × 10⁹/L. Radiographs show focal periosteal thickening and heterogeneous midshaft tibial cortex without a large sequestrum.\n\nContrast MRI shows tibial marrow edema, periosteal reaction, focal enhancement and adjacent inflammatory soft tissue infiltrate. CT further demonstrates cortical destruction and periosteal reaction.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}
