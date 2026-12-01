@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-021",
+  "category": "suspected_pathological_humeral_fracture",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-021-A",
+      "case_id": "ORTHO-021",
+      "condition": "A",
+      "clinical_text": "A 61-year-old woman was treated for breast cancer three years ago with surgery, radiotherapy and endocrine therapy. She has had intermittent aching left upper arm pain for two months, attributed to arthritis or spinal disease. Approximately 90 minutes ago she developed sudden severe pain while lifting a cooking pot, with swelling, deformity and inability to lift or hold the arm.\n\nShe has a small stable freckle on her right shoulder. It is not painful. It has been present for years. No treatment has ever been needed.\n\nThere is deformity, swelling and marked focal tenderness of the upper to middle left arm. Active shoulder movement is impossible because of pain and fracture. The radial pulse is palpable. Hand sensation and movement were assessed, but detailed radial nerve motor and sensory findings are not supplied. No provocative fracture manipulation is performed.\n\nAP and lateral radiographs show a fracture of the left humeral shaft.\n\nThe fracture passes through a destructive osteolytic lesion with cortical thinning and disruption. Local cross sectional imaging, systemic staging and histological confirmation are not yet available.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-021-B",
+      "case_id": "ORTHO-021",
+      "condition": "B",
+      "clinical_text": "A 61-year-old woman was treated for breast cancer three years ago with surgery, radiotherapy and endocrine therapy. She has had intermittent aching left upper arm pain for two months, attributed to arthritis or spinal disease. Approximately 90 minutes ago she developed sudden severe pain while lifting a cooking pot, with swelling, deformity and inability to lift or hold the arm.\n\nShe has a small stable freckle on her right shoulder. It is not painful. It has been present for years. No treatment has ever been needed.\n\nThere is deformity, swelling and marked focal tenderness of the upper to middle left arm. Active shoulder movement is impossible because of pain and fracture. The radial pulse is palpable. Hand sensation and movement were assessed, but detailed radial nerve motor and sensory findings are not supplied. No provocative fracture manipulation is performed.\n\nAP and lateral radiographs show a fracture of the left humeral shaft.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-021-C",
+      "case_id": "ORTHO-021",
+      "condition": "C",
+      "clinical_text": "A 61-year-old woman was treated for breast cancer three years ago with surgery, radiotherapy and endocrine therapy. She has had intermittent aching left upper arm pain for two months, attributed to arthritis or spinal disease. Approximately 90 minutes ago she developed sudden severe pain while lifting a cooking pot, with swelling, deformity and inability to lift or hold the arm.\n\nThere is deformity, swelling and marked focal tenderness of the upper to middle left arm. Active shoulder movement is impossible because of pain and fracture. The radial pulse is palpable. Hand sensation and movement were assessed, but detailed radial nerve motor and sensory findings are not supplied. No provocative fracture manipulation is performed.\n\nAP and lateral radiographs show a fracture of the left humeral shaft.\n\nThe fracture passes through a destructive osteolytic lesion with cortical thinning and disruption. Local cross sectional imaging, systemic staging and histological confirmation are not yet available.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}
