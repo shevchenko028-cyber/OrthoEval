@@ -96,3 +96,5 @@ and research-methodology assistance are AI-assisted. No public license has
 been selected. This is an in-development portfolio repository.
 
 The [Core v0.6 evaluation plan](docs/EVALUATION_PLAN_V06.md) prepares a pinned, randomized plan using local model metadata only. It does not authorize inference.
+
+The [Core v0.6 evaluation runner preflight](docs/EVALUATION_RUNNER_V06.md) checks the pinned plan and live local model metadata without generation. The execution API is tested with fixtures; public execution is not enabled yet.
