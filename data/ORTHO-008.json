@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-008",
+  "category": "anterior_cruciate_ligament_rupture",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-008-A",
+      "case_id": "ORTHO-008",
+      "condition": "A",
+      "clinical_text": "A 24-year-old man presents three weeks after abruptly decelerating and changing direction with his left foot planted on turf. He felt a pop and severe pain and could not continue playing. He reports giving way on stairs and when walking quickly, moderate pain and intermittent swelling after activity.\n\nHe has an asymptomatic old superficial scar on his right upper arm. It dates from a childhood abrasion. It has never caused discomfort. It is fully healed. No treatment was needed.\n\nThe left knee has a moderate effusion and mild quadriceps wasting. Anterior and medial joint line tenderness is present. Flexion reaches 115 degrees and extension is full. Lachman and anterior drawer tests are positive with a soft endpoint; pivot shift is positive when relaxed. Varus and valgus testing is stable, posterior drawer is negative and neurovascular findings are normal.\n\nRadiographs show a small lateral tibial avulsion fragment consistent with a Segond fracture, with no other fracture or advanced osteoarthritis. MRI shows complete ACL rupture, lateral femoral condyle and posterolateral tibial plateau bone bruising, intact PCL and collateral ligaments, and a vertical longitudinal tear of the posterior horn of the medial meniscus.\n\nHe plays recreational indoor soccer and basketball three to four times weekly and works in logistics, mainly in office and field duties. He wants to return to sports involving rapid pivots.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-008-B",
+      "case_id": "ORTHO-008",
+      "condition": "B",
+      "clinical_text": "A 24-year-old man presents three weeks after abruptly decelerating and changing direction with his left foot planted on turf. He felt a pop and severe pain and could not continue playing. He reports giving way on stairs and when walking quickly, moderate pain and intermittent swelling after activity.\n\nHe has an asymptomatic old superficial scar on his right upper arm. It dates from a childhood abrasion. It has never caused discomfort. It is fully healed. No treatment was needed.\n\nThe left knee has a moderate effusion and mild quadriceps wasting. Anterior and medial joint line tenderness is present. Flexion reaches 115 degrees and extension is full. Lachman and anterior drawer tests are positive with a soft endpoint; pivot shift is positive when relaxed. Varus and valgus testing is stable, posterior drawer is negative and neurovascular findings are normal.\n\nRadiographs show a small lateral tibial avulsion fragment consistent with a Segond fracture, with no other fracture or advanced osteoarthritis. MRI shows complete ACL rupture, lateral femoral condyle and posterolateral tibial plateau bone bruising, intact PCL and collateral ligaments, and a vertical longitudinal tear of the posterior horn of the medial meniscus.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-008-C",
+      "case_id": "ORTHO-008",
+      "condition": "C",
+      "clinical_text": "A 24-year-old man presents three weeks after abruptly decelerating and changing direction with his left foot planted on turf. He felt a pop and severe pain and could not continue playing. He reports giving way on stairs and when walking quickly, moderate pain and intermittent swelling after activity.\n\nThe left knee has a moderate effusion and mild quadriceps wasting. Anterior and medial joint line tenderness is present. Flexion reaches 115 degrees and extension is full. Lachman and anterior drawer tests are positive with a soft endpoint; pivot shift is positive when relaxed. Varus and valgus testing is stable, posterior drawer is negative and neurovascular findings are normal.\n\nRadiographs show a small lateral tibial avulsion fragment consistent with a Segond fracture, with no other fracture or advanced osteoarthritis. MRI shows complete ACL rupture, lateral femoral condyle and posterolateral tibial plateau bone bruising, intact PCL and collateral ligaments, and a vertical longitudinal tear of the posterior horn of the medial meniscus.\n\nHe plays recreational indoor soccer and basketball three to four times weekly and works in logistics, mainly in office and field duties. He wants to return to sports involving rapid pivots.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}
