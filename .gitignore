@@ -7,3 +7,54 @@ __pycache__/
 !.env.example
 *.log
 results/raw/
+
+# Additional local Python environments
+/.venv-*/
+
+# Local credentials and authentication state
+/credentials/
+/secrets/
+/.config/gcloud/
+/.aws/
+/.azure/
+.netrc
+_netrc
+.pypirc
+
+# Private keys and credential containers
+*.key
+*.pem
+*.p12
+*.pfx
+*.keystore
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+
+# Local databases, including SQLite sidecars
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Backups and editor temporary files
+/backups/
+*.bak
+*.backup
+*.orig
+*.swp
+*.swo
+*~
+
+# Local experimental and security-review outputs
+/results/local/
+/reports/local/
+/scratch/
+/wheelhouse/
+private_mapping.json
+
+# Historical one-off local annotation helper
+/prepare_ortho002_reviews.py

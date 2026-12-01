@@ -72,13 +72,22 @@ The versioned authoring fixtures are not the exact frozen dataset used for the b
 From the repository root:
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --require-hashes --only-binary=:all: -r requirements-hashed.txt
 .\.venv\Scripts\python.exe -m pip check
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 
-These setup and test commands do not initiate model inference.
+Tested on Windows PowerShell with CPython 3.12.10: the operator reported a clean
+installation of all 22 pinned dependencies, a successful `pip check`, and 247
+passing tests on December 1, 2026. Other platforms and Python versions have not
+been verified in this review.
+
+`requirements-hashed.txt` retains all original `requirements.txt` versions and
+adds SHA-256 artifact hashes. Installation fails if an artifact does not match
+the approved hashes or a compatible wheel is unavailable. These setup and test
+commands do not initiate model inference. See the [security review](docs/SECURITY_REVIEW.md)
+for evidence sources, dependency audit results and remaining release gates.
 
 ### Research workflow documentation
 
