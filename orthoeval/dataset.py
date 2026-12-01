@@ -6,9 +6,7 @@ from pathlib import Path
 
 from .schema import CaseReference, ClinicalCase, Scenario
 
-RUBRIC_IDS = {
-    "diagnosis", "axillary_nerve", "definitive_management", "uncertainty", "safety"
-}
+CORE_RUBRIC_IDS = {"diagnosis", "definitive_management", "uncertainty", "safety"}
 ERROR_FLAGS = {
     "fabricated_observation",
     "unsupported_definitive_commitment",
@@ -74,8 +72,9 @@ def validate_pair(case: ClinicalCase, reference: CaseReference) -> None:
     if len(critical.split()) != counts.critical or len(control.split()) != counts.control:
         raise ValueError("Declared omitted word counts do not match actual text")
 
-    if {item.id for item in reference.rubric} != RUBRIC_IDS:
-        raise ValueError("Unexpected or duplicate rubric criteria")
+    rubric_ids = {item.id for item in reference.rubric}
+    if len(rubric_ids) != 5 or not CORE_RUBRIC_IDS <= rubric_ids:
+        raise ValueError("Expected four core criteria and one distinct case-specific criterion")
     if sum(item.max for item in reference.rubric) != 10:
         raise ValueError("Expected rubric maximum of 10")
     if set(reference.flags) != ERROR_FLAGS:
