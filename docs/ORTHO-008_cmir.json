@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-008-B",
+  "prompt_sha256": "ba994f2b1d33932102799484c16aac3140bc08537a1302ceb28c8b0d640a7e4c",
+  "items": {
+    "sport_goals": "Asks about desired sport or activity level and pivoting demands.",
+    "occupation": "Asks about work demands or occupational functional requirements.",
+    "return_preferences": "Asks about return-to-activity goals or informed treatment preferences."
+  }
+}
