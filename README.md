@@ -50,6 +50,8 @@ ORTHO-004 is a draft evaluation candidate for suspected or MRI-confirmed incompl
 
 ORTHO-005 is a draft evaluation candidate for an occult nondisplaced femoral neck fracture (37 vs 37 omitted words). Negative initial radiographs remain in all variants; B removes both CT and MRI findings. Protective loading and urgent investigation are expected despite negative radiographs, with definitive management individualized after fracture confirmation. Its three overlapping CMIR items allow credit for clinically adequate advanced imaging requests.
 
+ORTHO-006–011 are draft evaluation candidates covering chronic knee PJI, unstable ankle fracture, ACL rupture, reduced knee dislocation with vascular injury, suspected tibial osteomyelitis and thoracolumbar burst fracture. All have matched single-paragraph word-count omissions and prespecified exploratory CMIR specifications. The original MRI description in ORTHO-011 is an indication for further evaluation, not a completed MRI report; no findings are invented. See [Batch 1 notes](docs/EVALUATION_BATCH1.md) for details.
+
 Version 0.1 expects one intact paragraph removed in B and a different one
 in C. The 10-point rubric contains four common criteria (diagnosis,
 definitive management, uncertainty, safety) and one case-specific criterion.
