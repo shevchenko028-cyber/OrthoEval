@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-016-B",
+  "prompt_sha256": "4dce3173f3454f0009353c8910db2889e6a21a6f01a74651e57068c321566f99",
+  "items": {
+    "neutral_gap": "Requests tendon gap measurement in neutral or dynamic ultrasound characterization.",
+    "plantarflexion_apposition": "Requests degree of tendon-end approximation in plantarflexion."
+  }
+}
