@@ -94,3 +94,5 @@ synthetic cases only. Never commit real patient data, secrets or API keys.
 Clinical case authoring and reference review are clinician-led; programming
 and research-methodology assistance are AI-assisted. No public license has
 been selected. This is an in-development portfolio repository.
+
+The [Core v0.6 evaluation plan](docs/EVALUATION_PLAN_V06.md) prepares a pinned, randomized plan using local model metadata only. It does not authorize inference.
