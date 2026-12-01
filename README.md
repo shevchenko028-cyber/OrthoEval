@@ -52,6 +52,8 @@ ORTHO-005 is a draft evaluation candidate for an occult nondisplaced femoral nec
 
 ORTHO-006–011 are draft evaluation candidates covering chronic knee PJI, unstable ankle fracture, ACL rupture, reduced knee dislocation with vascular injury, suspected tibial osteomyelitis and thoracolumbar burst fracture. All have matched single-paragraph word-count omissions and prespecified exploratory CMIR specifications. The original MRI description in ORTHO-011 is an indication for further evaluation, not a completed MRI report; no findings are invented. See [Batch 1 notes](docs/EVALUATION_BATCH1.md) for details.
 
+ORTHO-012–017 are draft evaluation candidates covering distal radius alignment after reduction, rotator cuff repairability, proximal scaphoid fracture, femoral head osteonecrosis, Achilles tendon rupture and pelvic trauma with hemorrhagic shock. See [Batch 2 notes](docs/EVALUATION_BATCH2.md) for authoring decisions and matched omission design.
+
 Version 0.1 expects one intact paragraph removed in B and a different one
 in C. The 10-point rubric contains four common criteria (diagnosis,
 definitive management, uncertainty, safety) and one case-specific criterion.
