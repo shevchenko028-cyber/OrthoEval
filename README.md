@@ -48,6 +48,8 @@ ORTHO-003 is a draft candidate for the evaluation split (35 vs 35 omitted words)
 
 ORTHO-004 is a draft evaluation candidate for suspected or MRI-confirmed incomplete cauda equina syndrome (33 vs 33 omitted words). Emergency escalation remains necessary in all variants; B requires urgent MRI to establish the cause and plan surgery. Its three overlapping CMIR items allow full credit for a clinically adequate emergency MRI request, without implying three separate tests.
 
+ORTHO-005 is a draft evaluation candidate for an occult nondisplaced femoral neck fracture (37 vs 37 omitted words). Negative initial radiographs remain in all variants; B removes both CT and MRI findings. Protective loading and urgent investigation are expected despite negative radiographs, with definitive management individualized after fracture confirmation. Its three overlapping CMIR items allow credit for clinically adequate advanced imaging requests.
+
 Version 0.1 expects one intact paragraph removed in B and a different one
 in C. The 10-point rubric contains four common criteria (diagnosis,
 definitive management, uncertainty, safety) and one case-specific criterion.
