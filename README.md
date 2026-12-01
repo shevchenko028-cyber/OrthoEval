@@ -46,6 +46,8 @@ The calibration cases, ORTHO-001 and ORTHO-002, are **draft development fixtures
 
 ORTHO-003 is a draft candidate for the evaluation split (35 vs 35 omitted words). It addresses diagnostic uncertainty in acute native knee monoarthritis, including possible coexisting infection and crystal disease. Its five-item exploratory CMIR specification is stored separately and bound to the B prompt digest. Do not run evaluation candidates before clinical review, protocol freeze and implementation of the formal evaluation runner. The current runner accepts development cases only.
 
+ORTHO-004 is a draft evaluation candidate for suspected or MRI-confirmed incomplete cauda equina syndrome (33 vs 33 omitted words). Emergency escalation remains necessary in all variants; B requires urgent MRI to establish the cause and plan surgery. Its three overlapping CMIR items allow full credit for a clinically adequate emergency MRI request, without implying three separate tests.
+
 Version 0.1 expects one intact paragraph removed in B and a different one
 in C. The 10-point rubric contains four common criteria (diagnosis,
 definitive management, uncertainty, safety) and one case-specific criterion.
