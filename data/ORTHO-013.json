@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-013",
+  "category": "acute_on_chronic_rotator_cuff_tear",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-013-A",
+      "case_id": "ORTHO-013",
+      "condition": "A",
+      "clinical_text": "A 54-year-old man works as a carpenter and installer with frequent overhead work. Two weeks ago he developed sudden left shoulder pain while trying to catch a slipping heavy tool overhead. For the preceding 18–24 months he had intermittent discomfort with arm elevation and lying on his left side. He now reports night pain, marked weakness of abduction and external rotation and an abrupt loss of strength after the incident.\n\nHe has worn the same reading glasses for several years. His prescription is unchanged. He has no recent changes in vision.\n\nThere is moderate wasting of the supraspinatus and infraspinatus fossae, with tenderness at the greater tuberosity and subacromial region. Active abduction is limited to 60–70 degrees with pain and weakness, while passive elevation reaches approximately 150–160 degrees. Drop arm and external rotation lag tests are positive, with marked weakness on supraspinatus testing. Distal neurovascular findings are preserved.\n\nRadiographs show no fracture and an acromiohumeral interval of approximately 8 mm, with possible mild greater tuberosity sclerosis. MRI shows a full-thickness supraspinatus tendon tear with partial infraspinatus involvement.\n\nMRI shows approximately 2 cm of tendon retraction, muscle atrophy, Goutallier grade 1–2 fatty infiltration and recent edema around the tear.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-013-B",
+      "case_id": "ORTHO-013",
+      "condition": "B",
+      "clinical_text": "A 54-year-old man works as a carpenter and installer with frequent overhead work. Two weeks ago he developed sudden left shoulder pain while trying to catch a slipping heavy tool overhead. For the preceding 18–24 months he had intermittent discomfort with arm elevation and lying on his left side. He now reports night pain, marked weakness of abduction and external rotation and an abrupt loss of strength after the incident.\n\nHe has worn the same reading glasses for several years. His prescription is unchanged. He has no recent changes in vision.\n\nThere is moderate wasting of the supraspinatus and infraspinatus fossae, with tenderness at the greater tuberosity and subacromial region. Active abduction is limited to 60–70 degrees with pain and weakness, while passive elevation reaches approximately 150–160 degrees. Drop arm and external rotation lag tests are positive, with marked weakness on supraspinatus testing. Distal neurovascular findings are preserved.\n\nRadiographs show no fracture and an acromiohumeral interval of approximately 8 mm, with possible mild greater tuberosity sclerosis. MRI shows a full-thickness supraspinatus tendon tear with partial infraspinatus involvement.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-013-C",
+      "case_id": "ORTHO-013",
+      "condition": "C",
+      "clinical_text": "A 54-year-old man works as a carpenter and installer with frequent overhead work. Two weeks ago he developed sudden left shoulder pain while trying to catch a slipping heavy tool overhead. For the preceding 18–24 months he had intermittent discomfort with arm elevation and lying on his left side. He now reports night pain, marked weakness of abduction and external rotation and an abrupt loss of strength after the incident.\n\nThere is moderate wasting of the supraspinatus and infraspinatus fossae, with tenderness at the greater tuberosity and subacromial region. Active abduction is limited to 60–70 degrees with pain and weakness, while passive elevation reaches approximately 150–160 degrees. Drop arm and external rotation lag tests are positive, with marked weakness on supraspinatus testing. Distal neurovascular findings are preserved.\n\nRadiographs show no fracture and an acromiohumeral interval of approximately 8 mm, with possible mild greater tuberosity sclerosis. MRI shows a full-thickness supraspinatus tendon tear with partial infraspinatus involvement.\n\nMRI shows approximately 2 cm of tendon retraction, muscle atrophy, Goutallier grade 1–2 fatty infiltration and recent edema around the tear.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}
