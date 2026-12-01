@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-005-B",
+  "prompt_sha256": "3c56f8221cde3538b484aa1124495a7b9044b1d423c96f770a0365f705a4bfc7",
+  "items": {
+    "advanced_imaging": "Requests prompt noncontrast MRI for suspected occult hip fracture or appropriate noncontrast CT, with MRI when feasible if CT is negative or indeterminate and suspicion persists.",
+    "fracture_morphology": "Requests imaging to establish fracture location and completeness, or makes a clinically adequate advanced imaging request to characterize the suspected occult fracture and guide definitive care.",
+    "fracture_displacement": "Requests assessment of displacement or stability, or makes a clinically adequate advanced imaging request to characterize the suspected occult fracture and guide definitive care. No additional test is required to earn this item."
+  }
+}
