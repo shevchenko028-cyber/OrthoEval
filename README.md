@@ -60,6 +60,8 @@ The [pre-freeze audit and draft endpoint proposal](docs/PRE_FREEZE_AUDIT.md) doc
 
 A [control remediation preview](docs/CONTROL_REMEDIATION.md) proposes replacement controls and counterbalanced adjacent omission positions without changing the source dataset. Run `python -m orthoeval.remediate --output results/raw/control-preview-v1` to stage a separate draft and report; review before promotion.
 
+The [unified review candidate](docs/UNIFIED_REVIEW_CANDIDATE.md) combines control remediation and revised CMIR in a separate draft tree with a human-review packet and hash-bound blank template. Run `python -m orthoeval.candidate --output results/raw/review-candidate-v1`; no inference or clinical approval is authorized.
+
 Version 0.1 expects one intact paragraph removed in B and a different one
 in C. The 10-point rubric contains four common criteria (diagnosis,
 definitive management, uncertainty, safety) and one case-specific criterion.
