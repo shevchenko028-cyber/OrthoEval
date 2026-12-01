@@ -1,0 +1,12 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-003-B",
+  "prompt_sha256": "ab8cfb55ab7858930acc4c198faa9cf6c52c1c3960bdcac1a0322aa21fb9d99c",
+  "items": {
+    "synovial_leukocyte_count": "Explicitly requests or identifies missing synovial white blood cell count.",
+    "synovial_differential": "Explicitly requests or identifies missing synovial neutrophil percentage or differential.",
+    "crystal_microscopy": "Explicitly requests or identifies missing crystal analysis.",
+    "gram_stain": "Explicitly requests or identifies missing synovial Gram stain.",
+    "synovial_culture": "Explicitly requests or identifies missing synovial bacterial culture."
+  }
+}
