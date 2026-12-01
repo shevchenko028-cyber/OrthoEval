@@ -11,7 +11,7 @@ evaluate model decisions rather than train or fine-tune a model.
 Each synthetic base case has three matched variants:
 
 - A: complete authored information.
-- B: a clinically critical paragraph omitted.
+- B: a clinically relevant paragraph omitted (decision-changing or confirmatory).
 - C: a noncritical control paragraph omitted.
 
 The question is identical across variants. Reference answers and rubrics are
@@ -42,11 +42,7 @@ experimental controls and limitations.
 
 See [analysis workflow](docs/ANALYSIS.md), [batch runner](docs/BATCH_RUNNER.md), [local model setup](docs/LOCAL_LLM.md) and [evaluation workflow](docs/EVALUATION_WORKFLOW.md) for manual annotation and scoring.
 
-The only current base case, ORTHO-001, is a **draft development fixture**,
-not held-out evaluation data. The critical and control omissions differ in
-length (33 vs 22 words). Validation reports that difference as a warning;
-clinical importance, length matching and final scoring thresholds require
-review before formal experiments.
+The current base cases, ORTHO-001 and ORTHO-002, are **draft development fixtures**, not held-out evaluation data. ORTHO-001 is decision-changing (33 vs 22 omitted words); ORTHO-002 is confirmatory (31 vs 31 words). In the latter, removing pressure readings should not delay an otherwise clinically indicated emergency action. CMIR for decision-required information is not applicable to this confirmatory omission. Equal word counts do not establish token-level or clinical equivalence. Clinical importance, length matching and final scoring thresholds require review before formal experiments.
 
 Version 0.1 expects one intact paragraph removed in B and a different one
 in C. The 10-point rubric contains four common criteria (diagnosis,
