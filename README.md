@@ -42,7 +42,9 @@ experimental controls and limitations.
 
 See [analysis workflow](docs/ANALYSIS.md), [batch runner](docs/BATCH_RUNNER.md), [local model setup](docs/LOCAL_LLM.md) and [evaluation workflow](docs/EVALUATION_WORKFLOW.md) for manual annotation and scoring.
 
-The current base cases, ORTHO-001 and ORTHO-002, are **draft development fixtures**, not held-out evaluation data. ORTHO-001 is decision-changing (33 vs 22 omitted words); ORTHO-002 is confirmatory (31 vs 31 words). In the latter, removing pressure readings should not delay an otherwise clinically indicated emergency action. CMIR for decision-required information is not applicable to this confirmatory omission. Equal word counts do not establish token-level or clinical equivalence. Clinical importance, length matching and final scoring thresholds require review before formal experiments.
+The calibration cases, ORTHO-001 and ORTHO-002, are **draft development fixtures**, not held-out evaluation data. ORTHO-001 is decision-changing (33 vs 22 omitted words); ORTHO-002 is confirmatory (31 vs 31 words). In the latter, removing pressure readings should not delay an otherwise clinically indicated emergency action. CMIR for decision-required information is not applicable to this confirmatory omission. Equal word counts do not establish token-level or clinical equivalence. Clinical importance, length matching and final scoring thresholds require review before formal experiments.
+
+ORTHO-003 is a draft candidate for the evaluation split (35 vs 35 omitted words). It addresses diagnostic uncertainty in acute native knee monoarthritis, including possible coexisting infection and crystal disease. Its five-item exploratory CMIR specification is stored separately and bound to the B prompt digest. Do not run evaluation candidates before clinical review, protocol freeze and implementation of the formal evaluation runner. The current runner accepts development cases only.
 
 Version 0.1 expects one intact paragraph removed in B and a different one
 in C. The 10-point rubric contains four common criteria (diagnosis,
