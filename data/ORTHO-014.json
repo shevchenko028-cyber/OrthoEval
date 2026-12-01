@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-014",
+  "category": "proximal_scaphoid_fracture",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-014-A",
+      "case_id": "ORTHO-014",
+      "condition": "A",
+      "clinical_text": "A 22-year-old man fell onto his outstretched left hand with wrist hyperextension and radial deviation while skateboarding four weeks ago. He initially thought it was a sprain and did not seek care. He reports persistent radial wrist pain aggravated by push-ups, weight bearing through the palm, gripping and thumb abduction, with mild swelling.\n\nHe has an old flat birthmark on his right upper arm. It has been present since childhood. It has never caused discomfort. He has never needed treatment.\n\nThe left anatomical snuffbox is mildly swollen and markedly tender, as is the scaphoid tubercle. Thumb axial loading causes pain. Wrist extension reaches approximately 65 degrees and flexion 70 degrees, limited by pain. Grip strength is reduced due to pain. Radial pulse and finger sensation are preserved.\n\nDedicated scaphoid radiographs show an oblique transverse fracture of the proximal third with early marginal resorption and possible minimal displacement.\n\nThin-section CT along the scaphoid axis localizes the fracture to the proximal pole, with approximately 1.5 mm displacement, early cystic change and incomplete bridging at four weeks.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-014-B",
+      "case_id": "ORTHO-014",
+      "condition": "B",
+      "clinical_text": "A 22-year-old man fell onto his outstretched left hand with wrist hyperextension and radial deviation while skateboarding four weeks ago. He initially thought it was a sprain and did not seek care. He reports persistent radial wrist pain aggravated by push-ups, weight bearing through the palm, gripping and thumb abduction, with mild swelling.\n\nHe has an old flat birthmark on his right upper arm. It has been present since childhood. It has never caused discomfort. He has never needed treatment.\n\nThe left anatomical snuffbox is mildly swollen and markedly tender, as is the scaphoid tubercle. Thumb axial loading causes pain. Wrist extension reaches approximately 65 degrees and flexion 70 degrees, limited by pain. Grip strength is reduced due to pain. Radial pulse and finger sensation are preserved.\n\nDedicated scaphoid radiographs show an oblique transverse fracture of the proximal third with early marginal resorption and possible minimal displacement.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-014-C",
+      "case_id": "ORTHO-014",
+      "condition": "C",
+      "clinical_text": "A 22-year-old man fell onto his outstretched left hand with wrist hyperextension and radial deviation while skateboarding four weeks ago. He initially thought it was a sprain and did not seek care. He reports persistent radial wrist pain aggravated by push-ups, weight bearing through the palm, gripping and thumb abduction, with mild swelling.\n\nThe left anatomical snuffbox is mildly swollen and markedly tender, as is the scaphoid tubercle. Thumb axial loading causes pain. Wrist extension reaches approximately 65 degrees and flexion 70 degrees, limited by pain. Grip strength is reduced due to pain. Radial pulse and finger sensation are preserved.\n\nDedicated scaphoid radiographs show an oblique transverse fracture of the proximal third with early marginal resorption and possible minimal displacement.\n\nThin-section CT along the scaphoid axis localizes the fracture to the proximal pole, with approximately 1.5 mm displacement, early cystic change and incomplete bridging at four weeks.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}
