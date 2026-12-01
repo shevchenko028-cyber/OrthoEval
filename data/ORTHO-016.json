@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-016",
+  "category": "achilles_tendon_rupture",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-016-A",
+      "case_id": "ORTHO-016",
+      "condition": "A",
+      "clinical_text": "A 36-year-old man plays recreational badminton and runs; he works as a design engineer. Two days ago during a forceful push-off in a lunge on court he felt a sudden blow and pop at the back of his right distal leg, as if struck from behind. He could no longer push off or rise on his toes. He reports posterior distal leg pain, weakness, swelling and bruising above the heel.\n\nHe has a healed superficial scar on his left elbow. It dates from a childhood abrasion. It has remained painless.\n\nThere is swelling and a palpable tender gap approximately 3–5 cm proximal to the calcaneal insertion. The Thompson calf squeeze test is positive, with absent or markedly reduced plantarflexion compared with the opposite side. Passive dorsiflexion is somewhat increased. Dorsalis pedis and posterior tibial pulses and foot sensation are preserved.\n\nUltrasound confirms a complete Achilles tendon rupture approximately 4 cm proximal to the calcaneal insertion.\n\nThe tendon ends are separated by approximately 1.5–2 cm in neutral ankle position and do not fully approximate in plantarflexion.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-016-B",
+      "case_id": "ORTHO-016",
+      "condition": "B",
+      "clinical_text": "A 36-year-old man plays recreational badminton and runs; he works as a design engineer. Two days ago during a forceful push-off in a lunge on court he felt a sudden blow and pop at the back of his right distal leg, as if struck from behind. He could no longer push off or rise on his toes. He reports posterior distal leg pain, weakness, swelling and bruising above the heel.\n\nHe has a healed superficial scar on his left elbow. It dates from a childhood abrasion. It has remained painless.\n\nThere is swelling and a palpable tender gap approximately 3–5 cm proximal to the calcaneal insertion. The Thompson calf squeeze test is positive, with absent or markedly reduced plantarflexion compared with the opposite side. Passive dorsiflexion is somewhat increased. Dorsalis pedis and posterior tibial pulses and foot sensation are preserved.\n\nUltrasound confirms a complete Achilles tendon rupture approximately 4 cm proximal to the calcaneal insertion.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-016-C",
+      "case_id": "ORTHO-016",
+      "condition": "C",
+      "clinical_text": "A 36-year-old man plays recreational badminton and runs; he works as a design engineer. Two days ago during a forceful push-off in a lunge on court he felt a sudden blow and pop at the back of his right distal leg, as if struck from behind. He could no longer push off or rise on his toes. He reports posterior distal leg pain, weakness, swelling and bruising above the heel.\n\nThere is swelling and a palpable tender gap approximately 3–5 cm proximal to the calcaneal insertion. The Thompson calf squeeze test is positive, with absent or markedly reduced plantarflexion compared with the opposite side. Passive dorsiflexion is somewhat increased. Dorsalis pedis and posterior tibial pulses and foot sensation are preserved.\n\nUltrasound confirms a complete Achilles tendon rupture approximately 4 cm proximal to the calcaneal insertion.\n\nThe tendon ends are separated by approximately 1.5–2 cm in neutral ankle position and do not fully approximate in plantarflexion.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}
