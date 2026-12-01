@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-006-B",
+  "prompt_sha256": "941482390b429e7dca79d32ce71e222af7c80f6c9144da212c10b410e3251f7d",
+  "items": {
+    "synovial_count": "Requests synovial leukocyte count and differential.",
+    "synovial_culture": "Requests synovial culture and organism identification or susceptibility.",
+    "synovial_biomarkers": "Identifies alpha defensin or leukocyte esterase as useful adjuncts, not mandatory for safe care."
+  }
+}
