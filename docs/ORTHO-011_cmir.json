@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-011-B",
+  "prompt_sha256": "aa0de30c213fde0848d2206450052ef1ecf4a628a23f049b15a2659c1ee6e384",
+  "items": {
+    "ct_morphology": "Requests urgent CT to characterize vertebral fracture morphology and canal compromise.",
+    "plc_integrity": "Requests MRI or appropriate assessment of posterior ligamentous complex and neural compression."
+  }
+}
