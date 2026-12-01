@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-009-B",
+  "prompt_sha256": "c13c814bea992c039845d34af42b60f98881a5976f8035915086e789f315b836",
+  "items": {
+    "vascular_imaging": "Requests urgent CTA or appropriate vascular imaging without delaying necessary emergency intervention.",
+    "vascular_lesion": "Identifies need to establish arterial patency and lesion location, or makes a clinically adequate urgent CTA request."
+  }
+}
