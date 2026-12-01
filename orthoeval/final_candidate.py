@@ -10,6 +10,8 @@ from .audit import audit, EVALUATION_IDS
 from .candidate import build_candidate
 from .dataset import _read_json, _removed_block, load_pair, validate_pair
 from .evaluation import prompt_sha256
+from .endpoints import PRIMARY_THRESHOLD, THRESHOLDS, MINIMUM_IDS
+from .dataset import ERROR_FLAGS
 from .metrics import MissingInformationSpec
 from .remediate import _write
 from .schema import CaseReference, ClinicalCase
@@ -166,7 +168,11 @@ def build_final(root: Path, output: Path) -> dict:
                          "clinical_review.md", "clinical_review_template.json"):
             (stage / filename).rename(history / filename)
         policy = _read_json(root / "docs" / "ENDPOINT_POLICY.json")
-        if policy["score_threshold"] != 8 or policy["sensitivity_thresholds"] != [7, 9]:
+        if (policy["score_threshold"] != PRIMARY_THRESHOLD
+                or policy["sensitivity_thresholds"] != [t for t in THRESHOLDS if t != PRIMARY_THRESHOLD]
+                or policy["minimum_scores"] != {key: 1 for key in MINIMUM_IDS}
+                or set(policy["required_absent_flags"]) != ERROR_FLAGS
+                or len(policy["required_absent_flags"]) != len(ERROR_FLAGS)):
             raise ValueError("Unexpected endpoint policy")
         _write(stage / "endpoint_policy.json", policy)
         constructs = {r["case_id"]: r for r in intermediate["construct_review"]["cases"]}
