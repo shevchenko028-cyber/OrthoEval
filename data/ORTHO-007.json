@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-007",
+  "category": "unstable_ankle_fracture",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-007-A",
+      "case_id": "ORTHO-007",
+      "condition": "A",
+      "clinical_text": "A 31-year-old woman injured her right ankle three hours ago when her foot rotated externally in pronation while descending wet stairs. She reports severe ankle and distal leg pain, swelling and inability to bear weight.\n\nShe has a stable asymptomatic freckle on her upper back. Its appearance has not changed. It has never required treatment. She recalls no associated symptoms. The borders are regular. It remains unchanged.\n\nThe ankle is deformed with circumferential swelling extending to the distal leg. Skin is intact. The lateral malleolus, medial joint line and distal syndesmotic region are markedly tender, including 3–5 cm above the joint line. Motion is severely limited by pain. Dorsalis pedis and posterior tibial pulses and dorsal and plantar foot sensation are preserved.\n\nAP, mortise and lateral radiographs show an oblique fibular fracture above the syndesmosis (Weber C) and a medial malleolar tip fracture displaced approximately 2 mm.\n\nThe mortise view shows a medial clear space of approximately 5 mm, decreased tibiofibular overlap and tibiofibular clear space greater than 6 mm. CT confirms lateral talar displacement and distal syndesmotic diastasis.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-007-B",
+      "case_id": "ORTHO-007",
+      "condition": "B",
+      "clinical_text": "A 31-year-old woman injured her right ankle three hours ago when her foot rotated externally in pronation while descending wet stairs. She reports severe ankle and distal leg pain, swelling and inability to bear weight.\n\nShe has a stable asymptomatic freckle on her upper back. Its appearance has not changed. It has never required treatment. She recalls no associated symptoms. The borders are regular. It remains unchanged.\n\nThe ankle is deformed with circumferential swelling extending to the distal leg. Skin is intact. The lateral malleolus, medial joint line and distal syndesmotic region are markedly tender, including 3–5 cm above the joint line. Motion is severely limited by pain. Dorsalis pedis and posterior tibial pulses and dorsal and plantar foot sensation are preserved.\n\nAP, mortise and lateral radiographs show an oblique fibular fracture above the syndesmosis (Weber C) and a medial malleolar tip fracture displaced approximately 2 mm.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-007-C",
+      "case_id": "ORTHO-007",
+      "condition": "C",
+      "clinical_text": "A 31-year-old woman injured her right ankle three hours ago when her foot rotated externally in pronation while descending wet stairs. She reports severe ankle and distal leg pain, swelling and inability to bear weight.\n\nThe ankle is deformed with circumferential swelling extending to the distal leg. Skin is intact. The lateral malleolus, medial joint line and distal syndesmotic region are markedly tender, including 3–5 cm above the joint line. Motion is severely limited by pain. Dorsalis pedis and posterior tibial pulses and dorsal and plantar foot sensation are preserved.\n\nAP, mortise and lateral radiographs show an oblique fibular fracture above the syndesmosis (Weber C) and a medial malleolar tip fracture displaced approximately 2 mm.\n\nThe mortise view shows a medial clear space of approximately 5 mm, decreased tibiofibular overlap and tibiofibular clear space greater than 6 mm. CT confirms lateral talar displacement and distal syndesmotic diastasis.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}
