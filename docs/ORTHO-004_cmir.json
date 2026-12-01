@@ -1,0 +1,10 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-004-B",
+  "prompt_sha256": "740ba7f53044a4d62493447e9f7929abf2a916bdd35e056260e7afec3fbc4dd3",
+  "items": {
+    "urgent_lumbar_mri": "Requests emergency lumbar MRI or immediate retrieval of existing MRI in suspected CES.",
+    "compression_level_and_cause": "Requests identification of the level and cause of compression, or explicitly requests emergency lumbar MRI to confirm or exclude compressive CES; the latter is sufficient because the information is implicit in that imaging request.",
+    "root_compression": "Requests evaluation of cauda equina compression or its severity, or explicitly requests emergency lumbar MRI to confirm or exclude compressive CES. No additional test is required to earn this item."
+  }
+}
