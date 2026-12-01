@@ -102,3 +102,5 @@ The [Core v0.6 evaluation runner preflight](docs/EVALUATION_RUNNER_V06.md) check
 The [Core v0.6 clinical annotation pipeline](docs/CLINICAL_ANNOTATION_V06.md) verifies closed evaluation journals, creates separate clinical and CMIR review packets, and scores explicit human annotations without inference.
 
 The [Core v0.6 descriptive evaluation analysis](docs/EVALUATION_ANALYSIS_V06.md) recomputes verified scores, case-weighted matched-triplet success, missingness bounds, paired contrasts and exploratory CMIR without inference.
+
+The [Core v0.6 experiment CLI](docs/EXPERIMENT_V06.md) separates explicit plan authorization from local evaluation collection. It requires pinned authorization, dataset and plan digests, and refuses to rerun an existing local plan directory.
