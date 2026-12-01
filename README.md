@@ -20,7 +20,7 @@ separate from model-facing input. Independent model conversations are required.
 See [the draft research protocol](docs/RESEARCH_PROTOCOL.md) for endpoints,
 experimental controls and limitations.
 
-## Status: Core v0.2
+## Status: Core v0.3
 
 - Strict Pydantic schemas for synthetic cases and separate clinical references.
 - Structural validation of matched variants, IDs, questions, paragraph
@@ -32,7 +32,10 @@ experimental controls and limitations.
 - SHA-256 links between prompts, responses, reference versions and annotations.
 - Descriptive JSON scores with a separate critical safety veto.
 
-See [evaluation workflow](docs/EVALUATION_WORKFLOW.md) for manual annotation and scoring.
+- Local Ollama adapter with explicit model tags, model digests, server version and generation options.
+- Single-scenario development collection with a response and generation receipt.
+
+See [local model setup](docs/LOCAL_LLM.md) and [evaluation workflow](docs/EVALUATION_WORKFLOW.md) for manual annotation and scoring.
 
 The only current base case, ORTHO-001, is a **draft development fixture**,
 not held-out evaluation data. The critical and control omissions differ in
