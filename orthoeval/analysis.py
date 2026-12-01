@@ -7,7 +7,7 @@ import statistics
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from .dataset import _read_json, load_pair
+from .dataset import _read_json, load_pair, validate_pair
 from .evaluation import ModelResponse, HumanReview, canonical_sha256, evaluate, prompt_sha256
 from .llm import GenerationOptions
 from .runner import write_json
@@ -27,6 +27,8 @@ def validate_manifest(manifest, pairs):
             "Invalid manifest status")
     cases = {case.case_id: (case, ref) for case, ref in pairs}
     require(len(cases) == len(pairs), "Duplicate case ID")
+    for case, reference in pairs:
+        validate_pair(case, reference)
     plan = manifest["plan"]
     attempts = manifest["attempts"]
     require(bool(plan), "Empty plan")
@@ -86,6 +88,15 @@ def validate_manifest(manifest, pairs):
         rows.append(row)
     require(all(g == {"A", "B", "C"} for g in groups.values()), "Incomplete matched plan")
     require(set(cases) == {t["case_id"] for t in plan}, "Unused case input")
+    models = {group[1] for group in groups}
+    repeats = {group[2] for group in groups}
+    require(repeats == set(range(len(repeats))) and
+            set(groups) == {(case, model, repeat) for case in cases
+                            for model in models for repeat in repeats},
+            "Incomplete factorial plan")
+    for repeat in repeats:
+        require(all(settings[(case, model, repeat)] == settings[(next(iter(cases)), next(iter(models)), repeat)]
+                    for case in cases for model in models), "Unmatched settings across cases or models")
     if manifest["status"] == "completed":
         require(all(r["status"] in {"success", "failed"} for r in rows),
                 "Completed manifest contains unfinished attempts")
@@ -226,6 +237,8 @@ def main():
         result = analyze(rows, *load_annotations(args.annotations))
         result["batch_id"] = manifest["batch_id"]
         result["manifest_file_sha256"] = hashlib.sha256(args.manifest.read_bytes()).hexdigest()
+        result["annotations_file_sha256"] = (hashlib.sha256(args.annotations.read_bytes()).hexdigest()
+                                              if args.annotations is not None else None)
         from .reporting import save_report
         folder = save_report(args.manifest.parent, result)
     except (OSError, ValueError, KeyError, TypeError) as exc:
