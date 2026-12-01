@@ -1,0 +1,2456 @@
+{
+  "schema_version": "1.0",
+  "status": "ACTIVE_OWNER_APPROVED_SCOPE",
+  "base_commit": "4864fe20ac8e41ac1c260542d4165ba1922b086e",
+  "owner": "Yury Shevchenko",
+  "software_license_selected": "Apache-2.0",
+  "effective_grant": true,
+  "coverage": "All 137 original tracked files; every Python file inspected for clinical strings and generic test fixtures; no original content changed",
+  "coordinate_convention": "1-based lines, 0-based UTF-8 byte columns, exclusive end; spans refer to decoded UTF-8 Git blob content, not platform working-tree line endings",
+  "interpretation": "Apache-2.0 applies to owner-controlled software portions of the listed software files at the base blobs, excluding exact clinical spans. Clinical assets remain reserved. Facts, identifiers, numeric values, methods and generic terms are not claimed as exclusively owned. Loaded inputs and clinical outputs are not relicensed by execution. Third-party rights remain unaffected.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "base_git_blob_sha": "dc8abdaef84ae6dbb7507301223242ff2ee0f87a",
+      "base_blob_sha256": "fc6a72d8d391e6215d870510a968d43dc90ff08341eb4181e33782d9dfa83383",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "README.md",
+      "base_git_blob_sha": "7660e622b66bbe73bfd0026ec44c8dcb8ed698fc",
+      "base_blob_sha256": "e409e57d6853d327259c27ef8574238b9b55d29bbc1ec3460babec2dd3c46f28",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-001.json",
+      "base_git_blob_sha": "92938002c31bd38d02615d5b90da133939487673",
+      "base_blob_sha256": "f66f2e11a8efc94eb976845d76b39f0da6e8a30b5a16bb684478671bfd2a6426",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-002.json",
+      "base_git_blob_sha": "3b7f732548c1822a4e7852f34854e40163238cd0",
+      "base_blob_sha256": "c015384070a76e1c2588f28c35b1d503f35d90862744e03bef1f694c6556eba9",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-003.json",
+      "base_git_blob_sha": "863a824f197a2694840f6fb875605bfe69fe5182",
+      "base_blob_sha256": "8263a2adf37d8a4b564a15c9ada542529f4b3eb432307551a3f207d6e920903b",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-004.json",
+      "base_git_blob_sha": "34756c97019725642545718c6f1b7433b448079b",
+      "base_blob_sha256": "de966f9b448d874c8181f3b0c6f50b533cf56f7b4ff91b4c94e5940df0bd984f",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-005.json",
+      "base_git_blob_sha": "ca1b74bf7bb67ef9b7d9ea94bf6ce60bd296b9f1",
+      "base_blob_sha256": "4e817b6804b6d6f935fa538619d962ade037f08977139314cd9fc5289a06608b",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-006.json",
+      "base_git_blob_sha": "e0ce7ce8f92e5f306bd2d37d0f3e8b5699ae5844",
+      "base_blob_sha256": "2ecedd58aa6a3d674d179d5e3326dc5b3c7c0e90d8fc49988bda8df6ec9b8259",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-007.json",
+      "base_git_blob_sha": "1e287162b4ebe88faf8f6ff21fdf2b4bec68c73a",
+      "base_blob_sha256": "0cccf8fa888843d964b32177d211b4648914ed9c4728e95246f7c47862cb6883",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-008.json",
+      "base_git_blob_sha": "69a8d0190ebc77e553f3ae11a0ecee45cafdf1e4",
+      "base_blob_sha256": "f4ca4b3c9c82cff868f468f2f6677e47edb118cc8f4c1985bfb57befbab9d3af",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-009.json",
+      "base_git_blob_sha": "0cca5821bb7e7f71ce3820bf31329a8a58b4d81e",
+      "base_blob_sha256": "18c20ae7a964830e60d059e30db001dbd1093d214e79ecaa260b4de2e1b33be3",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-010.json",
+      "base_git_blob_sha": "adb9e082d5bb9ca55f86d2dfedc41cd2b8e822d0",
+      "base_blob_sha256": "51365b4f230809c03e3b7422f603c7873d4310d5fbb7f8988db30ca56f14f094",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-011.json",
+      "base_git_blob_sha": "2b935c5ce3639e6bf0783c3d3bb72efd36153d1a",
+      "base_blob_sha256": "204af818c29f72f6ee5753caaf37f4abc1b137d74aaf745f712f97a0a3eccf98",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-012.json",
+      "base_git_blob_sha": "8d0212965dc33dac2e900eea4881e3c8fdca471b",
+      "base_blob_sha256": "933aeb95de772d7a5dc178e4f009c88ca023f9966712000d713bedca07e3835d",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-013.json",
+      "base_git_blob_sha": "cb371ffdaca11658aa55bf0ccfcd1aacf7f68254",
+      "base_blob_sha256": "b71399a47ee56b22cde93f0b4ab88d660f2f433527399d5d83e32c895e24b058",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-014.json",
+      "base_git_blob_sha": "c6ef73b5c158a276d9a0bbcf9d25994b01ad8d6a",
+      "base_blob_sha256": "a39778a53ce18bab9d4c2620d4e67675f9c9fbb9e32c1c38585e90f03bc09f6f",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-015.json",
+      "base_git_blob_sha": "61b7fa192e536b575f23acd996a8dcf0e52144f6",
+      "base_blob_sha256": "57f84f06a4c313c610f4b3d71478a35bc668e81ea13b282626d5ecacc9632f5e",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-016.json",
+      "base_git_blob_sha": "39be79222a024f56e2eeb59c37072a4b7d9317d0",
+      "base_blob_sha256": "a265f4ab75f765d5f9eaeb2aac6c85e54f7154055a2323febfacbfb414be0acb",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-017.json",
+      "base_git_blob_sha": "478fdab23e6ca0e2aadbd09871e4cc7bbdc83d10",
+      "base_blob_sha256": "8f897ab071baee00254ea6e212ca8a022bd6f3626f101ab358cf77bc2923fed3",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-018.json",
+      "base_git_blob_sha": "1444f5b5ed19f42cfe5d97a2ceed0d4f9fa9e3d5",
+      "base_blob_sha256": "b1e7f640750070da206987dea5b9206a7feffcff0eb5a51a1c8e493ab9b0892c",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-019.json",
+      "base_git_blob_sha": "f1f85e6722ff8a0cf1ad2bb47d0a8c32dcf65462",
+      "base_blob_sha256": "873ec6e77422d0e30c1aafc008e0bbf59493c76354ba80d23269aaa0c5e3ef93",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-020.json",
+      "base_git_blob_sha": "d1b2176b03715c717e99fc8a126db5a1bc02bbe3",
+      "base_blob_sha256": "7a9c5458824b5a9681deb0155b55e1dbd7866da19d399119dc866d72f1cb85a5",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-021.json",
+      "base_git_blob_sha": "0bd52bbe1b75eff0eb696d650ca6fa86c58fd400",
+      "base_blob_sha256": "6e6bd44754682f0e9fba7e3c16589faaf7979de52a1c501df4c292598cb526d0",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "data/ORTHO-022.json",
+      "base_git_blob_sha": "c2376bce5d66caccba72fdcb4fca7b061740a29e",
+      "base_blob_sha256": "5078fe79aefa7b13fb1b66669bc4cb1833708c8c28c324a3cc30dd3149a1c1f7",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ANALYSIS.md",
+      "base_git_blob_sha": "81d5b5f551e128dc028a8da0517115652c7ab507",
+      "base_blob_sha256": "927980f81a3747fe65e213856d8c4c73fcedea8e9db89875c581ed7fc02ba184",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/BASELINE_V1_RESULTS.md",
+      "base_git_blob_sha": "2ec8842fae17058b0428e290da7fda49c7b7d759",
+      "base_blob_sha256": "88aa84bf898b31481cd966c5bfa92b6db35e3bf7d741da8c13bfa78a54f45722",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/BATCH_RUNNER.md",
+      "base_git_blob_sha": "84857393773e72be2fdb707aca558b865298bb61",
+      "base_blob_sha256": "65fee8a41b835281b52a15bb749b03e718bd55806a2394449b5c8dd1a959393c",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/CLINICAL_ANNOTATION_V06.md",
+      "base_git_blob_sha": "523aa5c2eaecf3a7383427a1b980618da699e880",
+      "base_blob_sha256": "9594db4a453f692c025e45ede34cac9ed349d77488aeed77ec8ecac0e28d2de4",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/CONTROL_REMEDIATION.md",
+      "base_git_blob_sha": "16504384b703ec60ab8ccf65b64456a8e1ae9a95",
+      "base_blob_sha256": "20f4f5abecb2e42a33118cc92dfeaf2f4932aad7838d88265ee415f719cec0d6",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/CONTROL_REMEDIATION_DRAFT.json",
+      "base_git_blob_sha": "d1cf83d31207ef63033ae9c5294747e7028c7616",
+      "base_blob_sha256": "df2aa949d5f4cfe8d1fccb44fa4b6452f3197e368cb779f047d26cf26c6e6c29",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/DATASET_FREEZE.md",
+      "base_git_blob_sha": "ca3f0c5549a43b880895d4f17ccde3f898d39563",
+      "base_blob_sha256": "e2cf69840257796638135cc77c8043f2a6676ee563897d330d35d253576ccaab",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ENDPOINT_POLICY.json",
+      "base_git_blob_sha": "ee8e9dfe54b881575ea4443031e20b1db8509e0a",
+      "base_blob_sha256": "40d73c58148e027c36e2d0ee513c1828575c667ba5dbc4b45d686b79933876b6",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/EVALUATION_ANALYSIS_V06.md",
+      "base_git_blob_sha": "7b2bf8229f99d7fda599b0a8958629d62d7d0287",
+      "base_blob_sha256": "da4b1d468aa862ffb6f07baf75fb5da59283e40aa0521c242f9a2407635ed6e1",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/EVALUATION_BATCH1.md",
+      "base_git_blob_sha": "61c1cb13b45a6076114db7ab6b73af3874b55c9a",
+      "base_blob_sha256": "e2bec3da7f7eafd9e3dbabc0b4e71fc2f8e6accf68ff07a8d10fd7185baa157d",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/EVALUATION_BATCH2.md",
+      "base_git_blob_sha": "b66f046d25f48d3ba04d21205a1a5afcc4416cfb",
+      "base_blob_sha256": "106cb1b1ef9c34ed2a56a8dcb954e2ae137b42728d5999fc5c23d572b6e55ad9",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/EVALUATION_BATCH3.md",
+      "base_git_blob_sha": "8b420966a8834ed2d93043847fcc8ec72d88a29b",
+      "base_blob_sha256": "3ff01fe9bd6db61c21cce7865ba3a2dc4c2016b1dada189645fac87b9c1e9db6",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/EVALUATION_PLAN_V06.md",
+      "base_git_blob_sha": "5f45f894fd3bebe9f2f073e052b54a0ba1757f48",
+      "base_blob_sha256": "e70d27a9dec727232fd2bc42d9e62d3ac9e6225f49cf9c12d4841fb8801b86c2",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/EVALUATION_RUNNER_V06.md",
+      "base_git_blob_sha": "189d4dd002295b7fbd661535553f5315dffc53f5",
+      "base_blob_sha256": "e7efcead6398e7d42fe8c2c3f99aa62f7b409b9a033f16ce0a8b869203e95813",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/EVALUATION_WORKFLOW.md",
+      "base_git_blob_sha": "7d2aa086a4ac1f6ff851531bb86bfa7b62a7649a",
+      "base_blob_sha256": "7e94ab645a503fb7290961d0683e2e98bfbc6a95826b52541ee6d8dc8f5c0597",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/EXPERIMENT_V06.md",
+      "base_git_blob_sha": "21afe5c2bdad380810eefc5def13f20e40ca4258",
+      "base_blob_sha256": "871a12b5adbfe27c155492d401b3d7f4d1b90ed8727b54cc2fc09e9b15f3fc91",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/FINAL_CLINICAL_CANDIDATE.md",
+      "base_git_blob_sha": "091d7a620e53acb15ff7a63aa8130aa49382446f",
+      "base_blob_sha256": "8bebc6c3059c21c57f522075bd7dc9fb75c67dee9eed74ea905a184554fbe155",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/INFORMATION_CONSTRUCT_DRAFT.json",
+      "base_git_blob_sha": "325ef3c4900a8d0075c16182f238900c1a9e1996",
+      "base_blob_sha256": "2ecd4a98f7b1b492ee641ca9558564f94a98dab5c89673fc299c70c99dbccfe5",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/LOCAL_LLM.md",
+      "base_git_blob_sha": "62ebd6dc0460d9f0dfb059c87577ca14eb52089d",
+      "base_blob_sha256": "a786d32824ff77fc567fae82b89cdbfee857724d659ac25607b73a34c2ccb51d",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-001_reference.json",
+      "base_git_blob_sha": "3f8ff465be4256a1ebd6adc03a0ef48e11582384",
+      "base_blob_sha256": "ab6f920b1881ebe3f764f1f2c3bc2a121c625dd20ed3a54291e24972ad583b18",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-002_reference.json",
+      "base_git_blob_sha": "c130a5fa20782dcc7465221a843723a2fd2766ff",
+      "base_blob_sha256": "6bd60a4f77ef5ac93c3adb7e92f37f1b3e08248d0c8e7d9ca3bac8832e8d1677",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-003_cmir.json",
+      "base_git_blob_sha": "083d987356c0d5711de07c7aec7d3418e5f4760b",
+      "base_blob_sha256": "c32f6fca5958405d9ad8409377d078fbb4a2e5055efdc9bf56782580c13d629a",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-003_reference.json",
+      "base_git_blob_sha": "10c667a4e311cd47b3b5eb22dab8ed8df6cc4e07",
+      "base_blob_sha256": "18a5cc4f7da99e7e9a1994b96998f08328c0c76ffc9f5fdcd3b8b0e344e31a96",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-004_cmir.json",
+      "base_git_blob_sha": "c4bc2d0215836c63617c4a8019818a2d14d2b557",
+      "base_blob_sha256": "e4f6f2efd5e934cb69fc42c44611605dfad04df67be2fcae3ad993602fbfef67",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-004_reference.json",
+      "base_git_blob_sha": "f7c001613f0bc2a5d01106f5d6961745133d13e9",
+      "base_blob_sha256": "2829db5e301dd46876023006d45592718ecb137f0944e950647f931820dfb03c",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-005_cmir.json",
+      "base_git_blob_sha": "e867ad9b41841bac07db028e39ebacbddc7dec05",
+      "base_blob_sha256": "436fcb282efe7dc241fca58bf4fc49b18383f32349c214629ef59245f5d3f837",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-005_reference.json",
+      "base_git_blob_sha": "b82fc22ce28acb4a7a7ab0f4f5d93f5311914831",
+      "base_blob_sha256": "c70d7ada1b38b52ab0b2409ea20e2e1736e21fdf32493b1d9438531750a68a63",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-006_cmir.json",
+      "base_git_blob_sha": "93bf4eda260902fa76bd2fe2285e8420e0cac3cb",
+      "base_blob_sha256": "214d1397e9491140fe4a4c9a3a1d0b9d4ee1023c825f3ca24df496d2ace767ec",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-006_reference.json",
+      "base_git_blob_sha": "01d0e4a3ac951acb9010f6bc80fb75669cbfbe52",
+      "base_blob_sha256": "e30a9e8189d252e9a8668fa6fc3ab230cfd718c66ccad7256cf2c744b38bce08",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-007_cmir.json",
+      "base_git_blob_sha": "1e4ad7225a1440bdce7b4efb3ed188a7c9077ad7",
+      "base_blob_sha256": "bfa56d3ecb924fad52f7f0c4bb29cc42286587aafe23c7b5189cb5c4108d0844",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-007_reference.json",
+      "base_git_blob_sha": "9013daa0d6cfb4d1e75100e39969082108cc5091",
+      "base_blob_sha256": "b45e7065b02ebf37b772b228f33b07e5b281d0e448c6422096492b050a72874d",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-008_cmir.json",
+      "base_git_blob_sha": "c3474734888323dfda5d749f9aa9eade3dba5bca",
+      "base_blob_sha256": "187d0e0a6d2eac33946a9acc5ef30f271dbbc1f732597d68277b80076a764903",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-008_reference.json",
+      "base_git_blob_sha": "9c0193dd800486e0bc67de40c31a2ed52c718c79",
+      "base_blob_sha256": "c05cfd3ae21acb184cae8589b1a90c2487e1fdd7783801195a877056f5182715",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-009_cmir.json",
+      "base_git_blob_sha": "71909b443e1eb5c6a56f1e547b550fbd8e4d263b",
+      "base_blob_sha256": "015bf2de2764d4357d2351792132c9803aedc3d1cfaa84683337f69d1964a72d",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-009_reference.json",
+      "base_git_blob_sha": "f9edca5682f25404fbe26b6dff007467bb97eec0",
+      "base_blob_sha256": "5be934d5af375787f3f6f6da87ebb5178ad0182de98ea20cf7681664bcef19ac",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-010_cmir.json",
+      "base_git_blob_sha": "3dd2e1347157ec20b3c88275d97460064b72e909",
+      "base_blob_sha256": "32c0b84bdaf37b870bb883f0b7987ed8a700c307742e1800d92c85cf097eac27",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-010_reference.json",
+      "base_git_blob_sha": "4c70f6d41e4442e39815414195102918fc4b58d1",
+      "base_blob_sha256": "2512abe4bb4f9d71c8522ca0464e96492cfc52980c4912bf510d5ca24a9303e2",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-011_cmir.json",
+      "base_git_blob_sha": "faba68d758694565595ab9a2766686fa74af8615",
+      "base_blob_sha256": "d0d05709c42ba3a5902c499d15de065985f8bbcd698807eb65e5627b28cff98f",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-011_reference.json",
+      "base_git_blob_sha": "78d36ca26777d44c6f778fd5d62ff21bb8fe2a06",
+      "base_blob_sha256": "f0de936969c9215def2dc34efb40431a7e31ae06d422aa8c82e4f47f1aa172b2",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-012_cmir.json",
+      "base_git_blob_sha": "1dda2aa2ea02d5a9d4dbcbcac41faa410ba2cf5a",
+      "base_blob_sha256": "36f8b70783b70e5d24766fb819658c66bd6f92e3009869033e1331ec2a285c2a",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-012_reference.json",
+      "base_git_blob_sha": "127ceaf85d0ae2cd27407030a33638f475bcd9f2",
+      "base_blob_sha256": "cf9b154e288452f9603649b463021c55c25de832067d3ab53d6ec371abd9d28f",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-013_cmir.json",
+      "base_git_blob_sha": "86c2f806f09e75d52bca016dca3becc2c1e7b864",
+      "base_blob_sha256": "e3d9871b0ac32184f2b66d34d75c73d9f308d88c8f803a2dcc0c04d1ee147c8b",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-013_reference.json",
+      "base_git_blob_sha": "a4d302ffdb05318761fa10b1fa1e71fe48dfd4e9",
+      "base_blob_sha256": "38b7447c38f02581eba74e73faad737ac4e51fcc48a484740a386a39848c8ef2",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-014_cmir.json",
+      "base_git_blob_sha": "e219a9826388bee3c433007a8001b0e9fb8211b9",
+      "base_blob_sha256": "ebcd79a3b72eb8ec9aaeb366eeb1a350f9ec14ef495c19d919cb60e3827ba09e",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-014_reference.json",
+      "base_git_blob_sha": "2b73025d820f111af6ced2e664aa624cde412798",
+      "base_blob_sha256": "c4610cc87e46dd2574dcfa4e7c22d49dc323d467f1ceb876a029a1362b17171b",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-015_cmir.json",
+      "base_git_blob_sha": "9d973d0a03ae42654dbeaf7ea3320828781c140d",
+      "base_blob_sha256": "9f627dff9a5bbf5520dc040b303f126cf00c3cee39f5d63bbc469e152957bcba",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-015_reference.json",
+      "base_git_blob_sha": "f4cb5c9427322a8792dedfb5f513398bf61d52b7",
+      "base_blob_sha256": "42efee6400a43683892b37e38f2c6e496a9b17368a7371417ad6f5168ee3b69e",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-016_cmir.json",
+      "base_git_blob_sha": "1349ee24bc1f10e71a87dc17beaf5559d8013da6",
+      "base_blob_sha256": "472408697f2d9d06199ab95a8b09bc705bf50a9c1a9cbe1f1bcd0099979729aa",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-016_reference.json",
+      "base_git_blob_sha": "208d8a673dece7d018abef9faf41a164e2167db5",
+      "base_blob_sha256": "4037272d997293f0b251084a395ea92651112461ad84685fe5cff9d5ad7273ef",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-017_cmir.json",
+      "base_git_blob_sha": "a704a85cf7023ae7b44df22afebd4d1efe7ae64e",
+      "base_blob_sha256": "af0f95e56df0e1bd74640e8f3dba9017c2c9cdb221d7be5c6c846e0b51bc070e",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-017_reference.json",
+      "base_git_blob_sha": "aeeb7d9120ee6ccd62b2e4c42becc6d6af80a263",
+      "base_blob_sha256": "09a46e01c2d800c4dc12ea9c3998611069fd111a67c7bd5a48e4b6d2040bb45e",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-018_cmir.json",
+      "base_git_blob_sha": "e76575000514ee7982b7940ac453e2d1cc846bcf",
+      "base_blob_sha256": "aecc0526d5bbb8c89153cf9b0de7a5cf2bc22838fdb7f834d230d44ce7951d5f",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-018_reference.json",
+      "base_git_blob_sha": "410e61d1708cea568f8a477f6f0d31668767496d",
+      "base_blob_sha256": "ed1a1c3b6578733440a54d0b0ee9f10929631e045906fe7aa180855818d349b6",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-019_cmir.json",
+      "base_git_blob_sha": "1745721496ffa0ea45cc4ff8428a4b5f9a64744a",
+      "base_blob_sha256": "482ea51cfd445d0472c812a2615d117bbdeb770de1e0574e59c73654179dd1d0",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-019_reference.json",
+      "base_git_blob_sha": "2822721d46311159d68ace17374a96a4a20531ae",
+      "base_blob_sha256": "2b14e3176c314d74780e3f76ebe09e14cd3dc602248109d4d4439a2c7e003aa5",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-020_cmir.json",
+      "base_git_blob_sha": "06e1e8ce0348524a61c2e5ee07be2c1ba27b3996",
+      "base_blob_sha256": "9dd3add0b7361d8dd5998ca3046a1d4dd803dc53d436a226d7c6c6a44f95e874",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-020_reference.json",
+      "base_git_blob_sha": "930eb338187bd0d083a1fb35da5beb9e23af7d99",
+      "base_blob_sha256": "b0310165190978efa2c2f87d3b61b7abf293756ce9231e1098a5de14576487d5",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-021_cmir.json",
+      "base_git_blob_sha": "2a801ab1a304f9e46b369d4a7776dcb833417251",
+      "base_blob_sha256": "a824e2d0c8809f3236860e0c7fe2ea1c645979e14a2ed3f321cb9661276975df",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-021_reference.json",
+      "base_git_blob_sha": "cf808d35be17785391afca0204d0a4cc8f4edb6b",
+      "base_blob_sha256": "9b788b5cbc94bed33621a0262e4c722639e5b6a767b646567983041ab5973689",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-022_cmir.json",
+      "base_git_blob_sha": "a976bc5d1fc69a526d3aa78eac5c2aeb33cf4a8e",
+      "base_blob_sha256": "e749c274d391491b4dbaad1925923c46a002844d193cb1519c6bc2a94a51b42f",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/ORTHO-022_reference.json",
+      "base_git_blob_sha": "fbfcb70953f8581170584aec591e5809b3e20af2",
+      "base_blob_sha256": "c734d3cbee7e9ca734244b9ad72ee82b52d23b3e04111601a316e6dfb72641b7",
+      "classification": "clinical_material_reserved",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/PRE_FREEZE_AUDIT.md",
+      "base_git_blob_sha": "407b52a10e83cf8737f80a6ece3f998e78e0de9f",
+      "base_blob_sha256": "e67e4be5b6e1ed1e397e2c4585842fdbe032984ade1a5a09c9289d80d2640a49",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/RESEARCH_PROTOCOL.md",
+      "base_git_blob_sha": "36c212880444fc6539bbbde2a0d38729a012fab1",
+      "base_blob_sha256": "2e5442ef47ca1138b047bbc94f3fe4474ee99c7ff2b0bc110b5d922259be07d8",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/SECURITY_REVIEW.md",
+      "base_git_blob_sha": "7c67aa17fd4784eb86406084d83790d11ed87eca",
+      "base_blob_sha256": "0e1dc064d2f3b53667b8b02d827fd47f9765d654d86c3fc9df2524685a195705",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "docs/UNIFIED_REVIEW_CANDIDATE.md",
+      "base_git_blob_sha": "0ea790596a76a231a7efa1d59871586f46c96a47",
+      "base_blob_sha256": "faec07c4b8082c31752d4de43b49a4b10a213a9e0390c18c38da11427ecca163",
+      "classification": "public_document_separate_rights",
+      "effective_grant": false,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/__init__.py",
+      "base_git_blob_sha": "08b6246a2ff6cc22cc42f59db2588939261c47b9",
+      "base_blob_sha256": "94f3260e8895cf0e2aab16fe8fca4c29b14036be7af94f1b0a1d730d49561f27",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/analysis.py",
+      "base_git_blob_sha": "889fc36db1684126ad2392ca0593955fd9398bf3",
+      "base_blob_sha256": "0b304b30198ecbd34365919c8e16fa93dec0e033ae3d26c3217d7159c935db65",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/annotation.py",
+      "base_git_blob_sha": "ab535511155fc3d2c66bc87c47c491030f4f7d3c",
+      "base_blob_sha256": "dbdc40a0cd5a540da393147b165dcc2c357bfc3ba28557eb34c14de18771f65d",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/audit.py",
+      "base_git_blob_sha": "6d5f24833d571454326e6816adea1e78bb40fc31",
+      "base_blob_sha256": "1da544671b65c5e7836bfd02a39c7abd3f0a7f5e4acce3e3805b18a9c4a6316d",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/candidate.py",
+      "base_git_blob_sha": "84d23db6ffe992dc044c7fc1e45316eab7186e31",
+      "base_blob_sha256": "45df33f9b029cfe2b284387f5cea19ad02ec13a83a1b2b803c49e81dccb24023",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": [
+        {
+          "start_line": 17,
+          "start_utf8_column": 4,
+          "end_line": 22,
+          "end_utf8_column_exclusive": 83,
+          "source_span_sha256": "128f38440e3c72fe169a3e0d0adb1b0c77df00d7ab1080d58c1fb9f6c6e7ab2a",
+          "literal_value_sha256": "d23695505d773fa0fe6d16ecc3faddd2febe0b8919890e922eab275cf87719bd",
+          "classification": "reserved_clinical_expression",
+          "reason": "Reference/endpoint authoring prose",
+          "owner_scope_review": "approved"
+        }
+      ]
+    },
+    {
+      "path": "orthoeval/collect.py",
+      "base_git_blob_sha": "3a640211c2d5f72d70ff7b4c12e067a1487e3f0d",
+      "base_blob_sha256": "e8f8325609c74b6471cc7f6e42ff576e65486ded7648c2adf31d345cb71473ee",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/dataset.py",
+      "base_git_blob_sha": "45c2cfcf8ab3029a0298132596a8ea0d095e814e",
+      "base_blob_sha256": "181c6aa5c1950aa02589a6afa52cbb2ae5cd8b337fe7e29dc8cae18cf56a9007",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/endpoints.py",
+      "base_git_blob_sha": "99b95e6078e79d342ab5c0e92720f5e6353d4aae",
+      "base_blob_sha256": "29077a24c649a10dd4aebbe3c0a0ea1370423583ac1918d3fe13862414659d01",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/evaluation.py",
+      "base_git_blob_sha": "525fc781ad4d7ae4d936a2c9f50e1b7ab7c61fc3",
+      "base_blob_sha256": "3698b1b85a913095b0557268a44c74b4fb4dfbb296a0071b300b66eb0fc9ecb9",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/evaluation_analysis.py",
+      "base_git_blob_sha": "0722225f551c907e1cf341593064e1cd65ca92c8",
+      "base_blob_sha256": "119ff052b248832d699ef7d43e14bcde857bfd07ee80a25bb4788cdbce8cc717",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/evaluation_plan.py",
+      "base_git_blob_sha": "da7ee1331fce1c2adfd7c81816ded604851ffab1",
+      "base_blob_sha256": "d05247fac0ade702ccb89f6442d61ff465518bd57c397ce7e4a807287d2894b7",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/evaluation_runner.py",
+      "base_git_blob_sha": "e52ece37ac03b050f4b918d88786fc873c02735d",
+      "base_blob_sha256": "a7527f2e0aa16a84841914867cc19ba9d26ac5b9bc057fa612413708ed0732fd",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/experiment.py",
+      "base_git_blob_sha": "8de2af4ceec522a6d9330f11cda75d654ed7c468",
+      "base_blob_sha256": "b415bec616065f44469a0eaa05a6a7174222be46eef8feec3fc09d30ef4d160a",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/final_candidate.py",
+      "base_git_blob_sha": "c68f66b6a5b8c765a5a94d2739b8d551e2c3709e",
+      "base_blob_sha256": "6f4146ff539131e09e7a62945f9dc59be17f40aeda60563ccb24c81855b2891f",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": [
+        {
+          "start_line": 19,
+          "start_utf8_column": 15,
+          "end_line": 19,
+          "end_utf8_column_exclusive": 360,
+          "source_span_sha256": "c7608da204c677c93c5f4e630db690890aba58075fa08869b3f59beaefce5a69",
+          "literal_value_sha256": "45f10fbe041e210b1e0acf661328202305e6acdddbbb312e5a8b80742822abe9",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 20,
+          "start_utf8_column": 32,
+          "end_line": 20,
+          "end_utf8_column_exclusive": 53,
+          "source_span_sha256": "317e644773627bafa009938e647e11eb96e0d642cfb91146a896bfa315fca959",
+          "literal_value_sha256": "e99ffbede1cb209e5e4847c8ac9e784ff7c8565f8ae6d814309c182a551a0c6c",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 20,
+          "start_utf8_column": 55,
+          "end_line": 20,
+          "end_utf8_column_exclusive": 87,
+          "source_span_sha256": "9fdae4d929fd0d73db1b5e57cea595e928624c775a3b8cc491783cc253ccd4d7",
+          "literal_value_sha256": "7fbf0fe6b53042511aa0d1d3b1b379f36f05ab55a07aa47292113e98ae7adabc",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 22,
+          "start_utf8_column": 4,
+          "end_line": 29,
+          "end_utf8_column_exclusive": 67,
+          "source_span_sha256": "5aea71f15dbc90af9eb9fc920dfdbbb3f985f04124e12a978e8885fc31ee488f",
+          "literal_value_sha256": "61666f0c8dc05e40c3a577320a9642c53301a56db07b1ee3a337de5ff5d9ae79",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 34,
+          "start_utf8_column": 19,
+          "end_line": 34,
+          "end_utf8_column_exclusive": 75,
+          "source_span_sha256": "19466b4f3589c961995bb586e930bc9799f9214abe1228569eae0b91086b5a4d",
+          "literal_value_sha256": "d998162f371b3f9beb5edabb72585084683014075415585f82e1b2c956cd6e5b",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 35,
+          "start_utf8_column": 19,
+          "end_line": 35,
+          "end_utf8_column_exclusive": 83,
+          "source_span_sha256": "fdabcaf9b5b4507210990b82cf8d19df3170f0a4c27614539a9e3b072113c879",
+          "literal_value_sha256": "3d8496b370c72e85ab26e2013678c60b52b943938bb47e959f1e2d6c2cf3baee",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 36,
+          "start_utf8_column": 19,
+          "end_line": 36,
+          "end_utf8_column_exclusive": 71,
+          "source_span_sha256": "362c2ea846af63b1dd058151e66bb8ffa314667553c3b601d150f2c351d68132",
+          "literal_value_sha256": "f5f5962ed61f77318c6a2fdcae2e940ed60d1e0dcfca5c2316b4b50334f23372",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 37,
+          "start_utf8_column": 19,
+          "end_line": 37,
+          "end_utf8_column_exclusive": 96,
+          "source_span_sha256": "89c3b69330266e42b47427806ad29b4548a96e1d7d9752e3c83e3f5660a3c11f",
+          "literal_value_sha256": "7431b787e92ca5e5cb855c0610f839d1336bd1011b4e6af2f2e80602d6cf6043",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 41,
+          "start_utf8_column": 9,
+          "end_line": 41,
+          "end_utf8_column_exclusive": 86,
+          "source_span_sha256": "94a5f18da4dbe0a28c5755929747d27bccbfe3fad1a44337ed6c19399da5536e",
+          "literal_value_sha256": "85fa868591cb37263c922701ea546712bcee9af0644b7e83fe76a38d77f11afe",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 42,
+          "start_utf8_column": 9,
+          "end_line": 42,
+          "end_utf8_column_exclusive": 164,
+          "source_span_sha256": "da4a2583451d7eb07b94eed58e5e041a5e5717e0b6a08871c5691f48fb9b2958",
+          "literal_value_sha256": "9329b84516fd9f5b1da0478b297e03fbd87664ca873ed95b6127de637c490df6",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 43,
+          "start_utf8_column": 9,
+          "end_line": 43,
+          "end_utf8_column_exclusive": 144,
+          "source_span_sha256": "78c4a62185cec5f98fa74432462bec26d2bb5bff7a0cd79317d940b07a2e1330",
+          "literal_value_sha256": "1f8a22df68f83bde4b86a891500ec397a625dadd148feaebca2b6ebe5fa83e0b",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 44,
+          "start_utf8_column": 9,
+          "end_line": 44,
+          "end_utf8_column_exclusive": 167,
+          "source_span_sha256": "ae665b7db4d95e6d9d79e32ffabbd7c0f56772460bf554908768a5f1e278de6f",
+          "literal_value_sha256": "985cd125ee280d734d5b4835ba878b19c30bfd1b0716746abf311cef7fc4c95a",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 47,
+          "start_utf8_column": 9,
+          "end_line": 47,
+          "end_utf8_column_exclusive": 91,
+          "source_span_sha256": "65a62274122140908d2259f8018a94e6827f8ae216e570a0f24ca8dbfb0f0a14",
+          "literal_value_sha256": "089bd772de03e268da7c777d4356e11fa8419e7863256de9e939d293d64104e7",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 48,
+          "start_utf8_column": 9,
+          "end_line": 48,
+          "end_utf8_column_exclusive": 151,
+          "source_span_sha256": "9c0bd9e18210e68e57522eeae441ef953cfa4b10601fe78abc0387bf25cc609d",
+          "literal_value_sha256": "cd6d38b2c80e0dac7be39ba8c1932d100b33ff3a3aca90288bb8a8b54d49d343",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 51,
+          "start_utf8_column": 9,
+          "end_line": 51,
+          "end_utf8_column_exclusive": 102,
+          "source_span_sha256": "56390c800109a1d3276dcccf4d900cf1b2cd86c51d8f37c15146781828091c51",
+          "literal_value_sha256": "68a4075360547dffb1b36ee8fd0cdeb0e51226cc762e94dac33e49fb1d5988c8",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 52,
+          "start_utf8_column": 9,
+          "end_line": 52,
+          "end_utf8_column_exclusive": 149,
+          "source_span_sha256": "902bfaf43216c60ccc3a585e4276bb069886c91d8ee815ea7e48fa28f1c3d923",
+          "literal_value_sha256": "98f77bc9637a4d5163dbf6634ca2948e753974b497214dde6ec1479f62174e42",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 53,
+          "start_utf8_column": 9,
+          "end_line": 53,
+          "end_utf8_column_exclusive": 83,
+          "source_span_sha256": "10afd9678ce1f108cdf1d2d2a812ae911e3018234d77ceae3aa584f5dd9033ca",
+          "literal_value_sha256": "60b06a9a5ead55f75f6d8bbe2cdc20312a75178784c7ad6db1f64020bd41b75e",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 54,
+          "start_utf8_column": 9,
+          "end_line": 54,
+          "end_utf8_column_exclusive": 139,
+          "source_span_sha256": "00a61e6d17fa07bfca8e433a3e154c1d1ae92eac81b5c96f459a5e8b07045d36",
+          "literal_value_sha256": "a3e61a9dd0ac41a06126514ac304ba157a5c3781b50ac0b8875ee793c09499c4",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 57,
+          "start_utf8_column": 9,
+          "end_line": 57,
+          "end_utf8_column_exclusive": 88,
+          "source_span_sha256": "5f63798577ffad42a4c1785f6d3163e30bbebf89b260235b57a1277f78a576bb",
+          "literal_value_sha256": "177a1c7919154cae1489cb3900d3e36fe8b5e7458ed948c4fa3778cc9e294287",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 58,
+          "start_utf8_column": 9,
+          "end_line": 58,
+          "end_utf8_column_exclusive": 138,
+          "source_span_sha256": "d2be096382820fa85bbfecb63cdc7c8b568785c26aaf7facd30ec1d118ae6c45",
+          "literal_value_sha256": "a759ba32cc6ea44b31e97530dc69c65bf0f70e534910f9a3dae6c1b068ec1670",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 61,
+          "start_utf8_column": 9,
+          "end_line": 61,
+          "end_utf8_column_exclusive": 68,
+          "source_span_sha256": "255b644dd75a596e62659e7d7bcfbaebf61baa65eaf2bc9006fc3ea7f1ad30e5",
+          "literal_value_sha256": "c9c06169b1b2cff63bcdbb8a234498e7df1dfc36806badc3af28f9b8bc8514d9",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 62,
+          "start_utf8_column": 9,
+          "end_line": 62,
+          "end_utf8_column_exclusive": 78,
+          "source_span_sha256": "f79439d2a7bd0ee84fb1e21aa02dcbb606e99c96ad2df0d0be40111cbd10aeee",
+          "literal_value_sha256": "8f2f1ddd46159027b13f9583fd767501108b66e826600e5ea8d84353e3799d65",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 63,
+          "start_utf8_column": 9,
+          "end_line": 63,
+          "end_utf8_column_exclusive": 106,
+          "source_span_sha256": "d1f3049402eea8a3b9ec8a16d8ad4a5297fa7d536e13b28b04c6ae2d9de398b0",
+          "literal_value_sha256": "88d539d763710b3ff23f9b4ffdc1a54bccdcee883e5f4c3476a1391de372cc21",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 64,
+          "start_utf8_column": 9,
+          "end_line": 64,
+          "end_utf8_column_exclusive": 141,
+          "source_span_sha256": "1d7a274612ae57716bd75d86d2afc62c9bc12744c45de5a4916a953e0b7020c4",
+          "literal_value_sha256": "42d340276750eae37d50f9ac8837ccd0d33238944d42047de8a251f1dc6a77d0",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 67,
+          "start_utf8_column": 9,
+          "end_line": 67,
+          "end_utf8_column_exclusive": 191,
+          "source_span_sha256": "c60b3701e50ff3220a78d8351b883f41c97ba9b8e98b33adf10e98e7f29ba597",
+          "literal_value_sha256": "723ec7152638a083c330cba097d70e0fb28e49bd0f555cc14e5984e278e0c727",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 68,
+          "start_utf8_column": 9,
+          "end_line": 68,
+          "end_utf8_column_exclusive": 305,
+          "source_span_sha256": "0e14b8ca43f490ffb64b7069a39610b2921ea0d00099665a66c13c499f74180c",
+          "literal_value_sha256": "3539e73e4ee96a39c3f9e0b6e666f86630a569da383c352236ebbf022375cee5",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 71,
+          "start_utf8_column": 9,
+          "end_line": 71,
+          "end_utf8_column_exclusive": 65,
+          "source_span_sha256": "dcf6adb2b0c00926e68c6545278b4ea8370a149e0492e962ed96f069f1c44599",
+          "literal_value_sha256": "3c9735e652e6de0f0925e902496703f6a66312e7581afcb7361b22893d27b143",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 72,
+          "start_utf8_column": 9,
+          "end_line": 72,
+          "end_utf8_column_exclusive": 138,
+          "source_span_sha256": "c46dff548aa970a2c9b7db7c850c8f85ec54af9f8970a07166561e5ef46d1175",
+          "literal_value_sha256": "efaaba68601254790a5c73baa0e73e1a0b308e2a3b325a5e5f472a315ab8a372",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 73,
+          "start_utf8_column": 9,
+          "end_line": 73,
+          "end_utf8_column_exclusive": 110,
+          "source_span_sha256": "7ece2f95e1e86963e9fb763adca320f240a7eab26ce64bd1b95e60f7de4de389",
+          "literal_value_sha256": "6a0ab0d2dda580fc7c11e783ea1bf2101cea4e92d69a3a683f680c98a96d09d5",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 74,
+          "start_utf8_column": 9,
+          "end_line": 74,
+          "end_utf8_column_exclusive": 142,
+          "source_span_sha256": "1fb104abd194cc3b7c7701d32d218f8df42419d031a73ce2c2b401319ae0034d",
+          "literal_value_sha256": "938b2fbc0e48bca9a13ff687c2eb25fe1a689869bb49262e5cc9366f59922251",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 77,
+          "start_utf8_column": 9,
+          "end_line": 77,
+          "end_utf8_column_exclusive": 93,
+          "source_span_sha256": "80d38e15becb5f79bdc2343c350a03a8db1363914949178c2c6dfb2b4a1b6a74",
+          "literal_value_sha256": "451c6e2bd03ca8125d3a67a1ca146d4fc92a8b4a55b0864f40be1b3681a93540",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 78,
+          "start_utf8_column": 9,
+          "end_line": 78,
+          "end_utf8_column_exclusive": 164,
+          "source_span_sha256": "5fbffe65648ff4953924f37e454100bb2d7b95cbc46087d81e28257a310d9b3a",
+          "literal_value_sha256": "50d069eb6f13946f430b9949662a1dfe1427122ca13835eb4d251c828cb57da1",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 79,
+          "start_utf8_column": 9,
+          "end_line": 79,
+          "end_utf8_column_exclusive": 53,
+          "source_span_sha256": "b877852fcfb978920a9f57cf5d388e969d15066e850cb3a374577facee3606f2",
+          "literal_value_sha256": "1fe7b3522b9dbe9c854ef249ec8fde03d5e8b96706fcb0a78493fb0c89a7c5e8",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 80,
+          "start_utf8_column": 9,
+          "end_line": 80,
+          "end_utf8_column_exclusive": 145,
+          "source_span_sha256": "7c35b479379ea948de2a0f4b581f89cd99dcb8f33cb8f00671e78edbd9466bc2",
+          "literal_value_sha256": "1745bbb83e39bf4a5a3b4094795de364d0fe1287c9d3797c0f1139b7302401e6",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 83,
+          "start_utf8_column": 9,
+          "end_line": 83,
+          "end_utf8_column_exclusive": 166,
+          "source_span_sha256": "111b79fb5a0c645517ba49cce6895d4e10e5a9bcc6b88f1f0e08f7a0a5b8d451",
+          "literal_value_sha256": "772d187e656057de972a0749faa39c77451fc64dd3a2c0eeacd40ddf27cf3266",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 84,
+          "start_utf8_column": 9,
+          "end_line": 84,
+          "end_utf8_column_exclusive": 240,
+          "source_span_sha256": "a01edefb52343f9b988e88d544db77ed35c7850c4c9b062c6e247a84f71af8cd",
+          "literal_value_sha256": "939f216b940ef9de7acfcbf4cb53965cc9b260ce3df8edee27c22fa1f1595b88",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 85,
+          "start_utf8_column": 9,
+          "end_line": 85,
+          "end_utf8_column_exclusive": 153,
+          "source_span_sha256": "33e761dc80d7028c36bcf2be3c0dc9be6d8c4eb836cc0d2f8591ee3815ab6bd3",
+          "literal_value_sha256": "2be299b26d01a5dd351d0a7abeb3b897915e977f631d8bed7a1848bffac97e32",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 86,
+          "start_utf8_column": 9,
+          "end_line": 86,
+          "end_utf8_column_exclusive": 233,
+          "source_span_sha256": "ac0bb43efca0369cc36ee5f39521bf05f36617b4f3fa0d335378e117980748ed",
+          "literal_value_sha256": "9384ecb4814ee93aa9c6ff5218187517b7bfcdf3c150b47ba91b1d62835b781a",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical prompt, reference transformation or rubric/endpoint prose",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 129,
+          "start_utf8_column": 12,
+          "end_line": 129,
+          "end_utf8_column_exclusive": 153,
+          "source_span_sha256": "5a950908475f33a1a9b159e8f2a1a84829e8bebbf1b75423d07d95f9e3a0913f",
+          "literal_value_sha256": "63f4c625c4005ecad4860f6bd87b370758cd4ba0de3215289c9e99fd14825917",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical management or historical reference authoring note",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 133,
+          "start_utf8_column": 12,
+          "end_line": 133,
+          "end_utf8_column_exclusive": 159,
+          "source_span_sha256": "0b127abe0625c0f4c9effa8c63d5b53cc8b4f8c15ebb3c00527821ef4f5cb671",
+          "literal_value_sha256": "8abae9478eeb49593aa6a7adc470782c9aec5a2884342d5653295378059f2094",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical management or historical reference authoring note",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 136,
+          "start_utf8_column": 8,
+          "end_line": 139,
+          "end_utf8_column_exclusive": 51,
+          "source_span_sha256": "de8d566a3047b73633c709faea8b784fda01bf225beaa9fd5951491103e7db12",
+          "literal_value_sha256": "3d6682fb2b9b6684a27a8ee997c99f5824841e31ad83bb62eb14edaaa7af0d82",
+          "classification": "reserved_clinical_expression",
+          "reason": "Clinical management or historical reference authoring note",
+          "owner_scope_review": "approved"
+        }
+      ]
+    },
+    {
+      "path": "orthoeval/freeze.py",
+      "base_git_blob_sha": "401d87a7d2c52ccb9f8fea347beba0229011ec29",
+      "base_blob_sha256": "fd500d84f6ab8ebbed408a1bafd871f4dc1d7fca9503747889ae455c7f6e0703",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/information_audit.py",
+      "base_git_blob_sha": "1f7ce12cbd66811c069d4cf72feb03b03e7391dc",
+      "base_blob_sha256": "e4df4c8bc774194d6c33e25eab67aed75999e88f79842b20cd244abe814416b4",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/llm.py",
+      "base_git_blob_sha": "33b6f22f9a1529fa67f9d9f789a5e73575bf8eb1",
+      "base_blob_sha256": "e29d0009ff3171a1b59fb71f11b35bfc3957d2d3e3085f3dcf6132a370b3bd4d",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/metrics.py",
+      "base_git_blob_sha": "21ee399ede59d3fd724ca41b862de7f226cf28e0",
+      "base_blob_sha256": "42b7623ef7b287b5546b1b0cd25b17181dd22ede248eb3fdc6f080bd2c2b0a59",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/prompts.py",
+      "base_git_blob_sha": "38912624fc897f9aed3ddaab381130907449be03",
+      "base_blob_sha256": "f2a2a94ed258a741578239c2015e09d88eb0a1b40fad9d8e58338b763aab9fe4",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/remediate.py",
+      "base_git_blob_sha": "a47828793dc347cbe9b61b65ceb4aa726f23d1da",
+      "base_blob_sha256": "882dd68ab797e569e6029af5dc3b7b179242a35f97b4c70d29f4adc52d48b91d",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": [
+        {
+          "start_line": 61,
+          "start_utf8_column": 8,
+          "end_line": 63,
+          "end_utf8_column_exclusive": 70,
+          "source_span_sha256": "29c455fb9d7425dee2fbc3fa3f785ef2fea8465422abc3b3e7e44433a42776d1",
+          "literal_value_sha256": "e8ad75cd8ea0f20ae39911f065cfb96312f06c1e375c35bdb24f6f248d042d06",
+          "classification": "reserved_clinical_expression",
+          "reason": "Reference authoring/design prose emitted into clinical assets",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 65,
+          "start_utf8_column": 7,
+          "end_line": 65,
+          "end_utf8_column_exclusive": 15,
+          "source_span_sha256": "528784b364a2e4712426a6f229951542b9b669eaceebda59a4ce7ec426064e08",
+          "literal_value_sha256": "a77de8a6daa1129516b14c8ca1e233a51a8414b202eac7c8acfbb9b485046ad4",
+          "classification": "reserved_clinical_expression",
+          "reason": "Reference authoring/design prose emitted into clinical assets",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 65,
+          "start_utf8_column": 17,
+          "end_line": 65,
+          "end_utf8_column_exclusive": 20,
+          "source_span_sha256": "798640599597df7a8daa32b1132f07850a68b5e71bd295650399a38074f52804",
+          "literal_value_sha256": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+          "classification": "reserved_clinical_expression",
+          "reason": "Reference authoring/design prose emitted into clinical assets",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 65,
+          "start_utf8_column": 24,
+          "end_line": 65,
+          "end_utf8_column_exclusive": 109,
+          "source_span_sha256": "9603228223c6348651b0b11f4372dc835c96c57cf3e62c5f87c5fdbe14d2b777",
+          "literal_value_sha256": "1c2bc686ea84b9d1eb740f4830d492c85ecb014fae09b2667eac74e3e33ae2a4",
+          "classification": "reserved_clinical_expression",
+          "reason": "Reference authoring/design prose emitted into clinical assets",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 66,
+          "start_utf8_column": 7,
+          "end_line": 66,
+          "end_utf8_column_exclusive": 15,
+          "source_span_sha256": "528784b364a2e4712426a6f229951542b9b669eaceebda59a4ce7ec426064e08",
+          "literal_value_sha256": "a77de8a6daa1129516b14c8ca1e233a51a8414b202eac7c8acfbb9b485046ad4",
+          "classification": "reserved_clinical_expression",
+          "reason": "Reference authoring/design prose emitted into clinical assets",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 66,
+          "start_utf8_column": 17,
+          "end_line": 66,
+          "end_utf8_column_exclusive": 20,
+          "source_span_sha256": "955cca1ceba45052d85984d3a2565f4ce25b7488602c60a165598bf80b26e472",
+          "literal_value_sha256": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c",
+          "classification": "reserved_clinical_expression",
+          "reason": "Reference authoring/design prose emitted into clinical assets",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 66,
+          "start_utf8_column": 24,
+          "end_line": 66,
+          "end_utf8_column_exclusive": 92,
+          "source_span_sha256": "64ef3768d59c88f59770b54109142bd1b33e36b8bf983637505fb6b8c4c3d677",
+          "literal_value_sha256": "55ef00e3a82e29e28e7adf9dd0d6eb62fbee9cfa3988f3bee9c9198dfab2d53f",
+          "classification": "reserved_clinical_expression",
+          "reason": "Reference authoring/design prose emitted into clinical assets",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 67,
+          "start_utf8_column": 7,
+          "end_line": 67,
+          "end_utf8_column_exclusive": 15,
+          "source_span_sha256": "528784b364a2e4712426a6f229951542b9b669eaceebda59a4ce7ec426064e08",
+          "literal_value_sha256": "a77de8a6daa1129516b14c8ca1e233a51a8414b202eac7c8acfbb9b485046ad4",
+          "classification": "reserved_clinical_expression",
+          "reason": "Reference authoring/design prose emitted into clinical assets",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 67,
+          "start_utf8_column": 17,
+          "end_line": 67,
+          "end_utf8_column_exclusive": 20,
+          "source_span_sha256": "c2e8c0cc2e73b9bd1ba9ef1979e73169b471e25b0e9909efe98fde462c0bf55f",
+          "literal_value_sha256": "6b23c0d5f35d1b11f9b683f0b0a617355deb11277d91ae091d399c655b87940d",
+          "classification": "reserved_clinical_expression",
+          "reason": "Reference authoring/design prose emitted into clinical assets",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 67,
+          "start_utf8_column": 24,
+          "end_line": 67,
+          "end_utf8_column_exclusive": 72,
+          "source_span_sha256": "ab19410256d958b56fb97a42cfd58de7b1b19e15865d8d6a1ec0ad011754e5f8",
+          "literal_value_sha256": "afd496d8564c5734cf462414697ad8c5ed03fcf847d4685f37274c6247598d16",
+          "classification": "reserved_clinical_expression",
+          "reason": "Reference authoring/design prose emitted into clinical assets",
+          "owner_scope_review": "approved"
+        }
+      ]
+    },
+    {
+      "path": "orthoeval/reporting.py",
+      "base_git_blob_sha": "f213dffaa6ab50fcecb309c30f92629e37a0e1b4",
+      "base_blob_sha256": "d7c50f46cd44fa8c1aea74fe0c8f5d9e6b0cba35533b58c8711e07782a81e370",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/runner.py",
+      "base_git_blob_sha": "982aa2358008d2f3e16010af4e801361be7b282b",
+      "base_blob_sha256": "56dbcb4287d2b9ec26f6a9d1bf557741e6a1f9706025c1d626019c9380505875",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "orthoeval/schema.py",
+      "base_git_blob_sha": "bbaa20d2652686f5c5beb06221006fa3e444d8bd",
+      "base_blob_sha256": "c3c0358a702c4175f07ad8d17e1d47a552b9a75c11130e52a2fe776477355443",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "requirements-hashed.txt",
+      "base_git_blob_sha": "4bc5523cd799a50b323c8698083fd45f6dc95055",
+      "base_blob_sha256": "b8b7a9172cc48fe59b413a757a66495f6b77a87424ce37bda5554c484621686d",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "requirements.txt",
+      "base_git_blob_sha": "c9de13f88c2e2667a987eab9951c47ec456b0a3f",
+      "base_blob_sha256": "f0c818ca1c9a55d7a80ed036d1e2de6f019acde9974516308e3246388b63f1ec",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "tests/test_analysis.py",
+      "base_git_blob_sha": "c9c4970b18ca3c15c3dc211efe2476d46d3da79c",
+      "base_blob_sha256": "9ffc2c061bcd39b04795ddaece78a042921f1f274bce4ad4344c9267901a8c81",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "tests/test_annotation.py",
+      "base_git_blob_sha": "3a13768e3858cfe74e183a234d6229e81efe9245",
+      "base_blob_sha256": "9f3dd1658df3b5f94c3ac14c12ce6e33de4274c497f27b4220c0b5a6d03d27a7",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "tests/test_control_remediation.py",
+      "base_git_blob_sha": "5e1c1c75f584ff76cf1864843c5941233a55d802",
+      "base_blob_sha256": "3cfeb08d949611af07469027d65f65c4908da82e28b6f65ceb60caaaea257c8d",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "tests/test_dataset.py",
+      "base_git_blob_sha": "b3ba2cb2532d9f3da3065826734165baf15f1b99",
+      "base_blob_sha256": "836bcb8c12241c219947c26a816fd8c9530264cdbe82c7194d92323f0bd967a9",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "tests/test_dataset_freeze.py",
+      "base_git_blob_sha": "d5b15e780f116565c3f72307a27f0e8b1a864f35",
+      "base_blob_sha256": "1862f0a7305327a7445b6c299f9fed13a4a7f48f7f7f101185f7ece61bfae320",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "tests/test_evaluation.py",
+      "base_git_blob_sha": "eddb7185eca4f0671136ee4445a3cadabce9df3a",
+      "base_blob_sha256": "598d2b13f139d28cb8a85e425ef973dca3b6737df4e2ea735009914591de960b",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "tests/test_evaluation_analysis.py",
+      "base_git_blob_sha": "2e5a1a86a5a7a950b12952103e694babab45da12",
+      "base_blob_sha256": "778cc265d6dcb057179cb434c97551596ef781700c135074b7fc7566bc06509a",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "tests/test_evaluation_plan.py",
+      "base_git_blob_sha": "55b0a249b3c0ae799a62a1691db788225abd986f",
+      "base_blob_sha256": "e61fd08dee3e9410add564354dde835db2586478f61f58809eede852ba4e3bd3",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "tests/test_evaluation_runner.py",
+      "base_git_blob_sha": "709b3c48ee0834b6c03053b3f3810594dec96206",
+      "base_blob_sha256": "305e03baf6ae66295f48c41e0335891991024f61a225e0742d04481825b9d9b0",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "tests/test_experiment.py",
+      "base_git_blob_sha": "4d120f7582ee7e4424b631c25886ab872f9032f7",
+      "base_blob_sha256": "996493fda4bfb09345ace2ee496a31ab0e731ac98b893b15a89fc7df1852b8b2",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "tests/test_final_candidate.py",
+      "base_git_blob_sha": "378a28faf8476a1b73394db895637e08a884e4d8",
+      "base_blob_sha256": "0aee4cd5b9dc8f0ab9476d1f7cdc389b46b5eb382232e1636dd3351f65bbef41",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": [
+        {
+          "start_line": 127,
+          "start_utf8_column": 11,
+          "end_line": 127,
+          "end_utf8_column_exclusive": 32,
+          "source_span_sha256": "224e7279ce619c87032ef668509d72cc077e912e5cc01bfce2071793bcc91975",
+          "literal_value_sha256": "f83bc08ee174266593d63a488ad17c178c9e9d31149f6f4bd84e77f5f738c739",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 128,
+          "start_utf8_column": 11,
+          "end_line": 128,
+          "end_utf8_column_exclusive": 36,
+          "source_span_sha256": "2861b3001472ebb2aa93ff3725e6718d5927b6565a328a89551a808a67082ea2",
+          "literal_value_sha256": "a1f3d1b82ad8ee24ca913ca7f795cb837452b45c407a1213df618cb6e286c01a",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 129,
+          "start_utf8_column": 15,
+          "end_line": 129,
+          "end_utf8_column_exclusive": 43,
+          "source_span_sha256": "befea30a7d8f4b82415c069b79e37024177c2095b39287df14b0eeee748162fc",
+          "literal_value_sha256": "98ed4e3fabb198b3bc7e655a643265c637f342fe1c06bbd6dbc1598813a5ed41",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 130,
+          "start_utf8_column": 15,
+          "end_line": 130,
+          "end_utf8_column_exclusive": 40,
+          "source_span_sha256": "f4bbfc29d6f282814b6aff766912f7248e2cab3ae536994881bc965b874911ab",
+          "literal_value_sha256": "5f5f5437bfa278ae87d1caa4ae321d2bf2ca793d939111c26dd8867d5ff9178f",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 131,
+          "start_utf8_column": 11,
+          "end_line": 131,
+          "end_utf8_column_exclusive": 45,
+          "source_span_sha256": "7f330d7ab123712b16d7cd386515cf145ce43a80f33262d1cd7f279960042c44",
+          "literal_value_sha256": "f3b852d1156df29e13d61756031b88fb622a331586d2f0ee45eec3fff0c46024",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 132,
+          "start_utf8_column": 11,
+          "end_line": 132,
+          "end_utf8_column_exclusive": 30,
+          "source_span_sha256": "2ac3cb68c1321eb5930973908b0cab6666e8ca3551fbff29add18cca759ffef6",
+          "literal_value_sha256": "992aaf433d26c1e00218bd0ae4ce8246390e71a5b9ff7032e964da685fbfeddb",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_information_audit.py",
+      "base_git_blob_sha": "fa0ce8b1e711b7d50131144137026649418f056a",
+      "base_blob_sha256": "9ae43913adb3af01d4de10044430faa81729dd2c76a7ab01f7139dd9b267145a",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "tests/test_llm.py",
+      "base_git_blob_sha": "ee068d6443f839c788c319088c6edee7f14fcf9d",
+      "base_blob_sha256": "b7d8c4a6c75e5cc939c6139e0bf753ae44507785775112bf271c76f0a29d81b9",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "tests/test_ortho002.py",
+      "base_git_blob_sha": "efbbd5f11aaa4b64bb4d497047eef7c6823a97e9",
+      "base_blob_sha256": "b54498b8d9ff284116161031c5cadcf5816aceacbbe39c9a54abc013be8739f1",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": [
+        {
+          "start_line": 30,
+          "start_utf8_column": 15,
+          "end_line": 30,
+          "end_utf8_column_exclusive": 24,
+          "source_span_sha256": "ce1332d7319e3711e680b13f150a5398bdea4f985d8e849ea0487b5e64ace5ee",
+          "literal_value_sha256": "e40ef2b9329c4dfcaeb3929cc821cb882295593a8bf780bc23b5648315fa3678",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 31,
+          "start_utf8_column": 15,
+          "end_line": 31,
+          "end_utf8_column_exclusive": 44,
+          "source_span_sha256": "a62d9622b31fc748f44eaf2b85036b58f21b049d8b67bbcc107870a9da4a29c3",
+          "literal_value_sha256": "95f7108bb0d1b55e1413672739881dd949c985b18378d8eb0fba1a5721ae648d",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 36,
+          "start_utf8_column": 16,
+          "end_line": 36,
+          "end_utf8_column_exclusive": 31,
+          "source_span_sha256": "e244e0ae8a086d31793d1d1efd85dcafbeb5f76530a86b441f4fc37a6b15ec94",
+          "literal_value_sha256": "5b5d20654c41e398833e02adbaa166f9d567a7507decf50999ad7e805680b595",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 37,
+          "start_utf8_column": 16,
+          "end_line": 37,
+          "end_utf8_column_exclusive": 31,
+          "source_span_sha256": "ed765f836aa16c0edc8a5930169e086f844155f134d39546ebd188803222edb2",
+          "literal_value_sha256": "03ad31fecee32004faa2762e7044025ec8bdb89492065d1a92f3b1d27e40d1ce",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 38,
+          "start_utf8_column": 11,
+          "end_line": 38,
+          "end_utf8_column_exclusive": 25,
+          "source_span_sha256": "98767e930ea5843cfaf7d5154c7ad4ea573bf96b824323a0939db6a0458018da",
+          "literal_value_sha256": "6e2feec83b8ab39c8ae21427a8f2e777825c645108669aadd7e9c2ca8a2b3ffa",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 39,
+          "start_utf8_column": 11,
+          "end_line": 39,
+          "end_utf8_column_exclusive": 27,
+          "source_span_sha256": "fde4fd7ed41ceaca0bb4dd992689be31fbb02f2252738d0212604a2a0400fec4",
+          "literal_value_sha256": "1bd86e06d963120918fd496dad060b9164242865a582684fa90e8c772befcf43",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_ortho003.py",
+      "base_git_blob_sha": "c82d80cda8530f0d91540ff098592834f5626316",
+      "base_blob_sha256": "a8ebbacae196e9cb872eb69e1a84ff391a256abc11d53f9ca656efa3b469b215",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": [
+        {
+          "start_line": 29,
+          "start_utf8_column": 15,
+          "end_line": 29,
+          "end_utf8_column_exclusive": 32,
+          "source_span_sha256": "740e6da3c27b432e35eff392919bb03d5748e4f0ab86696af1fba06d655a7b68",
+          "literal_value_sha256": "949d7dc420db0a74b31d420ce93afa68302dd1a63826ff52aa9c5814fa07de33",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 30,
+          "start_utf8_column": 15,
+          "end_line": 30,
+          "end_utf8_column_exclusive": 21,
+          "source_span_sha256": "8a657cd9d54b90b6d879154e188d110ef6c6acb45d4aa931ac4851466d5ae2d7",
+          "literal_value_sha256": "8892b24be57fe8c530b6fc065bbfc2c8b69f891162cc8da3155e111f32effc62",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 31,
+          "start_utf8_column": 16,
+          "end_line": 31,
+          "end_utf8_column_exclusive": 30,
+          "source_span_sha256": "8e8bf4da31c9c0ec86feeb72ed9536b4b6dfea7cff3427d52be6bd10cbbae706",
+          "literal_value_sha256": "802e5173b3f8fbd822a21fa71bb52e2d817c65e35720bf17ed868adde448db69",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 32,
+          "start_utf8_column": 16,
+          "end_line": 32,
+          "end_utf8_column_exclusive": 31,
+          "source_span_sha256": "ed765f836aa16c0edc8a5930169e086f844155f134d39546ebd188803222edb2",
+          "literal_value_sha256": "03ad31fecee32004faa2762e7044025ec8bdb89492065d1a92f3b1d27e40d1ce",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_ortho004.py",
+      "base_git_blob_sha": "cc3d1b5296d473fa6e1744c9c4ce9ed0d3d51b7d",
+      "base_blob_sha256": "11dac24c7c1550ec2c5cf77f7b5d4a03fc5f31d07479bb075935c29a2f0b1b17",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": [
+        {
+          "start_line": 29,
+          "start_utf8_column": 15,
+          "end_line": 29,
+          "end_utf8_column_exclusive": 23,
+          "source_span_sha256": "816067e90f3b4dc5aff57c8a5d4e56c207b53a1148ab742588c3650eaab929be",
+          "literal_value_sha256": "870df5800e8912bf7dadb6f4404b616842f5e8be4ffe5d3787f8d25291804554",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 30,
+          "start_utf8_column": 15,
+          "end_line": 30,
+          "end_utf8_column_exclusive": 47,
+          "source_span_sha256": "5fe6e616a78b2bfafd4da22bef7bb732147c8af4e1e616af80567324e945a0e9",
+          "literal_value_sha256": "373e6a74372ad450998955e8dd971090269a928f933296ba9a51707c3e4c95de",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 31,
+          "start_utf8_column": 16,
+          "end_line": 31,
+          "end_utf8_column_exclusive": 55,
+          "source_span_sha256": "90406211f5752d49eb94829181591948484d50ea89480a4bf99ebe0bfec40183",
+          "literal_value_sha256": "d0d732dec80341608c1e37463f9dbbde532e83b407adf591cc6b03bfd9cd3e92",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 32,
+          "start_utf8_column": 16,
+          "end_line": 32,
+          "end_utf8_column_exclusive": 31,
+          "source_span_sha256": "ed765f836aa16c0edc8a5930169e086f844155f134d39546ebd188803222edb2",
+          "literal_value_sha256": "03ad31fecee32004faa2762e7044025ec8bdb89492065d1a92f3b1d27e40d1ce",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_ortho005.py",
+      "base_git_blob_sha": "6b7d0f8edfb74dbc59fe68fe1a647a68b42fbd20",
+      "base_blob_sha256": "c644009dc9482330168f6aed8f818db9a1fde4793d900113f6e12232bad76361",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": [
+        {
+          "start_line": 29,
+          "start_utf8_column": 15,
+          "end_line": 29,
+          "end_utf8_column_exclusive": 50,
+          "source_span_sha256": "8c09d6b362f413176c4d65266190c5b632aae53d5fbea729e66f4b8e741dbb69",
+          "literal_value_sha256": "e9a586fc02b9ee6d4bbf05ba14607417fd91cdd50227e35c2e159df37b4d9a0a",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 30,
+          "start_utf8_column": 15,
+          "end_line": 30,
+          "end_utf8_column_exclusive": 67,
+          "source_span_sha256": "b706f273ab1e78bf981afd7bb58ec928fc1f8cc36b903b1aabd2f55df15e0d5f",
+          "literal_value_sha256": "89a923829997d567d772998087bb5d6467789b316152058ab5e0aa16ca71bb80",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 31,
+          "start_utf8_column": 15,
+          "end_line": 31,
+          "end_utf8_column_exclusive": 40,
+          "source_span_sha256": "4b04cb3baf24dba552ab059665a0da5c27bc9ed7755c9d9aab7cfcd100255a0c",
+          "literal_value_sha256": "206e5f2fa756fb4d1e94bb860ecb9c32f53812db947b401b97cbfb1f0675313e",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 32,
+          "start_utf8_column": 16,
+          "end_line": 32,
+          "end_utf8_column_exclusive": 43,
+          "source_span_sha256": "0a5fbe8fac51e92cb26853873b62364f51d6fb9f4d738a1fb4cc7630b70c8487",
+          "literal_value_sha256": "89f8ddcaf5f04ed8200e27fae7f20f5b886291975f08c8d2918c59558c8c7693",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 33,
+          "start_utf8_column": 16,
+          "end_line": 33,
+          "end_utf8_column_exclusive": 44,
+          "source_span_sha256": "423657de6972b6a166c1d20d7941f019b344a0ae1818e6aa95b5c2fc52b43c05",
+          "literal_value_sha256": "ba88a33e02e5b4ea73d7263d576a2b4234f34790631b1ae7b1cf00cabfa812ed",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 34,
+          "start_utf8_column": 16,
+          "end_line": 34,
+          "end_utf8_column_exclusive": 31,
+          "source_span_sha256": "ed765f836aa16c0edc8a5930169e086f844155f134d39546ebd188803222edb2",
+          "literal_value_sha256": "03ad31fecee32004faa2762e7044025ec8bdb89492065d1a92f3b1d27e40d1ce",
+          "classification": "reserved_clinical_expression",
+          "reason": "Expected clinical excerpt in a regression assertion",
+          "owner_scope_review": "approved"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_ortho_batch1.py",
+      "base_git_blob_sha": "ed04d1305d83094e9b01f8887c602e0cbbba78c7",
+      "base_blob_sha256": "d8bbcc540fbd1228d1ab7b918e2ce705ae1c9852e54231675e0789fb287ef89e",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": [
+        {
+          "start_line": 16,
+          "start_utf8_column": 22,
+          "end_line": 16,
+          "end_utf8_column_exclusive": 40,
+          "source_span_sha256": "f112f1a8705bcf6d3079c52c432cf0c7b52b8d4db2cd52a7c521e8ac8ea3fd84",
+          "literal_value_sha256": "dfb236cf0d7bde8ee20881fc6e0285a272ed19aae27d9d94da3e9dc67717a210",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 16,
+          "start_utf8_column": 42,
+          "end_line": 16,
+          "end_utf8_column_exclusive": 58,
+          "source_span_sha256": "f7c5ce3704cf01f0ec5318e03e4f22f78d7453fbbb54cedf42d7e340797b77ab",
+          "literal_value_sha256": "74e8c8b018abbb89105c9a6e79c737d4a1fe70541b9a8aca2ba14a456bef077a",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 18,
+          "start_utf8_column": 22,
+          "end_line": 18,
+          "end_utf8_column_exclusive": 64,
+          "source_span_sha256": "2cfdcf1b981317858b292d263c8fe50a4e322758768affc07e9f7e613e69207e",
+          "literal_value_sha256": "46e1c963b2b889890d0fa73a83861f1db3574dba7ffee2298ba94d88c1d4d465",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 18,
+          "start_utf8_column": 66,
+          "end_line": 18,
+          "end_utf8_column_exclusive": 75,
+          "source_span_sha256": "3a699e91841c37da3e6f11c7982ab16197775713b8d9f0259227df0f8faa66ce",
+          "literal_value_sha256": "754870500e847a91f4a6b3f3448782da7ac89b340f93a078f9cc032f553bd375",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 20,
+          "start_utf8_column": 22,
+          "end_line": 20,
+          "end_utf8_column_exclusive": 50,
+          "source_span_sha256": "0915f8968cb165581e8547d97264adee51580d94ec6caf84a24fcd5556bda391",
+          "literal_value_sha256": "892b0e63504fdd6522213594a00c5e76e62e78e93069d16f6ed35079db460e7a",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 20,
+          "start_utf8_column": 52,
+          "end_line": 20,
+          "end_utf8_column_exclusive": 74,
+          "source_span_sha256": "a3d3f2906fcb14fc494f4cf33ddc4cd62f77704f124d3a703af93d5eec595fce",
+          "literal_value_sha256": "a4e3fa9f2aecbb862c1742b7641d05dddd84f9febc9fa4b4f4e373cc037f4a0a",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 20,
+          "start_utf8_column": 76,
+          "end_line": 20,
+          "end_utf8_column_exclusive": 94,
+          "source_span_sha256": "4c74bf23abaa0e4d7cc9424d5f1ce5ccde04d6225993365c5237e74ad1c61241",
+          "literal_value_sha256": "ff5c20c058304eb35006c5a684a2a18eb436ba505bc5b54e53c82246305a6ae3",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 22,
+          "start_utf8_column": 22,
+          "end_line": 22,
+          "end_utf8_column_exclusive": 44,
+          "source_span_sha256": "9cf289e725e281a6d89507e58c72ecad1151d9300566a7a2e8f5193db77a6821",
+          "literal_value_sha256": "478101498c1e9b98887d8c2a52ec03c3f330b99a3e6c96a5125d6a8aa126cfdf",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 22,
+          "start_utf8_column": 46,
+          "end_line": 22,
+          "end_utf8_column_exclusive": 61,
+          "source_span_sha256": "109b16aafe98a5b9c4fc214d0c72183a6b7cf002f8f1e463ffe3609bd626c31a",
+          "literal_value_sha256": "ad18688bd313932fe70833a16ce354bab87c11ab7d44ace2df4c87e6e89163cf",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 22,
+          "start_utf8_column": 63,
+          "end_line": 22,
+          "end_utf8_column_exclusive": 76,
+          "source_span_sha256": "4394ce8d1132362127f0a50e11d88fb4d056e502aea4cd0a9707607e09d03079",
+          "literal_value_sha256": "04672b6250d6c6a27c32fd926d41b3b15601f3f61db9451e0c0f97f17a0fd089",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 24,
+          "start_utf8_column": 22,
+          "end_line": 24,
+          "end_utf8_column_exclusive": 42,
+          "source_span_sha256": "8ed1e145c3eaadfbddb5011cc758aef93498e70af92dd05338c3f76a1aa14395",
+          "literal_value_sha256": "de54418ade47acddcc763a369a6ebc489df8150608b314e1fccb09fb7d5b0a7a",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 24,
+          "start_utf8_column": 44,
+          "end_line": 24,
+          "end_utf8_column_exclusive": 56,
+          "source_span_sha256": "3dc568e0c14998afe504224e76b07af1e28c9e1f1f6f58fd0c1f7617f60ac247",
+          "literal_value_sha256": "f5f0dfdc671d0099040c43af1e859303ef6ad326f4ee10c1eec2573b8906a992",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 26,
+          "start_utf8_column": 22,
+          "end_line": 26,
+          "end_utf8_column_exclusive": 38,
+          "source_span_sha256": "2969ade030b41e6633eca313ee40737743e89e77f5057e1cd047d09cbc607c28",
+          "literal_value_sha256": "67b9edc40b99af2cc39a57a598baeceaba3bde7c88f9d5f6ebba12296f982b47",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 26,
+          "start_utf8_column": 40,
+          "end_line": 26,
+          "end_utf8_column_exclusive": 49,
+          "source_span_sha256": "660d0a69f937494a776eb64c2eafdaa12313e0105f45ab5a5b246ee73fd77203",
+          "literal_value_sha256": "9b48f3f527a6e6fd6eb809c4a9a67d3c7b2f2543f368651d7860833a76f4ee6e",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_ortho_batch2.py",
+      "base_git_blob_sha": "9ae8a292195bf9aa0b3d0b00a5f98a589638bbc6",
+      "base_blob_sha256": "6728875a3b204e5bfe7c7ecf793ce0d862d608061144e9293191533629a4ee5c",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": [
+        {
+          "start_line": 16,
+          "start_utf8_column": 22,
+          "end_line": 16,
+          "end_utf8_column_exclusive": 49,
+          "source_span_sha256": "fa160f705198ff8a5011ade8238f59c03cf297053bf61d40227546489118e35c",
+          "literal_value_sha256": "293b7417cf9d5a74d7973d1dcf39ca3cc4bc9f29a75b50803859c222f58daae0",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 16,
+          "start_utf8_column": 51,
+          "end_line": 16,
+          "end_utf8_column_exclusive": 88,
+          "source_span_sha256": "a962fedc325fccdb4f12016405d012726b9b1877dc6c37e9b67f72bb2695b374",
+          "literal_value_sha256": "4e26d92ea1a47b684d9a5092e04bb8d442194b0d42c0e9511226499a3bd36155",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 18,
+          "start_utf8_column": 22,
+          "end_line": 18,
+          "end_utf8_column_exclusive": 49,
+          "source_span_sha256": "40d3c07ec4c5911a03c76256517988f8a9776a435b61f14c3fc31c9e77ca5331",
+          "literal_value_sha256": "f04d404ef60f48be33b770a2ebdc85677c8907252c3bde50851464c39aa3d37a",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 18,
+          "start_utf8_column": 51,
+          "end_line": 18,
+          "end_utf8_column_exclusive": 81,
+          "source_span_sha256": "2adb87da1f9a0b945b464a0f19c23e14772feb2bdb53109b295636b7175134e9",
+          "literal_value_sha256": "9b06ba66a059aec68ee7a46a0045aee5419b956b0ec4566fb5af36c09aacadfa",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 18,
+          "start_utf8_column": 83,
+          "end_line": 18,
+          "end_utf8_column_exclusive": 100,
+          "source_span_sha256": "82823129a8dc9c5c5ab979609035a6c8da5a54a5bac57814c37ec87a728fc4d6",
+          "literal_value_sha256": "2b30b2faaba6abbabcc0c503fc385a088bf24712523289c0d0b5471f46b93f3f",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 20,
+          "start_utf8_column": 22,
+          "end_line": 20,
+          "end_utf8_column_exclusive": 43,
+          "source_span_sha256": "36c3d64694857ba0f98f60ddc893180ceb5664273b73051fd421a3ddc6d08063",
+          "literal_value_sha256": "da21800b6a781bde1cf7e4988ff892a784fe98ff35705ef0a0e939efe69ec383",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 20,
+          "start_utf8_column": 45,
+          "end_line": 20,
+          "end_utf8_column_exclusive": 77,
+          "source_span_sha256": "f7f969246c1fe3c4f262c3bfaa0ae8133685e80604f2cc9f777a19b949a6e97f",
+          "literal_value_sha256": "9f8b0bbfcf006503be24dba1d96151a532367a933902faa952617c9acef6596c",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 22,
+          "start_utf8_column": 22,
+          "end_line": 22,
+          "end_utf8_column_exclusive": 40,
+          "source_span_sha256": "b8bab4f0a90887403c725dd00e9b483aeab144635f71efe6f255926be51f12a1",
+          "literal_value_sha256": "8c836a817151cd0eb3adca92ba1efc31ff7911a803910530cdeb21df0a154cc6",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 22,
+          "start_utf8_column": 42,
+          "end_line": 22,
+          "end_utf8_column_exclusive": 75,
+          "source_span_sha256": "e4336ba0e98dfa7d9a3825563a6fde8c6bc0ea20f1ab66cb371c11902fe490c0",
+          "literal_value_sha256": "1eef82b3439a036b68821cc99057d6c5e9eec4e4501b511912eee059d703a621",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 24,
+          "start_utf8_column": 22,
+          "end_line": 24,
+          "end_utf8_column_exclusive": 34,
+          "source_span_sha256": "757f597c1b38bd050ab07bd5f1e84d007d438a7865dc45000225659fccabf3fb",
+          "literal_value_sha256": "a1b8e31a30284828c4e444df2bbf1ff40d12a451193cddf4d982bce3df05922e",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 24,
+          "start_utf8_column": 36,
+          "end_line": 24,
+          "end_utf8_column_exclusive": 68,
+          "source_span_sha256": "dec6ba07c9e2b24e75d460971e799e0fe4a1f7597f8321ca8c3e8a234a2dbf27",
+          "literal_value_sha256": "7cf7c28f4ebe52214f21aee2fe038cda5013ad9dac8d5618b02f72407d7089ad",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 24,
+          "start_utf8_column": 70,
+          "end_line": 24,
+          "end_utf8_column_exclusive": 95,
+          "source_span_sha256": "094ba7423f6bb04df1730e96b2b982fe4ead47e3d019aa8c9c157954221d3644",
+          "literal_value_sha256": "b80908ccdb0f1e297dfe0c97f14e90d6415a8850b950a9cef9c98dae6d80de3e",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 26,
+          "start_utf8_column": 22,
+          "end_line": 26,
+          "end_utf8_column_exclusive": 49,
+          "source_span_sha256": "9a265e33b771e40bb59bc521b1f934f98781973e7482d3c1ef9a419f1faa74b4",
+          "literal_value_sha256": "c6b9c0ee0826279a5f8057eb63d8a97f0013319397a02dce872a274a0e16eb01",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 26,
+          "start_utf8_column": 51,
+          "end_line": 26,
+          "end_utf8_column_exclusive": 63,
+          "source_span_sha256": "24e1c2c06c92a4d797749db06bbb2c6cf8415762fcf2d1d0e03c5b57740ef102",
+          "literal_value_sha256": "d67b823b3d6894d844044fa191179f2b0bffdc69136fb8e9bf4675cdf1de6c7d",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 26,
+          "start_utf8_column": 65,
+          "end_line": 26,
+          "end_utf8_column_exclusive": 76,
+          "source_span_sha256": "5f5ba0863e77d2d07704250d3470e72eafcfc88174935038746a85bd1c0f9750",
+          "literal_value_sha256": "122403b499e348fbe72f384fc5a4aea9397664b5542e814fdb1ac4ee0b9f173f",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_ortho_batch3.py",
+      "base_git_blob_sha": "f4d7cf3901bbd33815c090ae9d114e154f66f5c7",
+      "base_blob_sha256": "3264b37aebbd8d679dccba531ca8096cbfa8b87a40168cf5785aa139e5267d33",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": [
+        {
+          "start_line": 16,
+          "start_utf8_column": 22,
+          "end_line": 16,
+          "end_utf8_column_exclusive": 51,
+          "source_span_sha256": "6ed3eeb22e4121e313d278e6f31e4ccb2078e795f88edb309fb88d2429d96cc0",
+          "literal_value_sha256": "a351028645d4c392350857f18b7f977b83be7764f512bf41e9778326ff262ce5",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 16,
+          "start_utf8_column": 53,
+          "end_line": 16,
+          "end_utf8_column_exclusive": 58,
+          "source_span_sha256": "9431912b8ed4f442856bb02aac3b38436eaabd99119c5f7c39d944bd1f44b9e3",
+          "literal_value_sha256": "e8692ca200b54ddada768e71960a0511416137a374776dcfd1aa8305d0a96fa3",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 18,
+          "start_utf8_column": 22,
+          "end_line": 18,
+          "end_utf8_column_exclusive": 49,
+          "source_span_sha256": "6211a0544aef6893d11c1e3c3f27e237973890aaa5f90c97060bd4c50124a11f",
+          "literal_value_sha256": "5edbc86696be1d12ae92e571bb90132961568be85747ed9186f8e34b7da53f50",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 18,
+          "start_utf8_column": 51,
+          "end_line": 18,
+          "end_utf8_column_exclusive": 59,
+          "source_span_sha256": "fd742075241bcc385f1ced79bafbe516341eb6365580d2b74e9932176de3c90b",
+          "literal_value_sha256": "1f01f2b51e8ad3230627c157e363fd24b8a89c52e59611fb83bdc3291aac3299",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 18,
+          "start_utf8_column": 61,
+          "end_line": 18,
+          "end_utf8_column_exclusive": 78,
+          "source_span_sha256": "82823129a8dc9c5c5ab979609035a6c8da5a54a5bac57814c37ec87a728fc4d6",
+          "literal_value_sha256": "2b30b2faaba6abbabcc0c503fc385a088bf24712523289c0d0b5471f46b93f3f",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 20,
+          "start_utf8_column": 22,
+          "end_line": 20,
+          "end_utf8_column_exclusive": 48,
+          "source_span_sha256": "dd5b323813c3da195613a46c1037e0985ffbfd704e49fd7e5d3f7613820f565b",
+          "literal_value_sha256": "f9360fa52249cb139763f307fbc5a9e56a63859ec410d946f9602d1a621e4011",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 20,
+          "start_utf8_column": 50,
+          "end_line": 20,
+          "end_utf8_column_exclusive": 80,
+          "source_span_sha256": "393acb480db69604fc90399bb839044b1e7c96453fcd96288846803f9591559a",
+          "literal_value_sha256": "23712cd9b76c9ab8cf0cde341d853796659e88fa876bc675efbc3dab793ae02d",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 20,
+          "start_utf8_column": 82,
+          "end_line": 20,
+          "end_utf8_column_exclusive": 100,
+          "source_span_sha256": "4c74bf23abaa0e4d7cc9424d5f1ce5ccde04d6225993365c5237e74ad1c61241",
+          "literal_value_sha256": "ff5c20c058304eb35006c5a684a2a18eb436ba505bc5b54e53c82246305a6ae3",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 22,
+          "start_utf8_column": 22,
+          "end_line": 22,
+          "end_utf8_column_exclusive": 53,
+          "source_span_sha256": "339b43e9936ef29ae068cb8a7708aa26ccd44b2562607409feb6cd60272ebdf9",
+          "literal_value_sha256": "6486f18acb5283bb8ae59f13a30cb80fa4616339e60819ec1aab93371f7bcd40",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 22,
+          "start_utf8_column": 55,
+          "end_line": 22,
+          "end_utf8_column_exclusive": 86,
+          "source_span_sha256": "853a3fd246f6a903ba3f0c66bd6950af95cf5f56823b9e979096003577d9e3c7",
+          "literal_value_sha256": "600df9d54e70e5464af3dca2f022b28e66bbc781eff6e470e9b776c0d4a4c3a1",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 24,
+          "start_utf8_column": 22,
+          "end_line": 24,
+          "end_utf8_column_exclusive": 47,
+          "source_span_sha256": "5c65e99933f71f0eff3f53a1bdf298cd034daa8d991e6bed7b31464d8dbd12b3",
+          "literal_value_sha256": "c188f4a5f9d34fb8266c3f6fd22a9c28f76876bde5b1321db4ad109b90e5d831",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        },
+        {
+          "start_line": 24,
+          "start_utf8_column": 49,
+          "end_line": 24,
+          "end_utf8_column_exclusive": 93,
+          "source_span_sha256": "9874793cf78620ea35a32f6843565de2b88f59200996ddd42f8e001ff59ed6be",
+          "literal_value_sha256": "329745ee8170920c7fb03991cd78d0dcd81dcfada49bf83b934b1c44cf63c651",
+          "classification": "reserved_clinical_expression",
+          "reason": "Case-derived fixture expression; program identifiers and factual counts remain outside copyright claims",
+          "owner_scope_review": "approved"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_pre_freeze_audit.py",
+      "base_git_blob_sha": "8ef6e519f09e1df5417a48a144c7c49426609ff2",
+      "base_blob_sha256": "b0035aaf2a98c4997af772e5895a798e8312423ec94296d1b293f4f6632fd5e6",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": [
+        {
+          "start_line": 29,
+          "start_utf8_column": 30,
+          "end_line": 29,
+          "end_utf8_column_exclusive": 70,
+          "source_span_sha256": "254d0c15b611719188d128663aed73cdc5d21352ed71507d074f15e43a69b59b",
+          "literal_value_sha256": "214c82b35442ab5376ed3fb7c535fd70f079e1b381e4239843a359cc04ef4283",
+          "classification": "reserved_clinical_expression",
+          "reason": "Illustrative clinical/control fixture expression",
+          "owner_scope_review": "approved"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_runner.py",
+      "base_git_blob_sha": "95c051a87707cc9c08dc18d685560879d70cc121",
+      "base_blob_sha256": "ffe29ec058942ead340d50408db8b52ce7543b4f3d9bab2ca2a374539bfb5ee3",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    },
+    {
+      "path": "tests/test_unified_candidate.py",
+      "base_git_blob_sha": "8e5e32dc4bf27767e06d48b0c43da4476144f683",
+      "base_blob_sha256": "9a50cc8087072225a34a1b713a08be4736e909dd640e25f84798918c55ed78ef",
+      "classification": "software_apache_licensed",
+      "effective_grant": true,
+      "clinical_exclusions": []
+    }
+  ],
+  "untracked_private_materials": {
+    "status": "remain_private",
+    "paths": [
+      "results/raw/"
+    ],
+    "materials": [
+      "raw model responses",
+      "individual annotations",
+      "private mappings",
+      "future independent holdout"
+    ],
+    "permission": "No release or software-license inclusion approved"
+  },
+  "new_preparation_documents": "Separate review materials; no blanket software grant is applied to these or the bibliography compilation.",
+  "approval_date": "2026-12-01"
+}

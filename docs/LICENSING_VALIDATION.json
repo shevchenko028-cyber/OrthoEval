@@ -1,0 +1,62 @@
+{
+  "review_date": "2026-12-01",
+  "base_commit": "4864fe20ac8e41ac1c260542d4165ba1922b086e",
+  "license_application": "ACTIVE_OWNER_APPROVED_SCOPE",
+  "original_baseline_tracked_files": 137,
+  "original_files_byte_preserved": 136,
+  "authorized_original_changes": [
+    "README.md: licensing and disclosure documentation only"
+  ],
+  "scope_partitions": {
+    "software_apache_licensed": 49,
+    "public_document_separate_rights": 21,
+    "clinical_material_reserved": 67
+  },
+  "verified_clinical_spans": 120,
+  "mixed_files": 12,
+  "clinical_sources": 40,
+  "canonical_apache_license": {
+    "git_blob_sha1": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source": "https://github.com/apache/.github/blob/main/LICENSE"
+  },
+  "citation_validation": {
+    "result": "PASS",
+    "schema_id": "https://citation-file-format.github.io/1.2.0/schema.json",
+    "schema_git_blob_sha1": "4d467315e1c8eee9d5a9948aef0fa99b0352bc3d",
+    "validator": "fastjsonschema 2.21.2, isolated upstream source",
+    "syntax": "JSON, a YAML 1.2 subset",
+    "license": "Apache-2.0, scoped by message and LICENSE_SCOPE.md",
+    "commit_field": "Omitted to avoid implying that the previously unlicensed base already carried this license"
+  },
+  "offline_tests": {
+    "passed": 247,
+    "failed": 0,
+    "duration_seconds": 20.81,
+    "python": "3.12.10",
+    "network_connections": "blocked",
+    "external_processes": "blocked except exact Windows version metadata command",
+    "initial_guard_failure": "241 passed / 6 blocked by overly broad guard; no product changes; corrected guard rerun passed"
+  },
+  "github_privacy_review": {
+    "pull_requests": 25,
+    "standalone_issues": 0,
+    "issue_comments": 0,
+    "review_comments": 0,
+    "review_submissions": 0,
+    "body_attachment_links": 0,
+    "advertised_refs": 51,
+    "refs_already_in_locally_audited_history": 51,
+    "workflow_runs": 0,
+    "releases": 0,
+    "visibility": "private, unchanged",
+    "direct_artifact_inventory": "Unavailable: connector endpoint unsupported; fallback browser unauthenticated",
+    "limitation": "Owner must confirm no retained/orphaned Actions artifacts outside the empty run listing; deleted/non-advertised GitHub objects cannot be enumerated. No positive private-artifact finding."
+  },
+  "historical_email": "Disclosure of existing Git metadata accepted by owner; address omitted; future local commit author and committer use GitHub noreply",
+  "publication_transport": "CLI git transport unavailable due DNS; connector cannot explicitly set noreply commit identity. Do not create a substitute remote commit under another identity.",
+  "limitations": [
+    "No new model inference, security dependency audit or full-text rights audit performed.",
+    "No specific unauthorized protected passage or adverse ownership claim identified."
+  ]
+}

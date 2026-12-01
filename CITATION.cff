@@ -1,0 +1,22 @@
+{
+  "cff-version": "1.2.0",
+  "message": "If you use OrthoEval, cite this software and identify the exact software commit and dataset version. Apache-2.0 applies only to the software scope in LICENSE_SCOPE.md; clinical materials retain reserved rights.",
+  "type": "software",
+  "title": "OrthoEval",
+  "authors": [
+    {
+      "family-names": "Shevchenko",
+      "given-names": "Yury"
+    }
+  ],
+  "repository-code": "https://github.com/shevchenko028-cyber/OrthoEval",
+  "url": "https://github.com/shevchenko028-cyber/OrthoEval",
+  "abstract": "A clinician-led research framework for evaluating orthopedic clinical reasoning, safety and recognition of missing information in language models using matched original fictional clinical scenarios with AI-assisted drafting and editing under clinical supervision.",
+  "keywords": [
+    "orthopedics",
+    "clinical reasoning",
+    "language-model evaluation",
+    "synthetic clinical scenarios"
+  ],
+  "license": "Apache-2.0"
+}

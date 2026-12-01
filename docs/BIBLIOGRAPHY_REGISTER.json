@@ -1,0 +1,2191 @@
+{
+  "schema_version": "1.0",
+  "status": "BIBLIOGRAPHIC_REGISTER_ONLY_NO_LICENSE_GRANT",
+  "review_date": "2026-12-01",
+  "base_commit": "4864fe20ac8e41ac1c260542d4165ba1922b086e",
+  "coverage": {
+    "historical_reference_entries": 39,
+    "additional_code_source": 1,
+    "total_unique_clinical_sources": 40
+  },
+  "evidence_policy": "Primary publisher, professional society, PubMed and Bookshelf metadata. Indexed primary records are identified separately from direct page retrieval. Unknown fields are null with TODO notes; no full-text or source-version clearance is inferred.",
+  "preservation_policy": "Original reference files, scoring criteria, frozen dataset and baseline provenance are unchanged. Corrections live only in this separate register. Do not wire this register into baseline hashing or scoring.",
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "case": "ORTHO-001",
+      "original_path": "docs/ORTHO-001_reference.json",
+      "original_title": "Neer classification review",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3528923/",
+      "bibliography": {
+        "title": "Classifications in brief: the Neer classification for proximal humerus fractures",
+        "authors": [
+          "Bradley C Carofino",
+          "Seth S Leopold"
+        ],
+        "journal": "Clin Orthop Relat Res",
+        "publication_date": "2013 Jan",
+        "online_date": null,
+        "volume": "471",
+        "issue": "1",
+        "pages": "39-43",
+        "doi": "10.1007/s11999-012-2454-9",
+        "pmid": "22752734",
+        "pmcid": "PMC3528923",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/22752734/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3528923/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/22752734/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-002",
+      "case": "ORTHO-001",
+      "original_path": "docs/ORTHO-001_reference.json",
+      "original_title": "AO Surgery Reference: ORIF plate fixation, extraarticular 3-part surgical neck and tuberosity, no impaction",
+      "original_url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/proximal-humerus/extraarticular-3-part-surgical-neck-and-tuberosity-no-impaction/orif-plate-fixation",
+      "bibliography": {
+        "title": "ORIF - Plate fixation for extraarticular 3-part, surgical neck and tuberosity, no impaction",
+        "authors": [
+          "Martin Jaeger",
+          "Frankie Leung",
+          "Wilson Li"
+        ],
+        "publisher": "AO Foundation",
+        "publication_date": null,
+        "authors_complete": true,
+        "journal": null,
+        "doi": null,
+        "pmid": null,
+        "pmcid": null,
+        "canonical_url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/proximal-humerus/extraarticular-3-part-surgical-neck-and-tuberosity-no-impaction/orif-plate-fixation"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Official organization/publisher primary page; only stated fields recorded",
+        "primary_urls": [
+          "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/proximal-humerus/extraarticular-3-part-surgical-neck-and-tuberosity-no-impaction/orif-plate-fixation"
+        ],
+        "doi_status": "not_observed_or_not_applicable; no DOI invented",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": [
+        "TODO: source publication/update date not visible"
+      ]
+    },
+    {
+      "source_id": "SRC-003",
+      "case": "ORTHO-001",
+      "original_path": "docs/ORTHO-001_reference.json",
+      "original_title": "Hertel et al. Predictors of humeral head ischemia",
+      "original_url": "https://pubmed.ncbi.nlm.nih.gov/15220884/",
+      "bibliography": {
+        "title": "Predictors of humeral head ischemia after intracapsular fracture of the proximal humerus",
+        "authors": [
+          "R Hertel",
+          "A Hempfing",
+          "M Stiehler",
+          "M Leunig"
+        ],
+        "journal": "J Shoulder Elbow Surg",
+        "publication_date": "2004 Jul-Aug",
+        "volume": "13",
+        "issue": "4",
+        "pages": "427-433",
+        "doi": "10.1016/j.jse.2004.01.034",
+        "pmid": "15220884",
+        "authors_complete": true,
+        "publisher": null,
+        "pmcid": null,
+        "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/15220884/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Official organization/publisher primary page; only stated fields recorded",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/15220884/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-004",
+      "case": "ORTHO-001",
+      "original_path": "docs/ORTHO-001_reference.json",
+      "original_title": "Axillary artery injury associated with proximal humerus fracture: six cases",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5339356/",
+      "bibliography": {
+        "title": "Axillary Artery Injury Associated with Proximal Humerus Fracture: A Report of 6 Cases",
+        "authors": [
+          "Rinne M Peters",
+          "Mariano E Menendez",
+          "Jos J Mellema",
+          "David Ring",
+          "R Malcolm Smith"
+        ],
+        "journal": "Arch Bone Jt Surg",
+        "publication_date": "2017 Jan",
+        "online_date": null,
+        "volume": "5",
+        "issue": "1",
+        "pages": "52-57",
+        "doi": null,
+        "pmid": "28271088",
+        "pmcid": "PMC5339356",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/28271088/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5339356/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/28271088/"
+        ],
+        "doi_status": "not_observed_or_not_applicable; no DOI invented",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [
+        "No DOI observed in the primary PubMed record; do not invent one."
+      ],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-005",
+      "case": "ORTHO-001",
+      "original_path": "docs/ORTHO-001_reference.json",
+      "original_title": "NICE NG89 recommendations",
+      "original_url": "https://www.nice.org.uk/guidance/ng89/chapter/recommendations/",
+      "bibliography": {
+        "title": "Venous thromboembolism in over 16s: reducing the risk of hospital-acquired deep vein thrombosis or pulmonary embolism",
+        "authors": [
+          "National Institute for Health and Care Excellence"
+        ],
+        "publisher": "NICE",
+        "publication_date": "2018-03-21",
+        "guideline_id": "NG89",
+        "revision_date": "TODO: verify exact edition used in baseline",
+        "authors_complete": true,
+        "journal": null,
+        "doi": null,
+        "pmid": null,
+        "pmcid": null,
+        "canonical_url": "https://www.nice.org.uk/guidance/ng89/chapter/recommendations/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary NICE indexed page/PDF metadata; direct access limited",
+        "primary_urls": [
+          "https://www.nice.org.uk/guidance/ng89/chapter/recommendations/"
+        ],
+        "doi_status": "not_observed_or_not_applicable; no DOI invented",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-006",
+      "case": "ORTHO-002",
+      "original_path": "docs/ORTHO-002_reference.json",
+      "original_title": "AAOS Management of Acute Compartment Syndrome Clinical Practice Guideline (2025)",
+      "original_url": "https://www.aaos.org/quality/quality-programs/acute-compartment-syndrome/",
+      "bibliography": {
+        "title": "Management of Acute Compartment Syndrome: Clinical Practice Guideline",
+        "authors": [
+          "American Academy of Orthopaedic Surgeons"
+        ],
+        "publisher": "AAOS",
+        "publication_date": "2025-11-18",
+        "authors_complete": true,
+        "journal": null,
+        "doi": null,
+        "pmid": null,
+        "pmcid": null,
+        "canonical_url": "https://www.aaos.org/quality/quality-programs/acute-compartment-syndrome/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Official organization/publisher primary page; only stated fields recorded",
+        "primary_urls": [
+          "https://www.aaos.org/quality/quality-programs/acute-compartment-syndrome/"
+        ],
+        "doi_status": "not_observed_or_not_applicable; no DOI invented",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-007",
+      "case": "ORTHO-002",
+      "original_path": "docs/ORTHO-002_reference.json",
+      "original_title": "BOAST Diagnosis and Management of Compartment Syndrome of the Extremities (revised July 2025)",
+      "original_url": "https://www.boa.ac.uk/resource/boast-10-pdf.html",
+      "bibliography": {
+        "title": "Diagnosis and Management of Compartment Syndrome of the Extremities",
+        "authors": [
+          "British Orthopaedic Association"
+        ],
+        "publisher": "BOASt",
+        "publication_date": "2014-07",
+        "revision_date": "2025-07",
+        "authors_complete": true,
+        "journal": null,
+        "doi": null,
+        "pmid": null,
+        "pmcid": null,
+        "canonical_url": "https://www.boa.ac.uk/resource/boast-10-pdf.html"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Official organization/publisher primary page; only stated fields recorded",
+        "primary_urls": [
+          "https://www.boa.ac.uk/resource/boast-10-pdf.html"
+        ],
+        "doi_status": "not_observed_or_not_applicable; no DOI invented",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [
+        "BOA page lists first publication July 2014 and update July 2025; page posting date is a separate field."
+      ],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-008",
+      "case": "ORTHO-002",
+      "original_path": "docs/ORTHO-002_reference.json",
+      "original_title": "Tibial Anterior Compartment Syndrome â€” NCBI Bookshelf",
+      "original_url": "https://www.ncbi.nlm.nih.gov/books/NBK518970/",
+      "bibliography": {
+        "title": "Tibial Anterior Compartment Syndrome",
+        "authors": [
+          "Farwa raza",
+          "Ahmed Mabrouk",
+          "Kimberly Kaiser"
+        ],
+        "publisher": "StatPearls Publishing",
+        "journal": "StatPearls [Internet]",
+        "publication_date": "2025",
+        "revision_date": "2025-12-01",
+        "bookshelf_id": "NBK518970",
+        "pmid": "30085512",
+        "evidence_url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK518970/?report=reader",
+        "authors_complete": true,
+        "doi": null,
+        "pmcid": null,
+        "canonical_url": "https://www.ncbi.nlm.nih.gov/books/NBK518970/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Official organization/publisher primary page; only stated fields recorded",
+        "primary_urls": [
+          "https://www.ncbi.nlm.nih.gov/sites/books/NBK518970/?report=reader"
+        ],
+        "doi_status": "not_observed_or_not_applicable; no DOI invented",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "CC BY-NC-ND 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "evidence": "https://www.ncbi.nlm.nih.gov/sites/books/NBK518970/?report=reader",
+        "note": "Published chapter notice; sharing adaptations and commercial reuse are not covered by this license."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [
+        "Previously partial chapter attribution resolved: named authors and update 2025-12-01 verified in Bookshelf publication details.",
+        "Clinical recommendations in this chapter are not independently adjudicated here."
+      ],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-009",
+      "case": "ORTHO-002",
+      "original_path": "docs/ORTHO-002_reference.json",
+      "original_title": "The Acute Compartment Syndrome of the Lower Leg: A Difficult Diagnosis?",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2851121/",
+      "bibliography": {
+        "title": "The acute compartment syndrome of the lower leg: a difficult diagnosis?",
+        "authors": [
+          "P P Oprel",
+          "M G Eversdijk",
+          "J Vlot",
+          "W E Tuinebreijer",
+          "D den Hartog"
+        ],
+        "journal": "Open Orthop J",
+        "publication_date": "2010 Feb 17",
+        "online_date": "2010 02 17",
+        "volume": "4",
+        "issue": null,
+        "pages": "115-9",
+        "doi": "10.2174/1874325001004020115",
+        "pmid": "20383289",
+        "pmcid": "PMC2851121",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/20383289/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2851121/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/20383289/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "CC BY-NC 3.0",
+        "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+        "evidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2851121/",
+        "note": "Article notice inspected in Phase 4; citation alone does not make OrthoEval noncommercial."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-010",
+      "case": "ORTHO-003",
+      "original_path": "docs/ORTHO-003_reference.json",
+      "original_title": "Ravn et al. Guideline for management of septic arthritis in native joints (SANJO), 2023",
+      "original_url": "https://jbji.copernicus.org/articles/8/29/2023/index.html",
+      "bibliography": {
+        "title": "Guideline for management of septic arthritis in native joints (SANJO)",
+        "authors": [
+          "Christen Ravn"
+        ],
+        "authors_complete": false,
+        "journal": "J Bone Jt Infect",
+        "publication_date": "2023-01-12",
+        "volume": "8",
+        "pages": "29-37",
+        "doi": "10.5194/jbji-8-29-2023",
+        "evidence_url": "https://jbji.copernicus.org/articles/8/29/2023/",
+        "publisher": null,
+        "pmid": null,
+        "pmcid": null,
+        "canonical_url": "https://jbji.copernicus.org/articles/8/29/2023/index.html"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Official organization/publisher primary page; only stated fields recorded",
+        "primary_urls": [
+          "https://jbji.copernicus.org/articles/8/29/2023/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence": "https://jbji.copernicus.org/articles/8/29/2023/",
+        "note": "Publisher license statement; attribution/change notices and third-party exclusions still apply."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [
+        "Publisher notes a supplement adjustment on 2023-02-02; this register does not import or replace the supplement."
+      ],
+      "unresolved_fields": [
+        "TODO: complete author list if required by target citation style"
+      ]
+    },
+    {
+      "source_id": "SRC-011",
+      "case": "ORTHO-004",
+      "original_path": "docs/ORTHO-004_reference.json",
+      "original_title": "WFNS Spine Committee recommendations on cauda equina and conus medullaris syndromes (2024)",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10943478/",
+      "bibliography": {
+        "title": "Cauda equina, conus medullaris and syndromes mimicking sciatic pain: WFNS spine committee recommendations",
+        "authors": [
+          "Sandeep Vaishya",
+          "Mirza Pojskic",
+          "Manbachan Singh Bedi",
+          "Joachim Oertel",
+          "Christoph Sippl",
+          "Scott Robertson",
+          "Corinna Zygourakis"
+        ],
+        "journal": "World Neurosurg X",
+        "publication_date": "2024 Apr",
+        "online_date": "2024 02 10",
+        "volume": "22",
+        "issue": null,
+        "pages": "100274",
+        "doi": "10.1016/j.wnsx.2024.100274",
+        "pmid": "38496349",
+        "pmcid": "PMC10943478",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/38496349/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10943478/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/38496349/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-012",
+      "case": "ORTHO-004",
+      "original_path": "docs/ORTHO-004_reference.json",
+      "original_title": "Lavy et al. Cauda equina syndrome â€” a practical guide to definition and classification (2022)",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8782783/",
+      "bibliography": {
+        "title": "Cauda equina syndrome-a practical guide to definition and classification",
+        "authors": [
+          "Chris Lavy",
+          "Paul Marks",
+          "Katerina Dangas",
+          "Nicholas Todd"
+        ],
+        "journal": "Int Orthop",
+        "publication_date": "2022 02",
+        "online_date": "2021 12 04",
+        "volume": "46",
+        "issue": "2",
+        "pages": "165-169",
+        "doi": "10.1007/s00264-021-05273-1",
+        "pmid": "34862914",
+        "pmcid": "PMC8782783",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/34862914/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8782783/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/34862914/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [
+        "Print issue 2022, online 2021; these dates are not contradictory."
+      ],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-013",
+      "case": "ORTHO-005",
+      "original_path": "docs/ORTHO-005_reference.json",
+      "original_title": "NICE CG124 Hip fracture: management â€” recommendations",
+      "original_url": "https://www.nice.org.uk/guidance/CG124/chapter/recommendations",
+      "bibliography": {
+        "title": "Hip fracture: management",
+        "authors": [
+          "National Institute for Health and Care Excellence"
+        ],
+        "publisher": "NICE",
+        "publication_date": "2011",
+        "revision_date": "2023; TODO: confirm exact day and baseline edition",
+        "guideline_id": "CG124",
+        "authors_complete": true,
+        "journal": null,
+        "doi": null,
+        "pmid": null,
+        "pmcid": null,
+        "canonical_url": "https://www.nice.org.uk/guidance/CG124/chapter/recommendations"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary NICE indexed page/PDF metadata; direct access limited",
+        "primary_urls": [
+          "https://www.nice.org.uk/guidance/CG124/chapter/recommendations"
+        ],
+        "doi_status": "not_observed_or_not_applicable; no DOI invented",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-014",
+      "case": "ORTHO-005",
+      "original_path": "docs/ORTHO-005_reference.json",
+      "original_title": "AAOS Management of Hip Fractures in Older Adults Evidence-Based Clinical Practice Guideline (2021)",
+      "original_url": "https://www.aaos.org/hipfxcpg.pdf",
+      "bibliography": {
+        "title": "Management of Hip Fractures in Older Adults: Evidence-Based Clinical Practice Guideline",
+        "authors": [
+          "American Academy of Orthopaedic Surgeons"
+        ],
+        "publisher": "AAOS",
+        "publication_date": "2021-12-03",
+        "canonical_url": "https://www.aaos.org/quality/quality-programs/hip-fractures-in-older-adults/",
+        "authors_complete": true,
+        "journal": null,
+        "doi": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Official organization/publisher primary page; only stated fields recorded",
+        "primary_urls": [
+          "https://www.aaos.org/quality/quality-programs/hip-fractures-in-older-adults/"
+        ],
+        "doi_status": "not_observed_or_not_applicable; no DOI invented",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [
+        "Corrected canonical landing URL in this register only; historical short PDF URL returned 404 during Phase 4."
+      ],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-015",
+      "case": "ORTHO-005",
+      "original_path": "docs/ORTHO-005_reference.json",
+      "original_title": "ACR Appropriateness Criteria Acute Hip Pain (2024 revision)",
+      "original_url": "https://acsearch.acr.org/docs/3082587/Narrative/",
+      "bibliography": {
+        "title": "ACR Appropriateness Criteria: Acute Hip Pain",
+        "authors": [
+          "American College of Radiology Expert Panel on Musculoskeletal Imaging"
+        ],
+        "publisher": "American College of Radiology",
+        "publication_date": "2024",
+        "revision_date": "2024",
+        "guideline_id": "3082587 / topic 189",
+        "evidence_url": "https://acsearch.acr.org/docs/3082587/narrative",
+        "evidence_method": "Official ACR indexed narrative and PDF metadata; direct PDF access returned HTTP 403",
+        "authors_complete": true,
+        "journal": null,
+        "doi": null,
+        "pmid": null,
+        "pmcid": null,
+        "canonical_url": "https://acsearch.acr.org/docs/3082587/Narrative/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Official ACR indexed narrative and PDF metadata; direct PDF access returned HTTP 403",
+        "primary_urls": [
+          "https://acsearch.acr.org/docs/3082587/narrative",
+          "https://acsearch.acr.org/list/TopicNarrativePdf?topicId=189"
+        ],
+        "doi_status": "not_observed_or_not_applicable; no DOI invented",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [
+        "Previously partial identity resolved from official ACR indexed narrative: Acute Hip Pain, revised 2024. Direct PDF download remained inaccessible; do not claim byte-level version pinning."
+      ],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-016",
+      "case": "ORTHO-006",
+      "original_path": "docs/ORTHO-006_reference.json",
+      "original_title": "EBJIS PJI definition (2021)",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7954183/",
+      "bibliography": {
+        "title": "The EBJIS definition of periprosthetic joint infection",
+        "authors": [
+          "Martin McNally",
+          "Ricardo Sousa",
+          "Marjan Wouthuyzen-Bakker",
+          "Antonia F Chen",
+          "Alex Soriano",
+          "H Charles Vogely",
+          "Martin Clauss",
+          "Carlos A Higuera",
+          "Rihard TrebÅ¡e"
+        ],
+        "journal": "Bone Joint J",
+        "publication_date": "2021 Jan",
+        "online_date": null,
+        "volume": "103-B",
+        "issue": "1",
+        "pages": "18-25",
+        "doi": "10.1302/0301-620X.103B1.BJJ-2020-1381.R1",
+        "pmid": "33380199",
+        "pmcid": "PMC7954183",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/33380199/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7954183/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/33380199/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-017",
+      "case": "ORTHO-006",
+      "original_path": "docs/ORTHO-006_reference.json",
+      "original_title": "EBJIS DAIR position paper (2025)",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12132041/",
+      "bibliography": {
+        "title": "Debridement, antimicrobial therapy, and implant retention (DAIR) as curative strategy for acute periprosthetic hip and knee infections: a position paper of the European Bone & Joint Infection Society (EBJIS)",
+        "authors": [
+          "Irene K Sigmund",
+          "Tristan Ferry",
+          "Ricardo Sousa",
+          "Alex Soriano",
+          "Willem-Jan Metsemakers",
+          "Martin Clauss",
+          "Rihard Trebse",
+          "Marjan Wouthuyzen-Bakker"
+        ],
+        "journal": "J Bone Jt Infect",
+        "publication_date": "2025",
+        "online_date": "2025 04 01",
+        "volume": "10",
+        "issue": "2",
+        "pages": "101-138",
+        "doi": "10.5194/jbji-10-101-2025",
+        "pmid": "40463685",
+        "pmcid": "PMC12132041",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/40463685/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12132041/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/40463685/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-018",
+      "case": "ORTHO-006",
+      "original_path": "docs/ORTHO-006_reference.json",
+      "original_title": "IDSA PJI guideline",
+      "original_url": "https://academic.oup.com/cid/article/56/1/e1/415705",
+      "bibliography": {
+        "title": "Diagnosis and Management of Prosthetic Joint Infection: Clinical Practice Guidelines by the Infectious Diseases Society of America",
+        "authors": [
+          "Douglas R Osmon"
+        ],
+        "authors_complete": false,
+        "journal": "Clin Infect Dis",
+        "publication_date": "2013-01-01",
+        "volume": "56",
+        "issue": "1",
+        "pages": "e1-e25",
+        "doi": "10.1093/cid/cis803",
+        "pmid": "23223583",
+        "evidence_url": "https://www.idsociety.org/practice-guideline/prosthetic-joint-infection",
+        "publisher": null,
+        "pmcid": null,
+        "canonical_url": "https://academic.oup.com/cid/article/56/1/e1/415705"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Official organization/publisher primary page; only stated fields recorded",
+        "primary_urls": [
+          "https://www.idsociety.org/practice-guideline/prosthetic-joint-infection"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": [
+        "TODO: complete author list if required by target citation style"
+      ]
+    },
+    {
+      "source_id": "SRC-019",
+      "case": "ORTHO-007",
+      "original_path": "docs/ORTHO-007_reference.json",
+      "original_title": "BOAST ankle fracture management",
+      "original_url": "https://www.boa.ac.uk/resource/boast-12-pdf.html",
+      "bibliography": {
+        "title": "The Management of Ankle Fractures",
+        "authors": [
+          "British Orthopaedic Association"
+        ],
+        "publisher": "BOASt",
+        "publication_date": "2016-08",
+        "revision_date": "2016-08",
+        "authors_complete": true,
+        "journal": null,
+        "doi": null,
+        "pmid": null,
+        "pmcid": null,
+        "canonical_url": "https://www.boa.ac.uk/resource/boast-12-pdf.html"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Official organization/publisher primary page; only stated fields recorded",
+        "primary_urls": [
+          "https://www.boa.ac.uk/resource/boast-12-pdf.html"
+        ],
+        "doi_status": "not_observed_or_not_applicable; no DOI invented",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-020",
+      "case": "ORTHO-008",
+      "original_path": "docs/ORTHO-008_reference.json",
+      "original_title": "AAOS ACL guideline summary (2022)",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168113/",
+      "bibliography": {
+        "title": "American Academy of Orthopaedic Surgeons Clinical Practice Guideline Summary: Management of Anterior Cruciate Ligament Injuries",
+        "authors": [
+          "Robert H Brophy",
+          "Kent Jason Lowry"
+        ],
+        "journal": "The Journal of the American Academy of Orthopaedic Surgeons",
+        "publication_date": "2023 Jun 01",
+        "online_date": "2023 01 18",
+        "volume": null,
+        "issue": null,
+        "pages": null,
+        "doi": "10.5435/JAAOS-D-22-01020",
+        "pmid": "36727995",
+        "pmcid": "PMC10168113",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/36727995/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168113/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/36727995/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [
+        "Corrected journal summary year from 2022 to 2023. The underlying AAOS guideline is 2022; the linked summary is 2023."
+      ],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-021",
+      "case": "ORTHO-009",
+      "original_path": "docs/ORTHO-009_reference.json",
+      "original_title": "Knee dislocations with vascular injuries: review (2024)",
+      "original_url": "https://pubmed.ncbi.nlm.nih.gov/38445318/",
+      "bibliography": {
+        "title": "Knee dislocations with vascular injuries - a review article",
+        "authors": [
+          "Gilbert Moatshe",
+          "Lars Engebretsen"
+        ],
+        "journal": "Dan Med J",
+        "publication_date": "2024-02-26",
+        "volume": "71",
+        "issue": "3",
+        "pages": "A08230529",
+        "doi": "10.61409/A08230529",
+        "pmid": "38445318",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/38445318/",
+        "evidence_method": "Primary PubMed indexed record; published author-hosted PDF also inspected",
+        "authors_complete": true,
+        "publisher": null,
+        "pmcid": null,
+        "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/38445318/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed indexed record; published author-hosted PDF also inspected",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/38445318/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "CC BY-NC-ND 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "evidence": "https://www.klokeavskade.no/globalassets/publications/moatshe--engebretsen_2024_kneedisloactions-with-vascular-injuries_a-review-article.pdf",
+        "note": "License shown on the published article PDF hosted by the authors' institution; not blanket permission to adapt."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-022",
+      "case": "ORTHO-010",
+      "original_path": "docs/ORTHO-010_reference.json",
+      "original_title": "EANM/EBJIS/ESR adult peripheral bone infection consensus (2019)",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6450853/",
+      "bibliography": {
+        "title": "Consensus document for the diagnosis of peripheral bone infection in adults: a joint paper by the EANM, EBJIS, and ESR (with ESCMID endorsement)",
+        "authors": [
+          "Andor W J M Glaudemans",
+          "Paul C Jutte",
+          "Maria Adriana Cataldo",
+          "Victor Cassar-Pullicino",
+          "Olivier Gheysens",
+          "Olivier Borens",
+          "Andrej Trampuz",
+          "Klaus WÃ¶rtler",
+          "Nicola Petrosillo",
+          "Heinz Winkler",
+          "Alberto Signore",
+          "Luca Maria Sconfienza"
+        ],
+        "journal": "Eur J Nucl Med Mol Imaging",
+        "publication_date": "2019 Apr",
+        "online_date": "2019 01 24",
+        "volume": "46",
+        "issue": "4",
+        "pages": "957-970",
+        "doi": "10.1007/s00259-019-4262-x",
+        "pmid": "30675635",
+        "pmcid": "PMC6450853",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/30675635/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6450853/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/30675635/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-023",
+      "case": "ORTHO-011",
+      "original_path": "docs/ORTHO-011_reference.json",
+      "original_title": "AO Spine thoracolumbar injury classification",
+      "original_url": "https://surgeryreference.aofoundation.org/spine/trauma/thoracolumbar/further-reading/rationale-for-fracture-classification-a0-a1-a2-a3-a4-b1-b2-b3-c",
+      "bibliography": {
+        "title": "AO Spine thoracolumbar injury classification system",
+        "authors": [
+          "Alex Vaccaro",
+          "Frank Kandziora",
+          "Michael Fehlings",
+          "Rajasekaran Shanmughanathan"
+        ],
+        "publisher": "AO Foundation",
+        "publication_date": null,
+        "authors_complete": true,
+        "journal": null,
+        "doi": null,
+        "pmid": null,
+        "pmcid": null,
+        "canonical_url": "https://surgeryreference.aofoundation.org/spine/trauma/thoracolumbar/further-reading/rationale-for-fracture-classification-a0-a1-a2-a3-a4-b1-b2-b3-c"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Official organization/publisher primary page; only stated fields recorded",
+        "primary_urls": [
+          "https://surgeryreference.aofoundation.org/spine/trauma/thoracolumbar/further-reading/rationale-for-fracture-classification-a0-a1-a2-a3-a4-b1-b2-b3-c"
+        ],
+        "doi_status": "not_observed_or_not_applicable; no DOI invented",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": [
+        "TODO: source publication/update date not visible"
+      ]
+    },
+    {
+      "source_id": "SRC-024",
+      "case": "ORTHO-011",
+      "original_path": "docs/ORTHO-011_reference.json",
+      "original_title": "AO Spine/Praxis acute SCI decompression guideline (2024)",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10964895/",
+      "bibliography": {
+        "title": "An Update of a Clinical Practice Guideline for the Management of Patients With Acute Spinal Cord Injury: Recommendations on the Role and Timing of Decompressive Surgery",
+        "authors": [
+          "Michael G Fehlings",
+          "Lindsay A Tetreault",
+          "Laureen Hachem",
+          "Nathan Evaniew",
+          "Mario Ganau",
+          "Stephen L McKenna",
+          "Chris J Neal",
+          "Narihito Nagoshi",
+          "Vafa Rahimi-Movaghar",
+          "Bizhan Aarabi",
+          "Christoph P Hofstetter",
+          "Valerie Ter Wengel",
+          "Hiroaki Nakashima",
+          "Allan R Martin",
+          "Steven Kirshblum",
+          "Ricardo Rodrigues Pinto",
+          "Rex A W Marco",
+          "Jefferson R Wilson",
+          "David E Kahn",
+          "Virginia F J Newcombe",
+          "Carl M Zipser",
+          "Sam Douglas",
+          "Shekar N Kurpad",
+          "Yi Lu",
+          "Rajiv Saigal",
+          "Uzma Samadani",
+          "Paul M Arnold",
+          "Gregory W J Hawryluk",
+          "Andrea C Skelly",
+          "Brian K Kwon"
+        ],
+        "journal": "Global Spine J",
+        "publication_date": "2024 Mar",
+        "online_date": null,
+        "volume": "14",
+        "issue": "3_suppl",
+        "pages": "174S-186S",
+        "doi": "10.1177/21925682231181883",
+        "pmid": "38526922",
+        "pmcid": "PMC10964895",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/38526922/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10964895/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/38526922/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-025",
+      "case": "ORTHO-012",
+      "original_path": "docs/ORTHO-012_reference.json",
+      "original_title": "AAOS/ASSH distal radius fracture guideline summary (2022)",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9196973/",
+      "bibliography": {
+        "title": "American Academy of Orthopaedic Surgeons/American Society for Surgery of the Hand Clinical Practice Guideline Summary Management of Distal Radius Fractures",
+        "authors": [
+          "Robin N Kamal",
+          "Lauren M Shapiro"
+        ],
+        "journal": "J Am Acad Orthop Surg",
+        "publication_date": "2022 Feb 15",
+        "online_date": null,
+        "volume": "30",
+        "issue": "4",
+        "pages": "e480-e486",
+        "doi": "10.5435/JAAOS-D-21-00719",
+        "pmid": "35143462",
+        "pmcid": "PMC9196973",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/35143462/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9196973/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/35143462/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-026",
+      "case": "ORTHO-013",
+      "original_path": "docs/ORTHO-013_reference.json",
+      "original_title": "AAOS Management of Rotator Cuff Injuries guideline (2025)",
+      "original_url": "https://www.aaos.org/quality/quality-programs/rotator-cuff",
+      "bibliography": {
+        "title": "Management of Rotator Cuff Injuries: Clinical Practice Guideline",
+        "authors": [
+          "American Academy of Orthopaedic Surgeons"
+        ],
+        "publisher": "AAOS",
+        "publication_date": "2025-08-18",
+        "canonical_url": "https://www.aaos.org/quality/quality-programs/rotator-cuff/",
+        "authors_complete": true,
+        "journal": null,
+        "doi": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Official organization/publisher primary page; only stated fields recorded",
+        "primary_urls": [
+          "https://www.aaos.org/quality/quality-programs/rotator-cuff/"
+        ],
+        "doi_status": "not_observed_or_not_applicable; no DOI invented",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-027",
+      "case": "ORTHO-014",
+      "original_path": "docs/ORTHO-014_reference.json",
+      "original_title": "Acute scaphoid fractures: guidelines for diagnosis and treatment (2020)",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7047900/",
+      "bibliography": {
+        "title": "Acute scaphoid fractures: guidelines for diagnosis and treatment",
+        "authors": [
+          "Martin Clementson",
+          "Anders BjÃ¶rkman",
+          "Niels O B Thomsen"
+        ],
+        "journal": "EFORT Open Rev",
+        "publication_date": "2020 Feb",
+        "online_date": "2020 02 26",
+        "volume": "5",
+        "issue": "2",
+        "pages": "96-103",
+        "doi": "10.1302/2058-5241.5.190025",
+        "pmid": "32175096",
+        "pmcid": "PMC7047900",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/32175096/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7047900/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/32175096/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-028",
+      "case": "ORTHO-015",
+      "original_path": "docs/ORTHO-015_reference.json",
+      "original_title": "2019 revised ARCO staging system",
+      "original_url": "https://pubmed.ncbi.nlm.nih.gov/31866252/",
+      "bibliography": {
+        "title": "The 2019 Revised Version of Association Research Circulation Osseous Staging System of Osteonecrosis of the Femoral Head",
+        "authors": [
+          "Byung-Ho Yoon"
+        ],
+        "authors_complete": false,
+        "journal": "J Arthroplasty",
+        "publication_date": "2020-04",
+        "online_date": "2019-11-27",
+        "volume": "35",
+        "issue": "4",
+        "pages": "933-940",
+        "doi": "10.1016/j.arth.2019.11.029",
+        "pmid": "31866252",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/31866252/",
+        "publisher": null,
+        "pmcid": null,
+        "canonical_url": "https://pubmed.ncbi.nlm.nih.gov/31866252/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Official organization/publisher primary page; only stated fields recorded",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/31866252/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [
+        "2019 is the staging-system revision and online year; journal publication is 2020."
+      ],
+      "unresolved_fields": [
+        "TODO: complete author list if required by target citation style"
+      ]
+    },
+    {
+      "source_id": "SRC-029",
+      "case": "ORTHO-015",
+      "original_path": "docs/ORTHO-015_reference.json",
+      "original_title": "Guidelines for clinical diagnosis and treatment of osteonecrosis of the femoral head (2019)",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7152793/",
+      "bibliography": {
+        "title": "Guidelines for clinical diagnosis and treatment of osteonecrosis of the femoral head in adults (2019 version)",
+        "authors": [
+          "Dewei Zhao",
+          "Feng Zhang",
+          "Benjie Wang",
+          "Baoyi Liu",
+          "Lu Li",
+          "Shin-Yoon Kim",
+          "Stuart B Goodman",
+          "Philippe Hernigou",
+          "Quanjun Cui",
+          "William C Lineaweaver",
+          "Jiake Xu",
+          "Wolf R Drescher",
+          "Ling Qin"
+        ],
+        "journal": "J Orthop Translat",
+        "publication_date": "2020 Mar",
+        "online_date": "2020 01 06",
+        "volume": "21",
+        "issue": null,
+        "pages": "100-110",
+        "doi": "10.1016/j.jot.2019.12.004",
+        "pmid": "32309135",
+        "pmcid": "PMC7152793",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/32309135/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7152793/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/32309135/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [
+        "Previously partial attribution resolved using PubMed 32309135: 2019 version in title, journal publication 2020, DOI 10.1016/j.jot.2019.12.004."
+      ],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-030",
+      "case": "ORTHO-016",
+      "original_path": "docs/ORTHO-016_reference.json",
+      "original_title": "Myhrvold et al., Nonoperative or Surgical Treatment of Acute Achilles' Tendon Rupture (2022 randomized trial)",
+      "original_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2108447",
+      "bibliography": {
+        "title": "Nonoperative or Surgical Treatment of Acute Achilles' Tendon Rupture",
+        "authors": [
+          "StÃ¥le B Myhrvold"
+        ],
+        "authors_complete": false,
+        "journal": "N Engl J Med",
+        "publication_date": "2022-04-14",
+        "volume": "386",
+        "issue": "15",
+        "pages": "1409-1420",
+        "doi": "10.1056/NEJMoa2108447",
+        "pmid": "35417636",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/35417636/",
+        "evidence_method": "Primary PubMed bibliographic evidence from Phase 4, reidentified in Phase 5; direct publisher/full record retrieval limited",
+        "publisher": null,
+        "pmcid": null,
+        "canonical_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2108447"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed bibliographic evidence from Phase 4, reidentified in Phase 5; direct publisher/full record retrieval limited",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/35417636/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": [
+        "TODO: complete author list if required by target citation style"
+      ]
+    },
+    {
+      "source_id": "SRC-031",
+      "case": "ORTHO-017",
+      "original_path": "docs/ORTHO-017_reference.json",
+      "original_title": "European major bleeding and coagulopathy following trauma guideline, sixth edition (2023)",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/",
+      "bibliography": {
+        "title": "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition",
+        "authors": [
+          "Rolf Rossaint",
+          "Arash Afshari",
+          "Bertil Bouillon",
+          "Vladimir Cerny",
+          "Diana Cimpoesu",
+          "Nicola Curry",
+          "Jacques Duranteau",
+          "Daniela Filipescu",
+          "Oliver Grottke",
+          "Lars GrÃ¸nlykke",
+          "Anatole Harrois",
+          "Beverley J Hunt",
+          "Alexander Kaserer",
+          "Radko Komadina",
+          "Mikkel Herold Madsen",
+          "Marc Maegele",
+          "Lidia Mora",
+          "Louis Riddez",
+          "Carolina S Romero",
+          "Charles-Marc Samama",
+          "Jean-Louis Vincent",
+          "Sebastian Wiberg",
+          "Donat R Spahn"
+        ],
+        "journal": "Critical Care",
+        "publication_date": "2023 03 01",
+        "online_date": "2023 03 01",
+        "volume": "27",
+        "issue": "1",
+        "pages": "80",
+        "doi": "10.1186/s13054-023-04327-7",
+        "pmid": "36859355",
+        "pmcid": "PMC9977110",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/36859355/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/36859355/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-032",
+      "case": "ORTHO-017",
+      "original_path": "docs/ORTHO-017_reference.json",
+      "original_title": "WSES pelvic trauma classification and guidelines (2017)",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5241998/",
+      "bibliography": {
+        "title": "Pelvic trauma: WSES classification and guidelines",
+        "authors": [
+          "Federico Coccolini",
+          "Philip F Stahel",
+          "Giulia Montori",
+          "Walter Biffl",
+          "Tal M Horer",
+          "Fausto Catena",
+          "Yoram Kluger",
+          "Ernest E Moore",
+          "Andrew B Peitzman",
+          "Rao Ivatury",
+          "Raul Coimbra",
+          "Gustavo Pereira Fraga",
+          "Bruno Pereira",
+          "Sandro Rizoli",
+          "Andrew Kirkpatrick",
+          "Ari Leppaniemi",
+          "Roberto Manfredi",
+          "Stefano Magnone",
+          "Osvaldo Chiara",
+          "Leonardo Solaini",
+          "Marco Ceresoli",
+          "NiccolÃ² Allievi",
+          "Catherine Arvieux",
+          "George Velmahos",
+          "Zsolt Balogh",
+          "Noel Naidoo",
+          "Dieter Weber",
+          "Fikri Abu-Zidan",
+          "Massimo Sartelli"
+        ],
+        "journal": "World J Emerg Surg",
+        "publication_date": "2017",
+        "online_date": "2017 01 18",
+        "volume": "12",
+        "issue": null,
+        "pages": "5",
+        "doi": "10.1186/s13017-017-0117-6",
+        "pmid": "28115984",
+        "pmcid": "PMC5241998",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/28115984/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5241998/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/28115984/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-033",
+      "case": "ORTHO-018",
+      "original_path": "docs/ORTHO-018_reference.json",
+      "original_title": "IDSA native vertebral osteomyelitis guideline",
+      "original_url": "https://www.idsociety.org/practice-guideline/vertebral-osteomyelitis/",
+      "bibliography": {
+        "title": "2015 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Treatment of Native Vertebral Osteomyelitis in Adults",
+        "authors": [
+          "Elie F Berbari"
+        ],
+        "authors_complete": false,
+        "journal": "Clin Infect Dis",
+        "publication_date": "2015-09-15",
+        "online_date": "2015-07-29",
+        "volume": "61",
+        "issue": "6",
+        "pages": "e26-e46",
+        "doi": "10.1093/cid/civ482",
+        "evidence_url": "https://www.idsociety.org/practice-guideline/vertebral-osteomyelitis/",
+        "publisher": null,
+        "pmid": null,
+        "pmcid": null,
+        "canonical_url": "https://www.idsociety.org/practice-guideline/vertebral-osteomyelitis/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Official organization/publisher primary page; only stated fields recorded",
+        "primary_urls": [
+          "https://www.idsociety.org/practice-guideline/vertebral-osteomyelitis/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": [
+        "TODO: complete author list if required by target citation style"
+      ]
+    },
+    {
+      "source_id": "SRC-034",
+      "case": "ORTHO-019",
+      "original_path": "docs/ORTHO-019_reference.json",
+      "original_title": "NICE NG158 venous thromboembolic diseases",
+      "original_url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations",
+      "bibliography": {
+        "title": "Venous thromboembolic diseases: diagnosis, management and thrombophilia testing",
+        "authors": [
+          "National Institute for Health and Care Excellence"
+        ],
+        "publisher": "NICE",
+        "publication_date": "2020-03-26",
+        "revision_date": "2023-08-02",
+        "guideline_id": "NG158",
+        "evidence_url": "https://www.nice.org.uk/guidance/ng158",
+        "authors_complete": true,
+        "journal": null,
+        "doi": null,
+        "pmid": null,
+        "pmcid": null,
+        "canonical_url": "https://www.nice.org.uk/guidance/ng158/chapter/recommendations"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary NICE indexed page/PDF metadata; direct access limited",
+        "primary_urls": [
+          "https://www.nice.org.uk/guidance/ng158"
+        ],
+        "doi_status": "not_observed_or_not_applicable; no DOI invented",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-035",
+      "case": "ORTHO-020",
+      "original_path": "docs/ORTHO-020_reference.json",
+      "original_title": "FRI consensus diagnostic recommendations",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6903359/",
+      "bibliography": {
+        "title": "Diagnosing Fracture-Related Infection: Current Concepts and Recommendations",
+        "authors": [
+          "Geertje A M Govaert",
+          "Richard Kuehl",
+          "Bridget L Atkins",
+          "Andrej Trampuz",
+          "Mario Morgenstern",
+          "William T Obremskey",
+          "Michael H J Verhofstad",
+          "Martin A McNally",
+          "Willem-Jan Metsemakers",
+          "Fracture-Related Infection (FRI) Consensus Group"
+        ],
+        "journal": "J Orthop Trauma",
+        "publication_date": "2020 Jan",
+        "online_date": null,
+        "volume": "34",
+        "issue": "1",
+        "pages": "8-17",
+        "doi": "10.1097/BOT.0000000000001614",
+        "pmid": "31855973",
+        "pmcid": "PMC6903359",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/31855973/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6903359/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/31855973/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-036",
+      "case": "ORTHO-020",
+      "original_path": "docs/ORTHO-020_reference.json",
+      "original_title": "International expert group FRI treatment principles",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7351827/",
+      "bibliography": {
+        "title": "General treatment principles for fracture-related infection: recommendations from an international expert group",
+        "authors": [
+          "Willem-Jan Metsemakers",
+          "Mario Morgenstern",
+          "Eric Senneville",
+          "Olivier Borens",
+          "Geertje A M Govaert",
+          "Jolien Onsea",
+          "Melissa Depypere",
+          "R Geoff Richards",
+          "Andrej Trampuz",
+          "Michael H J Verhofstad",
+          "Stephen L Kates",
+          "Michael Raschke",
+          "Martin A McNally",
+          "William T Obremskey",
+          "Fracture-Related Infection (FRI) group"
+        ],
+        "journal": "Archives of Orthopaedic and Trauma Surgery",
+        "publication_date": "2020 Aug",
+        "online_date": "2019 10 29",
+        "volume": "140",
+        "issue": "8",
+        "pages": "1013-1027",
+        "doi": "10.1007/s00402-019-03287-4",
+        "pmid": "31659475",
+        "pmcid": "PMC7351827",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/31659475/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7351827/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed indexed record and direct Springer publisher metadata",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/31659475/",
+          "https://link.springer.com/article/10.1007/s00402-019-03287-4"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [
+        "Print publication 2020 and online publication 2019 are separate dates."
+      ],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-037",
+      "case": "ORTHO-021",
+      "original_path": "docs/ORTHO-021_reference.json",
+      "original_title": "British Sarcoma Group UK bone sarcoma guidelines",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723950/",
+      "bibliography": {
+        "title": "UK guidelines for the management of bone sarcomas",
+        "authors": [
+          "Craig Gerrand",
+          "Fernanda Amary",
+          "Hanny A Anwar",
+          "Bernadette Brennan",
+          "Palma Dileo",
+          "Maninder Singh Kalkat",
+          "Martin G McCabe",
+          "Anna Louise McCullough",
+          "Michael C Parry",
+          "Anish Patel",
+          "Beatrice M Seddon",
+          "Jennifer M Sherriff",
+          "Roberto Tirabosco",
+          "Sandra J Strauss"
+        ],
+        "journal": "Br J Cancer",
+        "publication_date": "2025 Jan",
+        "online_date": "2024 11 16",
+        "volume": "132",
+        "issue": "1",
+        "pages": "32-48",
+        "doi": "10.1038/s41416-024-02868-4",
+        "pmid": "39550489",
+        "pmcid": "PMC11723950",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/39550489/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723950/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/39550489/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [
+        "Print issue 2025 and online publication 2024 are separate dates."
+      ],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-038",
+      "case": "ORTHO-022",
+      "original_path": "docs/ORTHO-022_reference.json",
+      "original_title": "Periprosthetic fractures of proximal femur: beyond Vancouver classification",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7407870/",
+      "bibliography": {
+        "title": "Periprosthetic fractures of the proximal femur: beyond the Vancouver classification",
+        "authors": [
+          "Karl Stoffel",
+          "Tamara Horn",
+          "Luigi Zagra",
+          "Michael Mueller",
+          "Carsten Perka",
+          "Henrik Eckardt"
+        ],
+        "journal": "EFORT Open Rev",
+        "publication_date": "2020 Jul",
+        "online_date": "2020 08 01",
+        "volume": "5",
+        "issue": "7",
+        "pages": "449-456",
+        "doi": "10.1302/2058-5241.5.190086",
+        "pmid": "32818072",
+        "pmcid": "PMC7407870",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/32818072/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7407870/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/32818072/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [
+        "PubMed publication date and article date differ; retain both as indexed rather than silently choosing an exact day."
+      ],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-039",
+      "case": "ORTHO-022",
+      "original_path": "docs/ORTHO-022_reference.json",
+      "original_title": "Treatment algorithm of periprosthetic femoral fractures",
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9096211/",
+      "bibliography": {
+        "title": "Treatment Algorithm of Periprosthetic Femoral Fracturens",
+        "authors": [
+          "Nicola Mondanelli",
+          "Elisa Troiano",
+          "Andrea Facchini",
+          "Roberta Ghezzi",
+          "Martina Di Meglio",
+          "NicolÃ² Nuvoli",
+          "Giacomo Peri",
+          "Pietro Aiuto",
+          "Giovanni Battista Colasanti",
+          "Stefano Giannotti"
+        ],
+        "journal": "Geriatr Orthop Surg Rehabil",
+        "publication_date": "2022",
+        "online_date": "2022 05 10",
+        "volume": "13",
+        "issue": null,
+        "pages": "21514593221097608",
+        "doi": "10.1177/21514593221097608",
+        "pmid": "35573905",
+        "pmcid": "PMC9096211",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/35573905/",
+        "evidence_method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "authors_complete": true,
+        "publisher": null,
+        "canonical_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9096211/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Primary PubMed record retrieved through indexed search; full-text reuse rights not inferred",
+        "primary_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/35573905/"
+        ],
+        "doi_status": "verified_identifier_mapping",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [
+        "PubMed indexes the title with the spelling 'Fracturens'. The original OrthoEval label uses 'fractures'. Preserve the indexed title literally; DOI identifies the work. No publisher correction was confirmed."
+      ],
+      "unresolved_fields": []
+    },
+    {
+      "source_id": "SRC-040",
+      "case": "ORTHO-006",
+      "original_path": "orthoeval/final_candidate.py",
+      "original_title": "AAOS/AAHKS PJI prevention in patients undergoing dental procedures (2024)",
+      "original_url": "https://www.idsociety.org/practice-guideline/aaos-dental-procedures-guideline/",
+      "bibliography": {
+        "title": "Prevention of Orthopaedic Implant Infection in Patients Undergoing Dental Procedures: Evidence-Based Clinical Practice Guidelines",
+        "authors": [
+          "American Academy of Orthopaedic Surgeons",
+          "American Association of Hip and Knee Surgeons"
+        ],
+        "publisher": "AAOS/AAHKS; endorsed guideline hosted by IDSA",
+        "publication_date": "2024",
+        "host_page_publication_date": "2024-11-18",
+        "authors_complete": true,
+        "journal": null,
+        "doi": null,
+        "pmid": null,
+        "pmcid": null,
+        "canonical_url": "https://www.idsociety.org/practice-guideline/aaos-dental-procedures-guideline/"
+      },
+      "verification": {
+        "date": "2026-12-01",
+        "status": "identity_and_available_metadata_verified",
+        "method": "Official organization/publisher primary page; only stated fields recorded",
+        "primary_urls": [
+          "https://www.idsociety.org/practice-guideline/aaos-dental-procedures-guideline/"
+        ],
+        "doi_status": "not_observed_or_not_applicable; no DOI invented",
+        "full_text_and_recommendations": "not_fully_adjudicated",
+        "exact_baseline_source_edition": "not_authenticated; contemporary verification does not establish baseline access"
+      },
+      "source_rights": {
+        "label": "TODO: item-specific reuse terms not cleared",
+        "url": null,
+        "evidence": null,
+        "note": "Bibliographic verification is not permission to reproduce or sublicense source expression."
+      },
+      "usage_review": {
+        "observed": "Cited in the indicated reference or code; no full-text source files are distributed",
+        "quotation_or_adaptation_clearance": "TODO: confirm any borrowed protected expression; no exhaustive similarity comparison performed"
+      },
+      "notes": [
+        "This source is appended programmatically for ORTHO-006 and is not a 40th entry inside a historical reference JSON.",
+        "IDSA hosting/citation dates are not a verified copy of the exact AAOS PDF used in the experiment."
+      ],
+      "unresolved_fields": []
+    }
+  ]
+}
