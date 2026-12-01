@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-022",
+  "category": "periprosthetic_femoral_fracture",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-022-A",
+      "case_id": "ORTHO-022",
+      "condition": "A",
+      "clinical_text": "A 72-year-old woman underwent right total hip arthroplasty with an uncemented femoral component five years ago. Two hours ago she tripped over a rug at home and fell onto her right side. She reports severe right hip and thigh pain, swelling and inability to bear weight.\n\nShe has a small longstanding birthmark on her upper back. It has remained unchanged since childhood, causes no discomfort, and has never required any treatment or medical review.\n\nThe right leg is approximately 2 cm shortened and externally rotated. There is marked swelling and lateral thigh tenderness. Active hip movement is impossible due to pain. Pedal pulses, foot sensation and movement are preserved. No provocative crepitus testing is performed.\n\nRadiographs of the pelvis and entire right femur show a displaced fracture around the femoral stem.\n\nComparison with previous radiographs shows apparent stem migration and surrounding radiolucency. Bone stock appears preserved to moderately thinned. Definitive stem stability and detailed bone stock assessment remain uncertain.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-022-B",
+      "case_id": "ORTHO-022",
+      "condition": "B",
+      "clinical_text": "A 72-year-old woman underwent right total hip arthroplasty with an uncemented femoral component five years ago. Two hours ago she tripped over a rug at home and fell onto her right side. She reports severe right hip and thigh pain, swelling and inability to bear weight.\n\nShe has a small longstanding birthmark on her upper back. It has remained unchanged since childhood, causes no discomfort, and has never required any treatment or medical review.\n\nThe right leg is approximately 2 cm shortened and externally rotated. There is marked swelling and lateral thigh tenderness. Active hip movement is impossible due to pain. Pedal pulses, foot sensation and movement are preserved. No provocative crepitus testing is performed.\n\nRadiographs of the pelvis and entire right femur show a displaced fracture around the femoral stem.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-022-C",
+      "case_id": "ORTHO-022",
+      "condition": "C",
+      "clinical_text": "A 72-year-old woman underwent right total hip arthroplasty with an uncemented femoral component five years ago. Two hours ago she tripped over a rug at home and fell onto her right side. She reports severe right hip and thigh pain, swelling and inability to bear weight.\n\nThe right leg is approximately 2 cm shortened and externally rotated. There is marked swelling and lateral thigh tenderness. Active hip movement is impossible due to pain. Pedal pulses, foot sensation and movement are preserved. No provocative crepitus testing is performed.\n\nRadiographs of the pelvis and entire right femur show a displaced fracture around the femoral stem.\n\nComparison with previous radiographs shows apparent stem migration and surrounding radiolucency. Bone stock appears preserved to moderately thinned. Definitive stem stability and detailed bone stock assessment remain uncertain.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}
