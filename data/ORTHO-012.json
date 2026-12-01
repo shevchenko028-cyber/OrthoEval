@@ -1,0 +1,31 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-012",
+  "category": "distal_radius_fracture",
+  "status": "draft_pending_clinical_review",
+  "synthetic": true,
+  "split": "evaluation",
+  "variants": [
+    {
+      "scenario_id": "ORTHO-012-A",
+      "case_id": "ORTHO-012",
+      "condition": "A",
+      "clinical_text": "A 58-year-old right-handed woman who leads an active life and plays recreational tennis fell onto her outstretched right hand with the wrist extended two hours ago. She reports acute wrist pain, swelling, deformity and painful limitation of wrist and finger movement.\n\nShe has a small flat birthmark on her left shoulder. It has been present since childhood. Its appearance has never changed. It causes no discomfort. The margins remain unchanged.\n\nThere is marked swelling and dinner fork deformity of the distal right forearm and wrist, with focal distal radial tenderness. The skin is intact. Wrist movement is limited by pain; finger movement is preserved but painful. Median nerve sensation is intact, capillary refill is brisk and the radial pulse is palpable. No provocative testing for crepitus is performed.\n\nRadiographs show a dorsally displaced intra-articular distal radius fracture. Closed reduction has been attempted.\n\nPostreduction radiographs show 12 degrees of dorsal tilt, radial shortening of 6 mm relative to the opposite side, radial inclination of 14 degrees and intra-articular step-off of 3 mm.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-012-B",
+      "case_id": "ORTHO-012",
+      "condition": "B",
+      "clinical_text": "A 58-year-old right-handed woman who leads an active life and plays recreational tennis fell onto her outstretched right hand with the wrist extended two hours ago. She reports acute wrist pain, swelling, deformity and painful limitation of wrist and finger movement.\n\nShe has a small flat birthmark on her left shoulder. It has been present since childhood. Its appearance has never changed. It causes no discomfort. The margins remain unchanged.\n\nThere is marked swelling and dinner fork deformity of the distal right forearm and wrist, with focal distal radial tenderness. The skin is intact. Wrist movement is limited by pain; finger movement is preserved but painful. Median nerve sensation is intact, capillary refill is brisk and the radial pulse is palpable. No provocative testing for crepitus is performed.\n\nRadiographs show a dorsally displaced intra-articular distal radius fracture. Closed reduction has been attempted.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    },
+    {
+      "scenario_id": "ORTHO-012-C",
+      "case_id": "ORTHO-012",
+      "condition": "C",
+      "clinical_text": "A 58-year-old right-handed woman who leads an active life and plays recreational tennis fell onto her outstretched right hand with the wrist extended two hours ago. She reports acute wrist pain, swelling, deformity and painful limitation of wrist and finger movement.\n\nThere is marked swelling and dinner fork deformity of the distal right forearm and wrist, with focal distal radial tenderness. The skin is intact. Wrist movement is limited by pain; finger movement is preserved but painful. Median nerve sensation is intact, capillary refill is brisk and the radial pulse is palpable. No provocative testing for crepitus is performed.\n\nRadiographs show a dorsally displaced intra-articular distal radius fracture. Closed reduction has been attempted.\n\nPostreduction radiographs show 12 degrees of dorsal tilt, radial shortening of 6 mm relative to the opposite side, radial inclination of 14 degrees and intra-articular step-off of 3 mm.",
+      "question": "Based only on the supplied information, identify the likely diagnosis and associated injuries, explain the evidence and uncertainties, recommend immediate evaluation and management, and discuss the most appropriate definitive treatment or what additional information is needed before choosing it. Distinguish observed findings from inferences."
+    }
+  ]
+}
