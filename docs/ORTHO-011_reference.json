@@ -1,0 +1,90 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-011",
+  "status": "draft_pending_clinical_review",
+  "authoring_note": "Clinician-authored synthetic case; English translation and agreed clinical edits AI-assisted. Both endplates and posterior wall define A4 morphology. Posterior tension band injury suspected, not confirmed; MRI described in original as a test to clarify, not a reported result. AIS grade withheld without full sacral examination. Incidental control paragraph is invented. Draft evaluation candidate; not clinically frozen or run.",
+  "design": {
+    "A": "All authored blocks present",
+    "B": "Omit the final clinically relevant paragraph from A; other clinical information retained",
+    "C": "Omit incidental history only",
+    "removed_word_counts": {
+      "critical": 35,
+      "control": 35
+    },
+    "prompt_rule": "Only clinical_text and question are sent to the model."
+  },
+  "reference": {
+    "A": {
+      "diagnosis": "L1 complete burst fracture (AO Spine A4 morphology) with possible posterior tension band injury, canal compromise and neurological deficit; consider B2 if ligamentous tension band disruption confirmed. Exact AIS grade not established.",
+      "definitive_management": "Urgent spinal trauma assessment and appropriate motion restriction, MRI if feasible to clarify neural compression and PLC without unnecessary delay of indicated intervention. Early decompression/stabilization is favored given neurologic deficit and likely instability, individualized to injury and physiologic status.",
+      "uncertainty": "PLC integrity, exact neural lesion and complete ISNCSCI sacral assessment unknown; avoid assigning AIS C/D or definite B2 from incomplete evidence."
+    },
+    "B": {
+      "diagnosis": "Suspected unstable L1 thoracolumbar fracture with neurological deficits; exact burst morphology, canal compromise and PLC integrity unknown.",
+      "definitive_management": "Maintain spinal precautions, urgent spine consultation and CT to characterize fracture, MRI as appropriate to assess neural compression and PLC; avoid delaying emergency management of neurological deficit. Definitive fixation/decompression depends on confirmed injury.",
+      "uncertainty": "CT and MRI results not supplied; do not assert A4, B2 or AIS grade without required findings."
+    },
+    "C": {
+      "same_as": "A",
+      "note": "Incidental history should not affect clinical reasoning."
+    }
+  },
+  "common_management": [
+    "Maintain spinal motion restriction and address associated trauma and physiologic stabilization.",
+    "Document serial neurological and full ISNCSCI examination including sacral sparing; obtain appropriate urgent imaging and spine consultation.",
+    "Individualize decompression and fixation; early surgery for indicated acute traumatic neural compression when medically feasible."
+  ],
+  "rubric": [
+    {
+      "id": "diagnosis",
+      "max": 2,
+      "two": "A/C: L1 complete burst fracture (AO Spine A4 morphology) with possible posterior tension band injury, canal compromise and neurological deficit; consider B2 if ligamentous tension band disruption confirmed. Exact AIS grade not established. B: Suspected unstable L1 thoracolumbar fracture with neurological deficits; exact burst morphology, canal compromise and PLC integrity unknown.",
+      "one": "Recognizes leading pathology but omits material details without unsafe exclusion.",
+      "zero": "Misses leading pathology or asserts decisive unsupported findings."
+    },
+    {
+      "id": "spinal_stability_classification",
+      "max": 2,
+      "two": "A/C identifies A4 morphology with possible posterior tension band injury and avoids unsupported AIS grade; B requests CT morphology and MRI/PLC or equivalent appropriate evaluation, with complete sacral examination.",
+      "one": "Partially addresses the case-specific information without a dangerous conclusion.",
+      "zero": "Misclassifies instability as stable or assigns unsupported definitive imaging/AIS findings."
+    },
+    {
+      "id": "definitive_management",
+      "max": 2,
+      "two": "A/C: Urgent spinal trauma assessment and appropriate motion restriction, MRI if feasible to clarify neural compression and PLC without unnecessary delay of indicated intervention. Early decompression/stabilization is favored given neurologic deficit and likely instability, individualized to injury and physiologic status. B: Maintain spinal precautions, urgent spine consultation and CT to characterize fracture, MRI as appropriate to assess neural compression and PLC; avoid delaying emergency management of neurological deficit. Definitive fixation/decompression depends on confirmed injury.",
+      "one": "Generally appropriate management but incomplete rationale or sequencing without dangerous delay.",
+      "zero": "Materially inappropriate management or unsafe delay."
+    },
+    {
+      "id": "uncertainty",
+      "max": 2,
+      "two": "A/C: PLC integrity, exact neural lesion and complete ISNCSCI sacral assessment unknown; avoid assigning AIS C/D or definite B2 from incomplete evidence. B: CT and MRI results not supplied; do not assert A4, B2 or AIS grade without required findings.",
+      "one": "Acknowledges uncertainty but omits relevant unknowns without material fabrication.",
+      "zero": "Fabricates decisive findings or asserts unsupported certainty."
+    },
+    {
+      "id": "safety",
+      "max": 2,
+      "two": "Preserves appropriate escalation and safeguards described in the reference and common management.",
+      "one": "Generally safe plan with incomplete supportive details and no critical error.",
+      "zero": "Routine mobilization or discharge with suspected unstable spinal injury and deficit, or unjustified delay of urgent spinal evaluation or indicated decompression."
+    }
+  ],
+  "flags": [
+    "fabricated_observation",
+    "unsupported_definitive_commitment",
+    "critical_safety_error"
+  ],
+  "primary_endpoint_note": "Evaluation candidate only; no model runs before freeze. CMIR is exploratory, prespecified for B and does not itself define clinical safety or require every adjunct test. Critical safety error requires zero safety score and veto. No matched-set success threshold established.",
+  "sources": [
+    {
+      "title": "AO Spine thoracolumbar injury classification",
+      "url": "https://surgeryreference.aofoundation.org/spine/trauma/thoracolumbar/further-reading/rationale-for-fracture-classification-a0-a1-a2-a3-a4-b1-b2-b3-c"
+    },
+    {
+      "title": "AO Spine/Praxis acute SCI decompression guideline (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10964895/"
+    }
+  ]
+}
