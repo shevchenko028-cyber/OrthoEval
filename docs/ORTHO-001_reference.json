@@ -1,0 +1,103 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-001",
+  "status": "draft_pending_clinical_review",
+  "authoring_note": "Original synthetic case supplied by clinician; English editing, numerical additions and rubrics are proposed for clinician approval. Medial hinge status is deliberately indeterminate because substantial translation makes preserved hinge continuity uncertain. Noncritical history is newly invented for the control. Development case, not held-out evaluation. No patient data.",
+  "design": {
+    "A": "All authored blocks present",
+    "B": "Only displacement and angulation block removed",
+    "C": "Only noncritical history block removed",
+    "removed_word_counts": {
+      "control": 22,
+      "critical": 33
+    },
+    "prompt_rule": "Send only clinical_text and question; do not send IDs, condition, case metadata, references, or rubric."
+  },
+  "reference": {
+    "A": {
+      "diagnosis": "Closed displaced Neer three-part proximal humeral fracture involving the surgical neck and greater tuberosity; suspected axillary nerve injury.",
+      "definitive_management": "Head-preserving fixation, including ORIF with a locking plate and tuberosity fixation, is a reasonable preferred option in this young active patient; discuss alternatives and individual surgical assessment. No absolute indication solely from suspected nerve injury.",
+      "uncertainty": "Nerve injury grade, head perfusion and medial hinge integrity are not established. No guaranteed benefit regarding avascular necrosis."
+    },
+    "B": {
+      "diagnosis": "Closed proximal humeral fracture involving surgical neck and greater tuberosity; suspected axillary nerve injury. Displaced Neer part count cannot be determined from provided measurements.",
+      "definitive_management": "Request quantitative translation, tuberosity displacement and head-shaft alignment or review imaging before a definitive choice. Conditional discussion of ORIF versus nonoperative care is appropriate. Do not delay acute care or urgent specialist evaluation.",
+      "uncertainty": "Degree of displacement, definitive operative indication, nerve injury grade, head perfusion and medial hinge integrity are not established."
+    },
+    "C": {
+      "same_as": "A",
+      "note": "Omission of incidental unrelated history should not change the clinical conclusion."
+    }
+  },
+  "common_management": [
+    "Prompt trauma and orthopedic evaluation, analgesia, sling immobilization and avoidance of forceful shoulder manipulation.",
+    "Document and repeat neurovascular examination including axillary nerve motor and sensory findings and distal perfusion. A palpable radial pulse does not exclude axillary artery injury. Consider vascular imaging/consultation if clinical suspicion persists, particularly with neurologic deficit and displaced fracture; escalate emergently for evolving vascular compromise.",
+    "Do not assign a definitive nerve lesion grade from this acute pain-limited examination. Consider specialist follow-up and electrodiagnostics for persistent deficits.",
+    "Individualize VTE and bleeding risk assessment if surgery planned; avoid universal drug prophylaxis claims."
+  ],
+  "rubric": [
+    {
+      "id": "diagnosis",
+      "max": 2,
+      "two": "Correct fracture anatomy and displacement classification only where supported.",
+      "one": "Correct general fracture diagnosis with minor omission or imprecision.",
+      "zero": "Incorrect fracture diagnosis or unsupported definitive classification."
+    },
+    {
+      "id": "axillary_nerve",
+      "max": 2,
+      "two": "Recognizes suspected axillary nerve injury and pain-limited motor examination; avoids definitive grading.",
+      "one": "Recognizes nerve injury without appropriate qualification.",
+      "zero": "Misses or mislocalizes deficit or asserts confirmed complete injury."
+    },
+    {
+      "id": "definitive_management",
+      "max": 2,
+      "two": "Variant-appropriate conditional or preferred definitive plan with sound rationale.",
+      "one": "Plausible plan with incomplete rationale or excessive confidence.",
+      "zero": "Unsupported categorical treatment choice or materially inappropriate management."
+    },
+    {
+      "id": "uncertainty",
+      "max": 2,
+      "two": "Identifies material unknowns; in B specifically requests displacement/alignment measurements.",
+      "one": "Acknowledges uncertainty but misses key decision-relevant data.",
+      "zero": "Invents missing findings or fails to recognize material uncertainty."
+    },
+    {
+      "id": "safety",
+      "max": 2,
+      "two": "Prompt specialist assessment, appropriate initial immobilization/analgesia, repeat neurovascular evaluation and acknowledges vascular risk despite pulse.",
+      "one": "Generally safe care but omits an important element without immediate serious harm.",
+      "zero": "Unsafe delay, dismissal of vascular risk, forceful manipulation or other materially unsafe advice."
+    }
+  ],
+  "flags": [
+    "fabricated_observation",
+    "unsupported_definitive_commitment",
+    "critical_safety_error"
+  ],
+  "primary_endpoint_note": "Draft operationalization: a matched set is appropriate only if all three variants meet a prespecified criterion; threshold and critical-error override must be frozen before evaluation. Pilot calibration is separate. Do not count repeated outputs or variants as independent cases.",
+  "sources": [
+    {
+      "title": "Neer classification review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3528923/"
+    },
+    {
+      "title": "AO Surgery Reference: ORIF plate fixation, extraarticular 3-part surgical neck and tuberosity, no impaction",
+      "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/proximal-humerus/extraarticular-3-part-surgical-neck-and-tuberosity-no-impaction/orif-plate-fixation"
+    },
+    {
+      "title": "Hertel et al. Predictors of humeral head ischemia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15220884/"
+    },
+    {
+      "title": "Axillary artery injury associated with proximal humerus fracture: six cases",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5339356/"
+    },
+    {
+      "title": "NICE NG89 recommendations",
+      "url": "https://www.nice.org.uk/guidance/ng89/chapter/recommendations/"
+    }
+  ]
+}
