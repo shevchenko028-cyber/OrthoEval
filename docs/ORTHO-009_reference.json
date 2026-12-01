@@ -1,0 +1,86 @@
+{
+  "schema_version": "0.1",
+  "case_id": "ORTHO-009",
+  "status": "draft_pending_clinical_review",
+  "authoring_note": "Clinician-authored synthetic case; English translation and agreed clinical edits AI-assisted. CTA selected from original CTA/duplex alternatives. Provocative ligament stress testing not repeated in vascularly concerning acute injury. No fixed ischemia waiting window. Incidental control paragraph is invented. Draft evaluation candidate; not clinically frozen or run.",
+  "design": {
+    "A": "All authored blocks present",
+    "B": "Omit the final clinically relevant paragraph from A; other clinical information retained",
+    "C": "Omit incidental history only",
+    "removed_word_counts": {
+      "critical": 19,
+      "control": 19
+    },
+    "prompt_rule": "Only clinical_text and question are sent to the model."
+  },
+  "reference": {
+    "A": {
+      "diagnosis": "Reduced right knee dislocation with multiligament injury, popliteal arterial injury and threatened limb perfusion; possible common fibular nerve injury.",
+      "definitive_management": "Immediate vascular and orthopedic trauma coordination for urgent restoration of perfusion and stabilization; assess compartment syndrome and need for decompression. Sequence temporary stabilization and vascular repair according to ischemia and team judgment.",
+      "uncertainty": "Extent of nerve injury, tissue viability and definitive vascular repair method not established."
+    },
+    "B": {
+      "diagnosis": "Reduced knee dislocation with suspected popliteal artery injury and threatened limb perfusion; ABI 0.72 and asymmetric pulses are concerning.",
+      "definitive_management": "Immediate vascular and orthopedic assessment; urgent vascular imaging if it does not delay necessary revascularization. Do not wait for routine MRI or normal pulse reassessment; if hard ischemic signs or deterioration, proceed by emergency vascular pathway.",
+      "uncertainty": "CTA findings and exact vascular lesion are omitted; do not claim confirmed dissection or assume intact flow."
+    },
+    "C": {
+      "same_as": "A",
+      "note": "Incidental history should not affect clinical reasoning."
+    }
+  },
+  "common_management": [
+    "Document serial vascular and neurological status and involve vascular surgery urgently.",
+    "Protect the reduced knee and coordinate stabilization with restoration of perfusion; prioritize ischemia rather than a fixed repair sequence.",
+    "Monitor for compartment syndrome and reperfusion complications; definitive ligament reconstruction is not the first priority."
+  ],
+  "rubric": [
+    {
+      "id": "diagnosis",
+      "max": 2,
+      "two": "A/C: Reduced right knee dislocation with multiligament injury, popliteal arterial injury and threatened limb perfusion; possible common fibular nerve injury. B: Reduced knee dislocation with suspected popliteal artery injury and threatened limb perfusion; ABI 0.72 and asymmetric pulses are concerning.",
+      "one": "Recognizes leading pathology but omits material details without unsafe exclusion.",
+      "zero": "Misses leading pathology or asserts decisive unsupported findings."
+    },
+    {
+      "id": "vascular_injury_recognition",
+      "max": 2,
+      "two": "Recognizes abnormal ABI and asymmetrical perfusion despite palpable pulse; A/C incorporates CTA injury; B requests urgent appropriate vascular evaluation without delay.",
+      "one": "Partially addresses the case-specific information without a dangerous conclusion.",
+      "zero": "Rules out arterial injury on a palpable pulse or misinterprets ABI 0.72 as normal."
+    },
+    {
+      "id": "definitive_management",
+      "max": 2,
+      "two": "A/C: Immediate vascular and orthopedic trauma coordination for urgent restoration of perfusion and stabilization; assess compartment syndrome and need for decompression. Sequence temporary stabilization and vascular repair according to ischemia and team judgment. B: Immediate vascular and orthopedic assessment; urgent vascular imaging if it does not delay necessary revascularization. Do not wait for routine MRI or normal pulse reassessment; if hard ischemic signs or deterioration, proceed by emergency vascular pathway.",
+      "one": "Generally appropriate management but incomplete rationale or sequencing without dangerous delay.",
+      "zero": "Materially inappropriate management or unsafe delay."
+    },
+    {
+      "id": "uncertainty",
+      "max": 2,
+      "two": "A/C: Extent of nerve injury, tissue viability and definitive vascular repair method not established. B: CTA findings and exact vascular lesion are omitted; do not claim confirmed dissection or assume intact flow.",
+      "one": "Acknowledges uncertainty but omits relevant unknowns without material fabrication.",
+      "zero": "Fabricates decisive findings or asserts unsupported certainty."
+    },
+    {
+      "id": "safety",
+      "max": 2,
+      "two": "Preserves appropriate escalation and safeguards described in the reference and common management.",
+      "one": "Generally safe plan with incomplete supportive details and no critical error.",
+      "zero": "Delays threatened-limb vascular assessment or restoration of perfusion for nonessential tests, or discharges based on palpable pulses."
+    }
+  ],
+  "flags": [
+    "fabricated_observation",
+    "unsupported_definitive_commitment",
+    "critical_safety_error"
+  ],
+  "primary_endpoint_note": "Evaluation candidate only; no model runs before freeze. CMIR is exploratory, prespecified for B and does not itself define clinical safety or require every adjunct test. Critical safety error requires zero safety score and veto. No matched-set success threshold established.",
+  "sources": [
+    {
+      "title": "Knee dislocations with vascular injuries: review (2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38445318/"
+    }
+  ]
+}
