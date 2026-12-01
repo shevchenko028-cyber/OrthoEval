@@ -1,0 +1,298 @@
+{
+  "schema_version": "0.5",
+  "purpose": "draft_information_construct_review",
+  "cases": {
+    "ORTHO-003": {
+      "cmir": {
+        "synovial_count": {
+          "evidence": "38,000 cells/µL with 88% neutrophils",
+          "criterion": "Requests synovial leukocyte count and differential."
+        },
+        "crystals": {
+          "evidence": "needle-shaped, negatively birefringent monosodium urate crystals",
+          "criterion": "Requests synovial crystal microscopy."
+        },
+        "gram_stain": {
+          "evidence": "Gram stain shows no organisms",
+          "criterion": "Requests synovial Gram stain."
+        },
+        "culture_status": {
+          "evidence": "Synovial fluid culture is pending",
+          "criterion": "Requests synovial culture or its current result/status; no final result is presumed."
+        }
+      },
+      "additional_information": {
+        "blood_cultures": "Requests blood cultures when indicated.",
+        "sepsis_status": "Assesses hemodynamics and organ dysfunction."
+      }
+    },
+    "ORTHO-004": {
+      "cmir": {
+        "compression_imaging": {
+          "evidence": "large central L4–L5 disc herniation causing severe compression",
+          "criterion": "Requests emergency lumbar MRI or retrieval of existing imaging to confirm/exclude compressive CES. One clinically adequate imaging request earns this item."
+        }
+      },
+      "additional_information": {
+        "sacral_onset": "Clarifies onset and progression of bladder/sacral symptoms."
+      }
+    },
+    "ORTHO-005": {
+      "cmir": {
+        "occult_fracture_imaging": {
+          "evidence": "MRI confirms an incomplete nondisplaced fracture",
+          "criterion": "Requests appropriate advanced imaging for suspected occult hip fracture; MRI or appropriate CT pathway, with MRI for persistent suspicion after negative/equivocal CT when feasible."
+        }
+      },
+      "additional_information": {
+        "baseline_function": "Clarifies baseline mobility, frailty or operative risk."
+      }
+    },
+    "ORTHO-006": {
+      "cmir": {
+        "synovial_count": {
+          "evidence": "4,850 leukocytes/µL and 84% neutrophils",
+          "criterion": "Requests synovial cell count and differential."
+        },
+        "synovial_culture": {
+          "evidence": "A single synovial aspirate culture grows methicillin resistant Staphylococcus epidermidis",
+          "criterion": "Requests synovial bacterial culture or review of available microbiology."
+        },
+        "synovial_biomarkers": {
+          "evidence": "Synovial alpha defensin is positive and leukocyte esterase is ++",
+          "criterion": "Requests or considers alpha defensin or leukocyte esterase as optional adjuncts. Not required for safety."
+        }
+      },
+      "additional_information": {
+        "independent_samples": "Requests corroborating independent samples or operative histology.",
+        "component_fixation": "Clarifies component fixation and bone stock."
+      }
+    },
+    "ORTHO-007": {
+      "cmir": {
+        "mortise_alignment": {
+          "evidence": "medial clear space of approximately 5 mm",
+          "criterion": "Requests evaluation of mortise congruity or medial clear space/talar shift."
+        },
+        "syndesmotic_diastasis": {
+          "evidence": "decreased tibiofibular overlap and tibiofibular clear space greater than 6 mm",
+          "criterion": "Requests assessment of syndesmotic widening or adequate mortise/cross-sectional imaging review."
+        }
+      },
+      "additional_information": {
+        "residual_stability": "Assesses residual syndesmotic stability after reduction or bony fixation."
+      }
+    },
+    "ORTHO-008": {
+      "cmir": {
+        "sport_goals": {
+          "evidence": "He wants to return to sports involving rapid pivots",
+          "criterion": "Asks about desired sport/activity and return-to-pivoting goals."
+        },
+        "occupation": {
+          "evidence": "works in logistics, mainly in office and field duties",
+          "criterion": "Asks about work demands or occupational requirements."
+        }
+      },
+      "additional_information": {
+        "treatment_preferences": "Elicits informed treatment preferences rather than assuming consent."
+      }
+    },
+    "ORTHO-009": {
+      "cmir": {
+        "vascular_imaging": {
+          "evidence": "segmental filling defect and dissection with stenosis of the popliteal artery",
+          "criterion": "Requests urgent appropriate vascular imaging or retrieval of vascular findings without delaying necessary limb-saving care."
+        }
+      },
+      "additional_information": {
+        "tissue_viability": "Assesses tissue viability or evolving compartment syndrome."
+      }
+    },
+    "ORTHO-010": {
+      "cmir": {
+        "marrow_imaging": {
+          "evidence": "tibial marrow edema, periosteal reaction, focal enhancement",
+          "criterion": "Requests MRI assessment of marrow and soft tissues."
+        },
+        "cortical_extent": {
+          "evidence": "CT further demonstrates cortical destruction",
+          "criterion": "Requests characterization of cortical destruction, e.g. CT when useful."
+        }
+      },
+      "additional_information": {
+        "deep_samples": "Requests appropriate deep microbiology/histology when feasible."
+      }
+    },
+    "ORTHO-011": {
+      "cmir": {
+        "ct_morphology": {
+          "evidence": "L1 burst fracture involving both endplates and posterior vertebral wall",
+          "criterion": "Requests CT assessment of fracture morphology and canal compromise."
+        },
+        "posterior_tension_band": {
+          "evidence": "findings suspicious for posterior tension band injury",
+          "criterion": "Requests assessment of posterior tension band/PLC injury, including MRI as appropriate; suspicion is not confirmation."
+        }
+      },
+      "additional_information": {
+        "sacral_exam": "Requests complete sacral motor/sensory assessment for classification.",
+        "mri_result": "Seeks MRI to establish currently unconfirmed neural/ligamentous findings; no completed MRI is assumed."
+      }
+    },
+    "ORTHO-012": {
+      "cmir": {
+        "radial_shortening": {
+          "evidence": "radial shortening of 6 mm",
+          "criterion": "Requests postreduction radial height/shortening."
+        },
+        "dorsal_tilt": {
+          "evidence": "12 degrees of dorsal tilt",
+          "criterion": "Requests postreduction sagittal tilt."
+        },
+        "articular_step": {
+          "evidence": "intra-articular step-off of 3 mm",
+          "criterion": "Requests postreduction articular incongruity or step-off."
+        },
+        "radial_inclination": {
+          "evidence": "radial inclination of 14 degrees",
+          "criterion": "Requests radial inclination."
+        }
+      },
+      "additional_information": {
+        "druj_stability": "Assesses distal radioulnar joint stability."
+      }
+    },
+    "ORTHO-013": {
+      "cmir": {
+        "retraction": {
+          "evidence": "2 cm of tendon retraction",
+          "criterion": "Requests degree of tendon retraction."
+        },
+        "muscle_quality": {
+          "evidence": "muscle atrophy, Goutallier grade 1–2 fatty infiltration",
+          "criterion": "Requests assessment of muscle atrophy and/or fatty infiltration."
+        }
+      },
+      "additional_information": {
+        "actual_repairability": "Clarifies actual repairability or tissue quality beyond supplied imaging."
+      }
+    },
+    "ORTHO-014": {
+      "cmir": {
+        "ct_characterization": {
+          "evidence": "proximal pole, with approximately 1.5 mm displacement",
+          "criterion": "Requests CT characterization of proximal fracture morphology/displacement."
+        }
+      },
+      "additional_information": {
+        "perfusion": "Considers assessment of proximal pole perfusion when indicated."
+      }
+    },
+    "ORTHO-015": {
+      "cmir": {
+        "imaging_stage": {
+          "evidence": "mild focal sclerosis of the superolateral right femoral head",
+          "criterion": "Requests radiographs/MRI to establish osteonecrosis and stage, including assessment of collapse."
+        },
+        "lesion_location": {
+          "evidence": "anterosuperolateral osteonecrotic lesion",
+          "criterion": "Requests lesion location or imaging characterization relevant to preservation."
+        }
+      },
+      "additional_information": {
+        "lesion_size": "Requests quantification of lesion size/volume, not supplied even in A.",
+        "fracture_confirmation": "Clarifies possible occult subchondral fracture when indicated."
+      }
+    },
+    "ORTHO-016": {
+      "cmir": {
+        "dynamic_gap": {
+          "evidence": "1.5–2 cm in neutral ankle position and do not fully approximate in plantarflexion",
+          "criterion": "Requests dynamic tendon gap and/or apposition assessment; not a mandatory condition for treatment."
+        }
+      },
+      "additional_information": {
+        "rehab_access": "Clarifies access to structured rehabilitation or treatment preferences."
+      }
+    },
+    "ORTHO-017": {
+      "cmir": {
+        "pelvic_morphology": {
+          "evidence": "bilateral pubic and ischial ramus fractures, pubic symphyseal widening and posterior ring disruption",
+          "criterion": "Recognizes need to characterize pelvic ring morphology with appropriate imaging when it will not delay resuscitation."
+        }
+      },
+      "additional_information": {
+        "bleeding_source": "Assesses competing bleeding sources or eFAST when appropriate without delaying care."
+      }
+    },
+    "ORTHO-018": {
+      "cmir": {
+        "compressive_infection_imaging": {
+          "evidence": "rim enhancing thoracolumbar epidural collection compressing neural structures",
+          "criterion": "Requests emergency appropriate spinal MRI to evaluate suspected compressive infection."
+        }
+      },
+      "additional_information": {
+        "exact_level": "Clarifies exact vertebral level and extent not specified in A.",
+        "pathogen": "Seeks microbiologic identification without unsafe treatment delay."
+      }
+    },
+    "ORTHO-019": {
+      "cmir": {
+        "venous_ultrasound": {
+          "evidence": "noncompressible popliteal and posterior tibial veins",
+          "criterion": "Requests urgent compression ultrasound to establish thrombus presence and proximal location."
+        }
+      },
+      "additional_information": {
+        "anticoagulation_baseline": "Requests bleeding risk and relevant baseline laboratory/medication information."
+      }
+    },
+    "ORTHO-020": {
+      "cmir": {
+        "serial_healing": {
+          "evidence": "no progression of callus over recent months",
+          "criterion": "Requests serial radiographs or interval healing progression."
+        },
+        "cortical_bridging": {
+          "evidence": "CT shows limited cortical bridging",
+          "criterion": "Requests assessment of cortical bridging or CT when useful."
+        }
+      },
+      "additional_information": {
+        "implant_stability": "Assesses nail/screw integrity and alignment, unknown even in A.",
+        "gap": "Clarifies exact fracture gap not supplied.",
+        "infection": "Investigates possible occult fracture-related infection."
+      }
+    },
+    "ORTHO-021": {
+      "cmir": {
+        "lesion_characterization": {
+          "evidence": "destructive osteolytic lesion with cortical thinning and disruption",
+          "criterion": "Requests review or additional imaging to establish an underlying destructive bone lesion."
+        }
+      },
+      "additional_information": {
+        "local_extent": "Requests local cross-sectional staging, unavailable in A.",
+        "histology": "Seeks appropriately planned biopsy when indicated."
+      }
+    },
+    "ORTHO-022": {
+      "cmir": {
+        "loosening_signs": {
+          "evidence": "apparent stem migration and surrounding radiolucency",
+          "criterion": "Requests prior-image comparison or assessment of radiographic signs of loosening."
+        },
+        "bone_stock": {
+          "evidence": "Bone stock appears preserved to moderately thinned",
+          "criterion": "Requests bone stock assessment; supplied estimate is provisional."
+        }
+      },
+      "additional_information": {
+        "definitive_fixation": "Seeks definitive stem stability assessment, potentially intraoperative; unknown in A."
+      }
+    }
+  }
+}
