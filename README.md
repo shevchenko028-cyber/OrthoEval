@@ -98,3 +98,5 @@ been selected. This is an in-development portfolio repository.
 The [Core v0.6 evaluation plan](docs/EVALUATION_PLAN_V06.md) prepares a pinned, randomized plan using local model metadata only. It does not authorize inference.
 
 The [Core v0.6 evaluation runner preflight](docs/EVALUATION_RUNNER_V06.md) checks the pinned plan and live local model metadata without generation. The execution API is tested with fixtures; public execution is not enabled yet.
+
+The [Core v0.6 clinical annotation pipeline](docs/CLINICAL_ANNOTATION_V06.md) verifies closed evaluation journals, creates separate clinical and CMIR review packets, and scores explicit human annotations without inference.
