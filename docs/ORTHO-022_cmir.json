@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.4",
+  "scenario_id": "ORTHO-022-B",
+  "prompt_sha256": "56902d3b1f26497c802ff675863bbbbe7b76582d164d8692d8ca123151bdb740",
+  "items": {
+    "stem_stability": "Requests implant fixation or loosening assessment using prior images or intraoperative testing as appropriate.",
+    "bone_stock": "Requests bone reserve/quality assessment to distinguish B2/B3 or plan reconstruction."
+  }
+}
