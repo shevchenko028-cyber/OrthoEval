@@ -58,6 +58,8 @@ ORTHO-018–022 are draft evaluation candidates covering spinal epidural abscess
 
 The [pre-freeze audit and draft endpoint proposal](docs/PRE_FREEZE_AUDIT.md) documents position and recurring-control confounding in the completed draft inventory. Run `python -m orthoeval.audit` to inspect structure and prompt binding. This is not a freeze or clinical approval.
 
+A [control remediation preview](docs/CONTROL_REMEDIATION.md) proposes replacement controls and counterbalanced adjacent omission positions without changing the source dataset. Run `python -m orthoeval.remediate --output results/raw/control-preview-v1` to stage a separate draft and report; review before promotion.
+
 Version 0.1 expects one intact paragraph removed in B and a different one
 in C. The 10-point rubric contains four common criteria (diagnosis,
 definitive management, uncertainty, safety) and one case-specific criterion.

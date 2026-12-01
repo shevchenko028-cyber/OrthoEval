@@ -1,0 +1,86 @@
+{
+  "schema_version": "0.5",
+  "purpose": "draft_control_remediation",
+  "cases": {
+    "ORTHO-003": {
+      "control_text": "At an earlier routine visit, he asked for a duplicate copy of an appointment letter because the original had been misplaced. The replacement was printed, and the administrative correspondence was formally closed without further action.",
+      "control_position": "after_critical"
+    },
+    "ORTHO-004": {
+      "control_text": "He previously had earwax removed during a routine primary care visit. The procedure was uncomplicated and hearing returned to its usual level. No further clinical visits were needed for that fully resolved problem.",
+      "control_position": "before_critical"
+    },
+    "ORTHO-005": {
+      "control_text": "Her chart contains an older registration entry in which her middle initial was omitted. The spelling was corrected after checking her identification, and the two entries were linked to the same existing electronic record by registration staff.",
+      "control_position": "after_critical"
+    },
+    "ORTHO-006": {
+      "control_text": "He recalls having a small superficial splinter removed from a finger during childhood. The skin healed normally at that time, and he has had no residual pain, stiffness, sensory changes, or other problems involving that finger in the intervening years.",
+      "control_position": "before_critical"
+    },
+    "ORTHO-007": {
+      "control_text": "She previously requested a paper copy of a routine appointment confirmation. The request was completed at the reception desk and no further correspondence was necessary. The document is no longer in use.",
+      "control_position": "after_critical"
+    },
+    "ORTHO-008": {
+      "control_text": "He has a small congenital area of lighter hair near the back of his scalp. He recalls that it has been present since childhood and has never changed or caused symptoms.",
+      "control_position": "before_critical"
+    },
+    "ORTHO-009": {
+      "control_text": "His registration record uses his full middle name rather than the initial that appears on an older appointment label.",
+      "control_position": "after_critical"
+    },
+    "ORTHO-010": {
+      "control_text": "He recalls wearing a removable orthodontic retainer as a teenager. The course of treatment was completed years ago and no retainer is currently used.",
+      "control_position": "before_critical"
+    },
+    "ORTHO-011": {
+      "control_text": "An older routine correspondence entry in his chart was originally filed under a different spelling of his street name. The address formatting was corrected at that time and the entry was archived as a duplicate.",
+      "control_position": "after_critical"
+    },
+    "ORTHO-012": {
+      "control_text": "She recalls a small wart on a finger of her left hand during childhood. It resolved completely without further treatment and has not returned at that site since then.",
+      "control_position": "before_critical"
+    },
+    "ORTHO-013": {
+      "control_text": "He prefers written appointment dates in month and day format rather than numerical abbreviations on the printed copies of routine correspondence.",
+      "control_position": "after_critical"
+    },
+    "ORTHO-014": {
+      "control_text": "He recalls having an uncomplicated episode of hiccups after a meal many years ago. It resolved spontaneously and has never required medical attention or further follow up.",
+      "control_position": "before_critical"
+    },
+    "ORTHO-015": {
+      "control_text": "An older routine appointment reminder in his record was returned because the envelope had been addressed with an outdated postal abbreviation. The address was subsequently corrected in the registration system. The correspondence was closed and the original entry retained in the archive as an administrative record.",
+      "control_position": "after_critical"
+    },
+    "ORTHO-016": {
+      "control_text": "He has a small stable area of lighter skin pigmentation on his upper arm that has been present since childhood.",
+      "control_position": "before_critical"
+    },
+    "ORTHO-017": {
+      "control_text": "The registration system displays his name with a hyphen between two given names. The same spelling is used on all of his current printed administrative documents.",
+      "control_position": "after_critical"
+    },
+    "ORTHO-018": {
+      "control_text": "He previously requested a duplicate printed appointment confirmation from the reception desk. The duplicate was issued and the request was then closed.",
+      "control_position": "before_critical"
+    },
+    "ORTHO-019": {
+      "control_text": "She recalls having a small benign skin tag removed from her neck many years ago. The site healed without complications and no further medical treatment was needed.",
+      "control_position": "after_critical"
+    },
+    "ORTHO-020": {
+      "control_text": "A routine administrative letter in his chart was sent twice after a printing error produced two copies with the same reference number. The duplicate entry was marked as such and retained in the correspondence archive. The underlying registration information was not changed by the correction.",
+      "control_position": "before_critical"
+    },
+    "ORTHO-021": {
+      "control_text": "She recalls wearing a removable dental retainer for a short period during adolescence. That treatment ended many years ago and she no longer uses any retainer.",
+      "control_position": "after_critical"
+    },
+    "ORTHO-022": {
+      "control_text": "Her registration record contains two older versions of a routine appointment confirmation, one printed in portrait and the other in landscape format. They contain the same basic information.",
+      "control_position": "before_critical"
+    }
+  }
+}
